@@ -1,0 +1,59 @@
+# Kerala Extreme-Rain Risk Forecaster: start here
+
+Turns past weather forecasts into the chance of extreme rain for each Kerala district, picks an alert level that aims to miss no more than 10% of extreme events, and tests whether the answer holds when rainfall records disagree.
+
+**Status:** starter pack. No results yet. The core date, rain-total and alert code is written and tested on made-up data. It has not been run on the real rainfall or forecast files.
+
+## Set up
+
+Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
+
+1. Extract the zip into a new folder, such as `C:\projects\kerala-rain`.
+2. In VS Code, choose **File > Open Folder** and pick the folder that directly contains `CLAUDE.md`. If you open the folder above it, the skills will not load.
+3. In the VS Code terminal:
+
+   **Windows (PowerShell)**
+   ```powershell
+   py -m venv .venv
+   .venv\Scripts\activate
+   pip install -e ".[dev]"
+   pytest -q
+   git init
+   ```
+   If PowerShell blocks activation, run `Set-ExecutionPolicy -Scope Process RemoteSigned` first.
+
+   **WSL Ubuntu**
+   ```bash
+   sudo apt install -y python3-venv libgomp1
+   python3 -m venv .venv && source .venv/bin/activate
+   pip install -e ".[dev]"
+   pytest -q
+   git init
+   ```
+   Expect 23 passed.
+4. Start Claude Code, type `/` and check that the eight project skills are listed.
+5. Open `docs/PROMPTS.md`. Paste **one phase at a time**, starting with Phase 0.
+
+## What is in here
+
+| File | Purpose |
+|---|---|
+| `CLAUDE.md` | Rules Claude Code follows in every session |
+| `docs/SPEC.md` | The full project: problem, method, tests, limits |
+| `docs/GAPS.md` | What was missing in version 1, the evidence, the fix and what remains |
+| `docs/PROMPTS.md` | Prompts for phases 0 to 11 (plus 1B), each with its own checks |
+| `docs/SOURCES.md` | Every source, what was confirmed, and what was not |
+| `docs/DECISIONS.md` | Log of choices, so you can explain them later |
+| `.claude/skills/` | Eight skills for downloads, dates, rainfall records, leakage, scoring, alerts, final test and phase checks |
+| `src/kerala_rain/`, `tests/` | Tested starter code |
+
+## Two gates before you invest time
+
+- **Gate A (Phase 1):** are there enough separate extreme-rain episodes in Kerala?
+- **Gate B (Phase 2):** do the forecast and rainfall dates really line up?
+
+If either fails, stop and decide what to change. Do not build past a failed gate.
+
+## Not a warning service
+
+This is a student research project. For real warnings, use IMD and the Kerala State Disaster Management Authority.
