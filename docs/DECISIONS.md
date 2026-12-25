@@ -24,6 +24,12 @@ Add a row for each real choice. Newest at the bottom.
 | 2026-12-25 | Keep IMD and IMERG side by side in a new file, `district_daily_both.parquet` | Rerunning `check_imd.py` rewrites the IMD file and would remove the IMERG columns | Add columns to the IMD file | 1B |
 | 2026-12-25 | For the 2000-2009 description only, set each IMERG limit from all of 2000-2009 | It describes the records and scores no model. From Phase 5, limits must be set again from each split's training years | Use one split's training years | 1B |
 | 2026-12-25 | The 550 mm value (Uttara Kannada, 11 Aug 2007) stays, still flagged | IMERG's highest cell in that district that day is 16.8 mm. That adds doubt but proves nothing: IMERG is also far below IMD there on 8-10 Aug. Phase 6 still runs with and without it | Remove it because IMERG disagrees | 1B |
+| 2026-12-25 | Save the raw 3-hour and 6-hour buckets for each start date, not only the 24-hour total | Any sum can be checked or redone without downloading again. About 0.2 MB a date | Save totals only | 2 |
+| 2026-12-25 | Threads only fetch; one thread decodes | ecCodes 2.51.0 crashed here when several threads decoded together | Several processes | 2 |
+| 2026-12-25 | Bucket tolerance is one storage step of the coarser bucket, read from each file. It replaces 0.5 mm | In the pilot a 6-hour bucket was at most 0.15 mm below its 3-hour bucket, never a full step (0.1 mm, sometimes 0.2). My first guess, half a step from each bucket, was too strict | Keep 0.5 mm | 2 |
+| 2026-12-25 | Keep lead 1 although all 5 members share one 0-3 hour field | Found in all 124 pilot starts. That bucket is subtracted, and each member's 0-6 hour rain is consistent with it. Leads 2 and 3 do not use it. The reason was not confirmed with NOAA | Drop lead 1 | 2 |
+| 2026-12-25 | No dates were moved, although shift -1 narrowly beat shift 0 for Kerala in 2005 alone | The fixed test (Kerala, lead 1, both years) gives shift 0. A date fault would move every area and year the same way, but the 33 districts give shift 0 in 2005 and a near tie of 0 and +1 in 2008 | Shift dates to suit one year | 2 |
+| OPEN | Owner to decide: lead 2 alone, or leads 2 and 3 | See `reports/gefs_extra_members.csv` and `reports/gefs_projection.csv`. Only 8 IMD episodes, so the evidence is weak | - | 2, for 3 |
 
 ## Phase status
 
@@ -32,8 +38,9 @@ Add a row for each real choice. Newest at the bottom.
 | 0 | checks done, awaiting review (2026-12-25) | Python 3.14.6; 23 tests passed; ruff clean; lead 2 example matches SPEC section 4. Contradictions reported, fixes applied later the same day, see the log |
 | 1 | done, Gate A approved (2026-12-25) | `reports/imd_yearly_checks.csv`, `reports/imd_over_500mm.csv`, `reports/gate_a.csv`, `reports/gate_a.png` |
 | 1B | done, awaiting review (2026-12-25) | `reports/imerg_yearly_checks.csv`, `reports/imerg_shift_test.csv`, `reports/record_agreement.csv`, `reports/record_disagreements.csv`, `reports/record_yearly_extremes.csv`, `reports/record_agreement.png` |
+| 2 | done, awaiting review and the extra-members decision (2026-12-25) | `reports/gefs_pilot_log.csv`, `reports/gefs_timing.csv`, `reports/gefs_index_sizes.csv`, `reports/gefs_projection.csv`, `reports/gefs_shift_test.csv`, `reports/gefs_extra_members.csv`, `reports/gefs_pilot_reference.csv`, `reports/gate_b_*.csv`, `reports/gate_b_map.png` |
 
 ## Gate results
 
 - Gate A (enough episodes): PASS by the SPEC rule at 64.5 mm (fewest 29 episodes in any window with a 2-day gap). Approved by the owner on 2026-12-25
-- Gate B (dates line up):
+- Gate B (dates line up): PASS on the pilot. Kerala, lead 1, July-August 2005 and 2008: shift 0 highest at 0.691, next 0.626 at shift -1. Weak point: in 2005 alone shift -1 was slightly higher (0.784 against 0.761). Repeat the test on all development years in Phase 3. Awaiting the owner's review

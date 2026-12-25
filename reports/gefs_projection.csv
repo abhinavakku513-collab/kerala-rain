@@ -1,0 +1,3 @@
+option,start_dates,mb_per_start,total_gb,hours_mean,hours_min,hours_max,compared_with_25_gb
+lead 2,2440,9.101,22.207,3.266,2.800,3.564,0.888
+leads 2 and 3,2460,16.617,40.576,4.330,4.200,4.564,1.623

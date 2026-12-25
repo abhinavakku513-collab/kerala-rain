@@ -58,8 +58,13 @@ def needed_buckets(lead: int) -> set[Bucket]:
     return {b for _, b in bucket_terms(lead)}
 
 
-def accumulate(buckets: dict[Bucket, np.ndarray], lead: int, tol_mm: float = 0.5) -> np.ndarray:
-    """24-hour rain in mm. Fails loudly on absent, missing, infinite or inconsistent buckets."""
+def accumulate(buckets: dict[Bucket, np.ndarray], lead: int, tol_mm: float = 0.11) -> np.ndarray:
+    """24-hour rain in mm. Fails loudly on absent, missing, infinite or inconsistent buckets.
+
+    GEFS stores rain in steps, usually 0.1 mm, so a 6-hour bucket can be just under one
+    step below the 3-hour bucket inside it.
+    `gefs.daily_rain` passes the real step of each file.
+    """
     missing = needed_buckets(lead) - set(buckets)
     if missing:
         raise KeyError(f"missing APCP buckets: {sorted(missing)}")

@@ -57,9 +57,9 @@ Do not upload raw IMD data to GitHub. Share the download script instead.
 ## Not confirmed: check these yourself
 
 1. **No real rainfall or forecast file was opened** while making this pack. Phases 1 and 2 do that.
-2. The exact text inside the `.idx` files. `parse_idx` expects forms like `24-30 hour acc fcst` and stops with an error on anything else.
+2. Resolved in Phase 2: the `.idx` text is what `parse_idx` expects, for example `10:4029382:d=2005070100:APCP:surface:24-30 hour acc fcst:ENS=low-res ctl`. Real lines are now in `tests/test_gefs.py`.
 3. How long after 00 UTC a GEFS run becomes available. Needed before claiming a real notice time.
-4. The 25 GB download estimate.
+4. Resolved in Phase 2: lead 2 needs about 22 GB, close to the 25 GB estimate; leads 2 and 3 need about 41 GB (`reports/gefs_projection.csv`).
 5. Whether enough extreme episodes exist (Gate A).
 6. Resolved in Phase 1B: IMERG covers all of 2000. The catalogue page still gives two different start dates.
 7. Whether CSGD, extra members or moisture inputs help here. They are tests, not promises.

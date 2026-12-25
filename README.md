@@ -8,7 +8,7 @@ Turns past weather forecasts into the chance of heavy rain (gridded rainfall of 
 | 115.6 mm or more (very heavy) | Secondary, limited evidence |
 | 204.5 mm or more (extremely heavy) | Counts only, no miss-rate target |
 
-**Status:** Phases 1 and 1B done, and Gate A passed at 64.5 mm. IMD and IMERG rainfall are downloaded, checked and compared. There are no forecast results yet.
+**Status:** Phases 1, 1B and 2 done. Gate A passed at 64.5 mm. Gate B passed on a four-month forecast pilot. The full forecast download has not started and no model has been trained.
 
 ## Set up
 
@@ -36,7 +36,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
    pytest -q
    git init
    ```
-   Expect 80 passed, or 79 passed and 1 skipped without the `truth` extra.
+   Expect 110 passed. Without the `truth` extra, one is skipped.
 4. Start Claude Code, type `/` and check that the eight project skills are listed.
 5. Open `docs/PROMPTS.md`. Paste **one phase at a time**, starting with Phase 0.
 
@@ -56,7 +56,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
 ## Two gates before you invest time
 
 - **Gate A (Phase 1):** are there enough separate heavy-rain episodes in Kerala? **Passed** at 64.5 mm.
-- **Gate B (Phase 2):** do the forecast and rainfall dates really line up?
+- **Gate B (Phase 2):** do the forecast and rainfall dates really line up? **Passed** on the pilot; to be repeated on all development years.
 
 If either fails, stop and decide what to change. Do not build past a failed gate.
 
