@@ -1,0 +1,15 @@
+district,years,wettest_1_day_rank_correlation,wettest_7_day_rank_correlation
+Alappuzha,10,-0.2121,0.4061
+Ernakulam,10,0.7333,0.4303
+Idukki,10,0.1394,0.5758
+Kannur,10,0.3091,-0.1152
+Kasaragod,10,0.2242,0.0182
+Kollam,10,-0.3091,0.4788
+Kottayam,10,0.4424,0.4667
+Kozhikode,10,0.2364,0.6242
+Malappuram,10,0.6727,0.5394
+Palakkad,10,0.6242,0.3576
+Pathanamthitta,10,0.2970,0.8182
+Thiruvananthapuram,10,-0.3212,-0.0182
+Thrissur,10,0.5515,0.1030
+Wayanad,10,0.4545,0.0909

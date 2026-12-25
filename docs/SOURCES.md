@@ -26,7 +26,7 @@ Do not upload raw IMD data to GitHub. Share the download script instead.
 
 | Source | How it is used | Check |
 |---|---|---|
-| [IMERG V07 on Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07) | Second rainfall record. Half-hourly, mm per hour, about 0.1 degree; final step uses monthly gauges; free to use | Read |
+| [IMERG V07 on Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07) | Second rainfall record. Half-hourly, mm per hour, about 0.1 degree; final step uses monthly gauges; free to use. First image 1998-01-01; every half-hour of 1999-2019 is present and `permanent` (Final) | Read, and the collection itself counted |
 | [Kerala rainfall extremes project](https://github.com/eldho-joshy/kerala-rainfall-extremes) | Evidence that records disagree: only 4 of 14 districts agree on yearly 7-day extremes. Uses CHIRPS, IMD and ERA5-Land, not IMERG | Read; a personal project, not peer reviewed |
 | [Rainfall datasets in the Western Ghats](https://www.authorea.com/doi/full/10.22541/au.170602005.51700650/v1) | States that IMD grids underestimate high-altitude rain | Excerpt; preprint |
 | [Topographical similarity for rain, arXiv:1912.11827](https://arxiv.org/abs/1912.11827) | Closest earlier version of the borrowing idea, and the pretest. Says heavy rain is not well handled | Read through a page summary |
@@ -61,6 +61,6 @@ Do not upload raw IMD data to GitHub. Share the download script instead.
 3. How long after 00 UTC a GEFS run becomes available. Needed before claiming a real notice time.
 4. The 25 GB download estimate.
 5. Whether enough extreme episodes exist (Gate A).
-6. IMERG coverage for June 2000. The catalogue page gives two different start dates.
+6. Resolved in Phase 1B: IMERG covers all of 2000. The catalogue page still gives two different start dates.
 7. Whether CSGD, extra members or moisture inputs help here. They are tests, not promises.
 8. That nobody has published this exact combination. Repeat the search before making any novelty claim.

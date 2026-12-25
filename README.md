@@ -8,7 +8,7 @@ Turns past weather forecasts into the chance of heavy rain (gridded rainfall of 
 | 115.6 mm or more (very heavy) | Secondary, limited evidence |
 | 204.5 mm or more (extremely heavy) | Counts only, no miss-rate target |
 
-**Status:** Phase 1 done and Gate A passed at 64.5 mm. IMD rainfall is downloaded and checked. There are no forecast results yet.
+**Status:** Phases 1 and 1B done, and Gate A passed at 64.5 mm. IMD and IMERG rainfall are downloaded, checked and compared. There are no forecast results yet.
 
 ## Set up
 
@@ -36,7 +36,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
    pytest -q
    git init
    ```
-   Expect 64 passed.
+   Expect 80 passed, or 79 passed and 1 skipped without the `truth` extra.
 4. Start Claude Code, type `/` and check that the eight project skills are listed.
 5. Open `docs/PROMPTS.md`. Paste **one phase at a time**, starting with Phase 0.
 

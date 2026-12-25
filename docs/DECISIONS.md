@@ -17,6 +17,13 @@ Add a row for each real choice. Newest at the bottom.
 | 2026-12-25 | REQUIRED: run Phase 6 with and without the 550 mm value (Uttara Kannada, 11 Aug 2007) and report both | It looks doubtful and sits in a helper district, so borrowing results must not depend on it | Run once with the value kept | 1, for 6 |
 | 2026-12-25 | Applied the 14 Phase 0 review fixes: bad numbers refused in CSGD and rain totals, unfair IMERG limits refused, absent or missing days refused in Gate A, wording and test rules clarified | Found by the Phase 0 review; most had not been applied before | Leave as notes | 0 |
 | 2026-12-25 | Minimum weighted evidence is the larger of 10 and `alerts.min_episodes(alpha)` | Keeps recency weighting to the same standard as Gate A | Use the mathematical minimum alone (9 for a 10% target) | 0, for 7 |
+| 2026-12-25 | Use only IMERG images marked `permanent` (Final run), band `precipitation` | SPEC names the Final product, and the collection also holds Late-run images. All 2000-2019 images are `permanent` | Accept any status | 1B |
+| 2026-12-25 | Sum the 48 half-hours on Earth Engine, then average 0.1 degree pixels to IMD cells locally, weighting each pixel by its overlap | The two grids do not nest: a cell covers 2.5 x 2.5 pixels. Local averaging can be tested exactly and keeps the fine data | Average on Earth Engine; use only pixels whose centre is inside | 1B |
+| 2026-12-25 | A label is missing unless each of its 48 images exists once and every pixel has 48 valid values. A cell is missing if any contributing pixel is | A part-day total would look like a real, drier day. Nothing was missing in 2000-2019, so this costs nothing | Scale up part-days; treat gaps as zero | 1B |
+| 2026-12-25 | APPROVED by the owner: download every month, not only June to September | Matches the IMD table and avoids a second download if October to December is added | June to September only | 1B |
+| 2026-12-25 | Keep IMD and IMERG side by side in a new file, `district_daily_both.parquet` | Rerunning `check_imd.py` rewrites the IMD file and would remove the IMERG columns | Add columns to the IMD file | 1B |
+| 2026-12-25 | For the 2000-2009 description only, set each IMERG limit from all of 2000-2009 | It describes the records and scores no model. From Phase 5, limits must be set again from each split's training years | Use one split's training years | 1B |
+| 2026-12-25 | The 550 mm value (Uttara Kannada, 11 Aug 2007) stays, still flagged | IMERG's highest cell in that district that day is 16.8 mm. That adds doubt but proves nothing: IMERG is also far below IMD there on 8-10 Aug. Phase 6 still runs with and without it | Remove it because IMERG disagrees | 1B |
 
 ## Phase status
 
@@ -24,6 +31,7 @@ Add a row for each real choice. Newest at the bottom.
 |---|---|---|
 | 0 | checks done, awaiting review (2026-12-25) | Python 3.14.6; 23 tests passed; ruff clean; lead 2 example matches SPEC section 4. Contradictions reported, fixes applied later the same day, see the log |
 | 1 | done, Gate A approved (2026-12-25) | `reports/imd_yearly_checks.csv`, `reports/imd_over_500mm.csv`, `reports/gate_a.csv`, `reports/gate_a.png` |
+| 1B | done, awaiting review (2026-12-25) | `reports/imerg_yearly_checks.csv`, `reports/imerg_shift_test.csv`, `reports/record_agreement.csv`, `reports/record_disagreements.csv`, `reports/record_yearly_extremes.csv`, `reports/record_agreement.png` |
 
 ## Gate results
 
