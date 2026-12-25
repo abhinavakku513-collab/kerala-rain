@@ -1,8 +1,14 @@
-# Kerala Extreme-Rain Risk Forecaster: start here
+# Kerala Heavy-Rain Risk Forecaster: start here
 
-Turns past weather forecasts into the chance of extreme rain for each Kerala district, picks an alert level that aims to miss no more than 10% of extreme events, and tests whether the answer holds when rainfall records disagree.
+Turns past weather forecasts into the chance of heavy rain (gridded rainfall of at least 64.5 mm in a day) for each Kerala district, picks an alert level that targets a 10% miss rate, and tests whether the answer holds when rainfall records disagree.
 
-**Status:** starter pack. No results yet. The core date, rain-total and alert code is written and tested on made-up data. It has not been run on the real rainfall or forecast files.
+| Level | Role |
+|---|---|
+| 64.5 mm or more (heavy) | Main target |
+| 115.6 mm or more (very heavy) | Secondary, limited evidence |
+| 204.5 mm or more (extremely heavy) | Counts only, no miss-rate target |
+
+**Status:** Phase 1 done and Gate A passed at 64.5 mm. IMD rainfall is downloaded and checked. There are no forecast results yet.
 
 ## Set up
 
@@ -30,7 +36,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
    pytest -q
    git init
    ```
-   Expect 23 passed.
+   Expect 64 passed.
 4. Start Claude Code, type `/` and check that the eight project skills are listed.
 5. Open `docs/PROMPTS.md`. Paste **one phase at a time**, starting with Phase 0.
 
@@ -49,7 +55,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
 
 ## Two gates before you invest time
 
-- **Gate A (Phase 1):** are there enough separate extreme-rain episodes in Kerala?
+- **Gate A (Phase 1):** are there enough separate heavy-rain episodes in Kerala? **Passed** at 64.5 mm.
 - **Gate B (Phase 2):** do the forecast and rainfall dates really line up?
 
 If either fails, stop and decide what to change. Do not build past a failed gate.

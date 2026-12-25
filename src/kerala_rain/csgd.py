@@ -21,6 +21,11 @@ class SimplifiedCSGD:
     def fit(self, mean, spread, rain, weight=None):
         m, z, y = (np.asarray(v, float) for v in (mean, spread, rain))
         w = np.ones_like(y) if weight is None else np.asarray(weight, float)
+        for name, v in (("mean", m), ("spread", z), ("rain", y), ("weight", w)):
+            if v.shape != y.shape:
+                raise ValueError(f"{name} and rain differ in length")
+            if not np.isfinite(v).all():
+                raise ValueError(f"{name} has missing or infinite values: drop and count them first")
         dry = y < 0.1
 
         def loss(q):

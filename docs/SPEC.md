@@ -4,7 +4,7 @@ Why it changed: see `GAPS.md`.
 
 ## 1. Problem statement
 
-> Rain forecasts can miss how extreme Kerala's heaviest days will be, and a single rainfall number does not show how likely a dangerous day is. The rainfall records used to judge forecasts also disagree about which days were extreme. Can we build district-level probabilities and alerts for extreme rain that stay trustworthy when the records disagree?
+> Rain forecasts can miss how heavy Kerala's wettest days will be, and a single rainfall number does not show how likely a dangerous day is. The rainfall records used to judge forecasts also disagree about which days had heavy rain. Can we build district-level probabilities and alerts for heavy rain (gridded rainfall of at least 64.5 mm in a day) that stay trustworthy when the records disagree?
 
 **Who it could help:** district officials and planners who must choose between a missed warning and a false alarm. The project makes that trade-off visible.
 
@@ -14,7 +14,7 @@ Why it changed: see `GAPS.md`.
 
 1. Can corrected forecasts beat the raw forecast and simple statistics at district level?
 2. **Main question:** do the conclusions change with the rainfall record? Does the best method, its skill or its miss rate differ between IMD and IMERG, and on days when they disagree?
-3. Does borrowing from similar Western Ghats districts help with Kerala's extremes, and when does it hurt?
+3. Does borrowing from similar Western Ghats districts help with Kerala's heavy rain, and when does it hurt?
 4. When we target a 10% miss rate, what miss rate do we get on unseen years, and how many false alarms does it cost?
 
 ## 3. Data
@@ -50,7 +50,17 @@ Links, licences and what was checked are in `SOURCES.md`.
 
 **Event.** District value at or above a threshold: 64.5 mm (heavy), 115.6 mm (very heavy), 204.5 mm (extremely heavy). These are IMD's category limits for single stations. Gridded values smooth out peaks, so always write "gridded rainfall of at least X mm", not "IMD would have declared a warning".
 
+**Role of each threshold** (fixed at Gate A):
+
+| Threshold | Role |
+|---|---|
+| 64.5 mm | **Main target.** Probabilities, alerts and the 10% miss-rate target |
+| 115.6 mm | Secondary, always marked "limited evidence". Too few episodes in the 2010-2012 and 2011-2013 windows |
+| 204.5 mm | Counts only. No model and no miss-rate target |
+
 **Event in IMERG.** IMERG can be biased over the Western Ghats, so the same mm limit would be unfair. For each district and split, use the IMERG limit that gives the same number of events as IMD in the **training years**. This asks whether both records pick the same days, not whether they show the same mm.
+
+No fair IMERG limit exists if IMD has no training event, if the limit would be 0 mm or less, or if ties give IMERG more than 1.5 times the IMD events. List and count those districts; never drop them silently.
 
 **Agreed event:** both records show an event. **Disputed event:** only one does.
 
@@ -67,7 +77,9 @@ For each threshold, count Kerala episodes in every 3-year calibration window use
 - **Watch for merging:** in an active monsoon, frequent heavy-rain days can join into one very long episode. Report counts and the longest episode for gaps of 0, 1 and 2 days. Choose the gap here, before any modelling, and record why.
 - If no threshold passes, stop. Options: add October-December, or drop the miss-rate target and report probabilities only.
 
-Counting events uses the test years' observations, not any model result. It is recorded openly as the one exception.
+**Outcome (approved 2026-12-25): PASS.** Main threshold 64.5 mm, episode gap 2 days, with at least 29 episodes in every window (`reports/gate_a.csv`).
+
+**What may be read from the test years.** Before Phase 8, observed rainfall from 2010-2019 may be used only for data checks, date checks and this Gate A count, because none of these involve a model. This matches rule 4 in `CLAUDE.md`.
 
 ## 6. Method
 
@@ -100,10 +112,10 @@ It has two switches, tested separately and together.
 2. Describe each district by mean elevation, relief (90th minus 10th percentile), distance to the coast, mean June-September rain and 95th-percentile daily rain. Rain descriptions use **training years only**.
 3. Standardise these and measure how different each helper district is from its closest Kerala match, giving distance `d`.
 4. Weight each helper's rows by `exp(-d^2 / (2 * tau^2))`. Kerala rows get weight 1. Choose `tau` from 0.5, 1 and 2 on development years.
-5. Train a separate model for each threshold.
+5. Train a separate model for 64.5 mm and for 115.6 mm (limited evidence). 204.5 mm gets no model.
 6. **Pretest:** borrow only if it gives a better Brier score than Kerala alone on held-out years inside the training period. Otherwise fall back to Kerala only. Record how often it falls back.
 7. Correct the probabilities with logistic calibration fitted on **year-by-year held-out predictions within the training years**. Never use the three alert-calibration years for this.
-8. **Last of all**, put the calibrated probabilities in order: chance of 204.5 mm <= chance of 115.6 mm <= chance of 64.5 mm. Doing this before calibration could undo it.
+8. **Last of all**, put the calibrated probabilities in order: chance of 115.6 mm <= chance of 64.5 mm. Doing this before calibration could undo it.
 
 **The comparison that proves it:** neither switch, A only, B only, and both. Also compare borrowing with all districts weighted equally. Same rows, model type, features and settings.
 
@@ -118,7 +130,7 @@ If `trust = 0` or no borrowing wins on development years, use that. A simpler wi
 - Observed rain over the previous 3 and 7 days, ending at label I-1
 - One planned extra comparison: precipitable water (`pwat_eatm`), CAPE (`cape_sfc`) and low-level wind (`ugrd_pres`)
 
-**Alert level.** Conformal risk control on episodes, in `alerts.py`. It targets an average miss rate of 10% or less if future episodes resemble the calibration ones. Climate, gauges and the 2018-2019 floods may break that assumption, which is why the measured rate is always shown. A version giving older years less weight is tested beside it.
+**Alert level.** Conformal risk control on episodes, in `alerts.py`. It targets an average miss rate of 10% or less if future episodes resemble the calibration ones. Climate, gauges and the 2018-2019 floods may break that assumption, which is why the measured rate is always shown. A version giving older years less weight is tested beside it. Gate A stays at 10 episodes. If the weighted evidence is below the minimum, report "always alert: too little evidence" and do not present it as a result.
 
 ## 7. How it is judged
 
@@ -129,7 +141,9 @@ If `trust = 0` or no borrowing wins on development years, use that. A simpler wi
 | Are alerts useful? | Miss rate, false alarm ratio, CSI, alerts per district per season |
 | Does the answer depend on the record? | All scores against IMD and IMERG separately; miss rate for agreed and disputed events; whether the method ranking changes |
 | Would acting on it help? | Relative value for cost-loss ratios from 0.01 to 0.5, with no invented Kerala costs |
-| Is the difference real? | 95% intervals from resampling whole weeks across all districts together |
+| Is the difference real? | 95% intervals from resampling whole weeks across all districts together, and again with 2-week blocks |
+
+**Limit of weekly resampling.** An episode can cross a week boundary or last longer than a week, so weekly resampling can split one episode and make intervals too narrow. Phase 7 must therefore also show intervals from 2-week blocks.
 
 **Success** means finishing with an honest answer to all four questions. It does not require your method to win.
 
@@ -148,9 +162,9 @@ Never report accuracy. Never report a score without the number of events and epi
 
 **Your contribution, in safe wording**
 
-> A multi-season test of whether extreme-rain probabilities and alerts for Kerala's districts still hold when the rainfall records disagree, with a method that trains more cautiously on disputed days and borrows from similar districts only when that helps.
+> A multi-season test of whether heavy-rain probabilities and alerts for Kerala's districts still hold when the rainfall records disagree, with a method that trains more cautiously on disputed days and borrows from similar districts only when that helps.
 
-**One line:** "I tested whether extreme-rain alerts can be trusted when even the rainfall records disagree."
+**One line:** "I tested whether heavy-rain alerts can be trusted when even the rainfall records disagree."
 
 Say "I did not find an existing project combining these" only if you have repeated the search yourself. Do not say "first" or "never done before".
 

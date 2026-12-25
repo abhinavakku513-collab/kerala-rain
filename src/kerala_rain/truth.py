@@ -10,19 +10,28 @@ from __future__ import annotations
 
 import numpy as np
 
+MAX_EVENT_RATIO = 1.5  # IMERG events allowed per IMD event before a limit is unfair
+
 
 def matched_threshold(imd_train, imerg_train, limit_mm: float) -> float:
     """IMERG limit with about the same event frequency as IMD at `limit_mm`.
 
-    Use training years and one district at a time. NaN means IMD had no event,
-    so no fair limit exists.
+    Use training years and one district at a time. NaN means no fair limit exists:
+    IMD had no event, the limit would be 0 mm or less (true on dry days), or ties
+    would give IMERG more than MAX_EVENT_RATIO times the IMD events.
+
+    Callers must list and count the districts that get NaN, never drop them silently.
     """
     a, b = np.asarray(imd_train, float), np.asarray(imerg_train, float)
     if a.shape != b.shape:
         raise ValueError("records must cover the same days")
     ok = ~(np.isnan(a) | np.isnan(b))
     k = int((a[ok] >= limit_mm).sum())
-    return float(np.sort(b[ok])[-k]) if k else float("nan")
+    if k == 0:
+        return float("nan")
+    limit = float(np.sort(b[ok])[-k])
+    unfair = limit <= 0 or int((b[ok] >= limit).sum()) > MAX_EVENT_RATIO * k
+    return float("nan") if unfair else limit
 
 
 def agreement(event_a, event_b) -> dict[str, float]:

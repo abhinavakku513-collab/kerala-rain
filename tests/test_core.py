@@ -205,3 +205,42 @@ def test_same_name_in_another_state_is_ignored():
     assert len(out) == 33 and "Chhattisgarh" not in set(out.ST_NM)
     with pytest.raises(ValueError):
         study_districts(g.iloc[1:])
+
+
+@pytest.mark.parametrize("bad", [float("nan"), float("inf")])
+@pytest.mark.parametrize("which", ["mean", "spread", "rain", "weight"])
+def test_csgd_refuses_missing_or_infinite_input(which, bad):
+    data = {k: np.full(20, 5.0) for k in ("mean", "spread", "rain", "weight")}
+    data[which][3] = bad
+    with pytest.raises(ValueError, match=which):
+        csgd.SimplifiedCSGD().fit(**data)
+
+
+@pytest.mark.parametrize("which", ["spread", "rain", "weight"])
+def test_csgd_refuses_unequal_lengths(which):
+    data = {k: np.full(20, 5.0) for k in ("mean", "spread", "rain", "weight")}
+    data[which] = data[which][:1]  # length 1 would otherwise be stretched silently
+    with pytest.raises(ValueError, match="length"):
+        csgd.SimplifiedCSGD().fit(**data)
+
+
+@pytest.mark.parametrize("bad", [float("nan"), float("inf")])
+@pytest.mark.parametrize("bucket", sorted(windows.needed_buckets(2)))
+def test_accumulate_refuses_missing_or_infinite_rain(bucket, bad):
+    b = {k: np.full(3, 20.0) for k in windows.needed_buckets(2)}
+    b[(24, 27)] = np.full(3, 10.0)
+    b[(51, 54)] = np.full(3, np.nan)  # not needed for lead 2, so it must not matter
+    assert windows.accumulate(b, 2).tolist() == [90, 90, 90]
+    b[bucket] = np.array([1.0, bad, 1.0])
+    with pytest.raises(ValueError, match="missing or infinite"):
+        windows.accumulate(b, 2)
+
+
+def test_matched_threshold_refuses_unfair_limits():
+    imd = np.array([120, 120, 1, 1, 1, 1, 1, 1.0])
+    assert truth.matched_threshold(imd, [9, 8, 7, 0, 0, 0, 0, 0], 115.6) == 8
+    # two IMD events but only one wet IMERG day: the limit would be 0 mm, true every day
+    assert np.isnan(truth.matched_threshold(imd, [9, 0, 0, 0, 0, 0, 0, 0], 115.6))
+    # ties: 3 IMERG events for 2 IMD events is exactly 1.5 times and allowed, 4 is not
+    assert truth.matched_threshold(imd, [9, 8, 8, 0, 0, 0, 0, 0], 115.6) == 8
+    assert np.isnan(truth.matched_threshold(imd, [9, 8, 8, 8, 0, 0, 0, 0], 115.6))

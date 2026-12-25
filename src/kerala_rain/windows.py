@@ -59,16 +59,19 @@ def needed_buckets(lead: int) -> set[Bucket]:
 
 
 def accumulate(buckets: dict[Bucket, np.ndarray], lead: int, tol_mm: float = 0.5) -> np.ndarray:
-    """24-hour rain in mm. Fails loudly on missing or inconsistent buckets."""
+    """24-hour rain in mm. Fails loudly on absent, missing, infinite or inconsistent buckets."""
     missing = needed_buckets(lead) - set(buckets)
     if missing:
         raise KeyError(f"missing APCP buckets: {sorted(missing)}")
+    bad = [b for b in sorted(needed_buckets(lead)) if not np.isfinite(buckets[b]).all()]
+    if bad:
+        raise ValueError(f"missing or infinite rain in APCP buckets: {bad}")
     s, _ = window_hours(lead)
     six, three = np.asarray(buckets[(s - 3, s + 3)]), np.asarray(buckets[(s - 3, s)])
     if np.any(six < three - tol_mm):
         raise ValueError("a 6-hour bucket is smaller than the 3-hour bucket inside it")
     total = sum(sign * np.asarray(buckets[b], dtype="float64") for sign, b in bucket_terms(lead))
-    if np.nanmin(total) < -tol_mm:
+    if np.min(total) < -tol_mm:
         raise ValueError("negative 24-hour rain: bucket meaning is probably wrong")
     return np.clip(total, 0, None)
 
@@ -86,7 +89,7 @@ def imerg_window(label: date) -> tuple[datetime, datetime]:
 def lagged_sources(label: date) -> list[tuple[date, int]]:
     """(init date, lead) pairs that predict the same rain day.
 
-    The second is one day older: free extra members, but treat it as a separate
-    group because it is usually less accurate.
+    The second is one day older. It adds 5 members but roughly doubles the
+    download. Treat it as a separate group because it is usually less accurate.
     """
     return [(label - timedelta(days=lead), lead) for lead in (2, 3)]

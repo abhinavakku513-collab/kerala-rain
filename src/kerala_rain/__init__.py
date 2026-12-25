@@ -1,1 +1,1 @@
-"""Kerala extreme-rain probabilities. See docs/SPEC.md."""
+"""Kerala heavy-rain probabilities. See docs/SPEC.md."""

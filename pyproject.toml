@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "kerala-rain"
 version = "0.2.0"
-description = "District-level probabilities of extreme rain for Kerala"
+description = "District-level probabilities of heavy rain (64.5 mm or more) for Kerala"
 requires-python = ">=3.11"
 dependencies = [
   "numpy", "pandas", "pyarrow", "xarray", "imdlib>=0.4",
@@ -23,4 +23,4 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["src", "scripts"]
