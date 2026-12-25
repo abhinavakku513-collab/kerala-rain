@@ -14,7 +14,7 @@ Add a row for each real choice. Newest at the bottom.
 
 | Phase | Status | Evidence |
 |---|---|---|
-| 0 | not started | |
+| 0 | checks done, awaiting review (2026-12-25) | Python 3.14.6; 23 tests passed; ruff clean; lead 2 example matches SPEC section 4. Contradictions reported, none fixed yet |
 
 ## Gate results
 
