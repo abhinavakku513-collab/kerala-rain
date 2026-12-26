@@ -1,12 +1,12 @@
 # Lock file for the final test (2010-2019)
 
-**State: DRAFT. The owner's decisions are in; the 2010-2019 extra fields are downloaded and built, with no source gap. The test has not been run. No model result for 2010-2019 exists.**
+**State: LOCKED. The owner's decisions are in; the 2010-2019 extra fields are downloaded and built, with no source gap. The test has not been run. No model result for 2010-2019 exists.**
 
 Everything below was chosen on 2006-2009. Once the state line says LOCKED, only the table below and the result may be filled in.
 
 | Item to fill in before unlocking | Value |
 |---|---|
-| Commit ID | *(owner fills in after committing)* |
+| Commit ID | 5c9d0de6c732352e7d2325e9036166065b927660 |
 | Owner's decisions | Given on 2026-12-26, see section 7 |
 | Date of the test and result | *(Phase 8)* |
 
