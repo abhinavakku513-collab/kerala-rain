@@ -1,0 +1,7 @@
+years,shift -2,shift -1,shift 0,shift +1,shift +2,rain_days,shift_0_highest,label
+2021-2025,0.381713,0.593517,0.695164,0.561890,0.435265,610,True,"extra test, operational forecasts"
+2021,0.318804,0.631884,0.685962,0.458153,0.254405,122,True,"extra test, operational forecasts"
+2022,0.544787,0.685422,0.664656,0.553010,0.472056,122,False,"extra test, operational forecasts"
+2023,0.415868,0.639841,0.859481,0.746026,0.576569,122,True,"extra test, operational forecasts"
+2024,0.282137,0.514741,0.648747,0.484421,0.413208,122,True,"extra test, operational forecasts"
+2025,0.311563,0.542038,0.720997,0.625831,0.447384,122,True,"extra test, operational forecasts"

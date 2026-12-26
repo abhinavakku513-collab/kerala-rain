@@ -1,0 +1,41 @@
+test,record,against,measured,low,high,verdict,seed
+A,IMD,10%,0.150714,0.083984,0.222281,"above target, not clearly",1
+B,IMD,50%,0.364008,0.285927,0.461717,met,1
+C,IMD,climatology,-0.018210,-0.026487,-0.011223,clearly better,1
+C,IMD,corrected forecast,-0.006359,-0.009888,-0.002969,clearly better,1
+A,IMERG,10%,0.138685,0.073050,0.210898,"above target, not clearly",1
+B,IMERG,50%,0.496933,0.395529,0.595365,met,1
+C,IMERG,climatology,-0.009412,-0.016058,-0.003981,clearly better,1
+C,IMERG,corrected forecast,-0.004153,-0.006592,-0.001986,clearly better,1
+A,IMD,10%,0.150714,0.083408,0.224606,"above target, not clearly",2
+B,IMD,50%,0.364008,0.289965,0.457354,met,2
+C,IMD,climatology,-0.018210,-0.026923,-0.011564,clearly better,2
+C,IMD,corrected forecast,-0.006359,-0.009991,-0.003228,clearly better,2
+A,IMERG,10%,0.138685,0.075841,0.207299,"above target, not clearly",2
+B,IMERG,50%,0.496933,0.401425,0.604939,met,2
+C,IMERG,climatology,-0.009412,-0.015988,-0.004064,clearly better,2
+C,IMERG,corrected forecast,-0.004153,-0.006654,-0.001966,clearly better,2
+A,IMD,10%,0.150714,0.083538,0.226412,"above target, not clearly",3
+B,IMD,50%,0.364008,0.287057,0.452501,met,3
+C,IMD,climatology,-0.018210,-0.026262,-0.011195,clearly better,3
+C,IMD,corrected forecast,-0.006359,-0.009945,-0.002976,clearly better,3
+A,IMERG,10%,0.138685,0.076209,0.207645,"above target, not clearly",3
+B,IMERG,50%,0.496933,0.404938,0.602216,met,3
+C,IMERG,climatology,-0.009412,-0.015524,-0.004048,clearly better,3
+C,IMERG,corrected forecast,-0.004153,-0.006703,-0.001946,clearly better,3
+A,IMD,10%,0.150714,0.083769,0.230035,"above target, not clearly",4
+B,IMD,50%,0.364008,0.286284,0.455363,met,4
+C,IMD,climatology,-0.018210,-0.026368,-0.011184,clearly better,4
+C,IMD,corrected forecast,-0.006359,-0.009870,-0.003219,clearly better,4
+A,IMERG,10%,0.138685,0.075142,0.210959,"above target, not clearly",4
+B,IMERG,50%,0.496933,0.402526,0.604425,met,4
+C,IMERG,climatology,-0.009412,-0.016029,-0.003801,clearly better,4
+C,IMERG,corrected forecast,-0.004153,-0.006519,-0.001969,clearly better,4
+A,IMD,10%,0.150714,0.082947,0.227946,"above target, not clearly",5
+B,IMD,50%,0.364008,0.284904,0.451096,met,5
+C,IMD,climatology,-0.018210,-0.026399,-0.011348,clearly better,5
+C,IMD,corrected forecast,-0.006359,-0.009965,-0.003210,clearly better,5
+A,IMERG,10%,0.138685,0.073282,0.208449,"above target, not clearly",5
+B,IMERG,50%,0.496933,0.395059,0.601654,met,5
+C,IMERG,climatology,-0.009412,-0.015583,-0.003818,clearly better,5
+C,IMERG,corrected forecast,-0.004153,-0.006561,-0.002002,clearly better,5

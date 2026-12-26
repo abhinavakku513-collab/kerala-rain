@@ -1,0 +1,8 @@
+init_date,target_label,district,chance,imd_max_mm,imerg_max_mm,imerg_limit_mm,imd,imerg,Signal,Strong signal,label
+2024-07-25,2024-07-27,Wayanad,0.258494,78.482025,22.502550,49.967999,1.000000,0.000000,True,False,"extra test, operational forecasts"
+2024-07-26,2024-07-28,Wayanad,0.234986,8.746434,24.431850,49.967999,0.000000,0.000000,True,False,"extra test, operational forecasts"
+2024-07-27,2024-07-29,Wayanad,0.406753,25.666334,24.005299,49.967999,0.000000,0.000000,True,True,"extra test, operational forecasts"
+2024-07-28,2024-07-30,Wayanad,0.608533,209.568390,141.787045,49.967999,1.000000,1.000000,True,True,"extra test, operational forecasts"
+2024-07-29,2024-07-31,Wayanad,0.081744,33.180527,37.876149,49.967999,0.000000,0.000000,True,False,"extra test, operational forecasts"
+2024-07-30,2024-08-01,Wayanad,0.012073,38.368492,42.510199,49.967999,0.000000,0.000000,False,False,"extra test, operational forecasts"
+2024-07-31,2024-08-02,Wayanad,0.060869,42.526188,31.433199,49.967999,0.000000,0.000000,True,False,"extra test, operational forecasts"

@@ -12,6 +12,7 @@ The full IMD dataset is not in this repository. Short extracts are included for 
 | `record_disagreements.csv` | District values on the days when IMD and IMERG differ most |
 | `extra_dropped.csv` | District values on one rain day left out of a comparison |
 | `final_worst_cases.csv` | District values on the days of the worst misses and false alarms |
+| `final_2021_2025/wayanad_2024.csv` | District values for Wayanad on seven rain days in July and August 2024 |
 | `imd_yearly_checks.csv` | The largest value of each year |
 | `trace_rows.csv` | District values in five rows checked against the raw files |
 | `gate_b_amounts.csv` | Average rain in the forecast pilot |

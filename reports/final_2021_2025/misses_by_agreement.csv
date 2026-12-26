@@ -1,0 +1,7 @@
+threshold_mm,rule,events,missed,episodes,event_seen_by,miss_rate,evidence,label
+64.500000,Signal,441,17,46,both records,0.038549,main,"extra test, operational forecasts"
+64.500000,Strong signal,441,229,46,both records,0.519274,main,"extra test, operational forecasts"
+64.500000,Signal,342,33,55,IMD only,0.096491,main,"extra test, operational forecasts"
+64.500000,Strong signal,342,243,55,IMD only,0.710526,main,"extra test, operational forecasts"
+64.500000,Signal,331,40,62,IMERG only,0.120846,main,"extra test, operational forecasts"
+64.500000,Strong signal,331,297,62,IMERG only,0.897281,main,"extra test, operational forecasts"

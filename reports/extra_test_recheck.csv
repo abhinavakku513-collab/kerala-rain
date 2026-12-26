@@ -1,0 +1,8 @@
+table,rows,numbers,largest_gap,same,not_rebuilt
+signals,24,816,4.967155078361429e-07,True,
+brier,192,1536,4.998200121564267e-07,True,
+brier_differences,48,144,4.990764432451222e-07,True,
+misses_by_agreement,6,24,3.764172334941307e-07,True,
+reliability,16,64,4.920634920635436e-07,True,
+counts_204,6,18,0.0,True,
+verdicts (wording),8,8,0.0,True,
