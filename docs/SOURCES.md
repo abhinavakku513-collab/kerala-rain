@@ -15,7 +15,7 @@ Checked on 25 December 2026. "Read" means the page or file itself was opened. "E
 | [IMDLIB](https://github.com/iamsaswata/imdlib) | Version 0.4.0 installs; `imd.load('rain', y1, y2)`; missing values become NaN | MIT (the code, not the data) | Read; library installed, data not downloaded |
 | [DataMeet districts](https://github.com/datameet/maps/tree/master/Districts) | 641 districts, EPSG:4326; all 14 Kerala and 19 helper names match `config.py` | CC BY 2.5 India | Downloaded and tested |
 | [ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model) | 60 arc-second surface height; DOI 10.25921/fd45-gt74. Our region was cut out by NOAA's OPeNDAP server (`scripts/get_etopo.py`): 960 x 840 points, metres above EGM2008 | CC0 1.0 | Page: excerpt. Data: downloaded and checked, 2026-12-26 |
-| [IMD rainfall categories](https://internal.imd.gov.in/press_release/20240830_pr_3225.pdf) | 64.5, 115.6 and 204.5 mm limits | Not needed | Excerpt |
+| [IMD forecasting manual](https://mausam.imd.gov.in/imd_latest/contents/pdf/forecasting_sop.pdf) | 64.5, 115.6 and 204.5 mm limits | Not needed | Read, 2026-12-26. Replaces a press release link that now gives "404 not found" |
 
 **District files:** `https://raw.githubusercontent.com/datameet/maps/master/Districts/Census_2011/2011_Dist.shp` (also `.shx`, `.dbf`, `.prj`). Name column `DISTRICT`, state column `ST_NM`.
 
@@ -65,3 +65,28 @@ Do not upload raw IMD data to GitHub. Share the download script instead.
 6. Resolved in Phase 1B: IMERG covers all of 2000. The catalogue page still gives two different start dates.
 7. Whether CSGD, extra members or moisture inputs help here. They are tests, not promises.
 8. That nobody has published this exact combination. Repeat the search before making any novelty claim.
+
+## Phase 10 checks, 26 December 2026
+
+**References in `reports/REPORT.md`.** Every link was requested. Title, authors and year come from the page itself, or, where the publisher blocks automated visits, from its DOI record at Crossref (marked "record" in the report). Abstracts and project pages were read, not every full paper.
+
+| Result | Sources |
+|---|---|
+| Page opened and confirmed | arXiv 1509.03521, 1912.11827, 2208.02814, 2609.14821, 2609.31775, 2612.10419; Angus and others 2024; Pai and others 2014; LightGBM (NeurIPS 2017); the three GitHub projects; the data pages |
+| Page blocked or down, DOI record confirmed | Hamill and Scheuerer 2018; Scheuerer and Hamill 2015; Ashrit and others 2020; Nageswararao and others 2022; Guan and others 2022; Athira and others 2026; Kotlarski and others 2017 |
+| Could not be confirmed, so left out of the report | Authorea preprint on Western Ghats data sets; NOAA quantile mapping PDF; ScienceDirect S0022169421004789 |
+
+**Repeat search for similar work.** Web search, 26 December 2026. Terms:
+
+1. Kerala district heavy rainfall probability forecast machine learning GEFS reforecast post-processing
+2. conformal risk control miss rate heavy rainfall warning district India monsoon
+3. forecast verification sensitivity to rainfall observation dataset IMD gridded versus IMERG heavy rainfall forecasts India Western Ghats
+4. observation uncertainty label disagreement gauge satellite training extreme precipitation machine learning post-processing soft labels similar locations supplemental
+5. github Kerala heavy rain forecast district alert calibrated probability LightGBM IMD IMERG
+6. heavy rainfall forecast verification "choice of reference" IMD IMERG alerts probability thresholds Kerala districts multi-season reforecast
+7. GEFSv12 reforecast India district heavy rainfall probability 64.5 mm LightGBM calibration IMD gridded 2000-2019
+8. conformal risk control false negative rate extreme precipitation warning forecast
+9. heavy rainfall alerts Kerala districts miss rate false alarm ratio IMERG IMD disagreement forecast probability study
+10. observational uncertainty in forecast verification precipitation reference dataset changes model ranking ensemble forecasts extreme
+
+Close work found is listed in SPEC section 8. No project with the full combination was found. The search covered English pages only, and no paid literature database, so it can have missed work.

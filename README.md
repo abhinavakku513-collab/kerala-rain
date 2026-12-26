@@ -1,66 +1,123 @@
-# Kerala Heavy-Rain Risk Forecaster: start here
+# Kerala Heavy-Rain Risk Forecaster
 
-Turns past weather forecasts into the chance of heavy rain (gridded rainfall of at least 64.5 mm in a day) for each Kerala district, picks an alert level that targets a 10% miss rate, and tests whether the answer holds when rainfall records disagree.
+**I tested whether heavy-rain alerts can be trusted when even the rainfall records disagree.**
 
-| Level | Role |
+> This is a research prototype by a student, not a warning system. For real warnings, follow the India Meteorological Department (IMD) and the Kerala State Disaster Management Authority (KSDMA).
+
+## The problem
+
+A rain forecast gives one number for a district. It does not say how likely a dangerous day is. The rainfall records used to judge forecasts also disagree about which days had heavy rain: in the test years, about half of the heavy-rain events in one record are not in the other.
+
+This project turns past weather forecasts into the chance of **heavy rain** (gridded rainfall of at least 64.5 mm in a day) for each of Kerala's 14 districts, about one day ahead. It picks an alert level that targets a 10% miss rate. Then it checks the answer against two records, IMD (rain gauges) and NASA IMERG (mostly satellite), separately.
+
+## Main result
+
+One locked test on June to September 2010-2019, run once: 17,080 district-days, with 1,453 heavy-rain events in 116 separate rain episodes (IMD), or 1,543 events in 131 episodes (IMERG). Brackets are 95% intervals.
+
+| Question | Judged by IMD (main record) | Judged by IMERG |
+|---|---|---|
+| Better than the usual rate for the time of year? (Brier skill) | Yes, clearly: 24.9% [19.1%, 30.1%] | Yes, clearly: 13.8% [8.0%, 19.1%] |
+| Better than a simple corrected forecast? (Brier skill) | Yes, slightly: 4.5% [1.3%, 7.4%] | No clear difference: 2.7% [-0.3%, 5.5%] |
+| Miss rate per episode, when targeting 10% | 9.6% [4.7%, 15.4%]: met | 10.1% [6.1%, 14.5%]: above target, not clearly |
+| False alarm ratio (share of alerts that were false) | 86.2% | 85.6% |
+
+**In plain words:** the chances are useful, but the alerts are not ready for use. Missing few events meant an alert on 59% of season days, and about 6 in 7 alerts were false. The gain over a simple method is small, and it does not clearly hold with the second record.
+
+![Measured miss rate, share of alerts that were false, and alert days for four miss-rate targets](reports/final/alert_tradeoff_64.png)
+
+*What each miss-rate target costs. The middle panel is the false alarm ratio. Missing less always means more alerts and more false alarms.*
+
+**What did not work:** borrowing training data from similar districts gave no clear gain. Training on softer labels when the records disagree gave no clear gain against IMD in development, so it was not taken into the final test. The full story, with failures, is in [reports/REPORT.md](reports/REPORT.md).
+
+## How to run it
+
+You need Python 3.11 or newer. The exact versions below were installed on Windows with Python 3.14.
+
+**1. Install and test**
+
+```powershell
+py -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements-lock.txt
+pip install -e . --no-deps
+pytest -q
+ruff check .
+```
+
+On Linux, use `python3 -m venv .venv && source .venv/bin/activate`, then `pip install -e ".[dev]"`. If PowerShell blocks activation, run `Set-ExecutionPolicy -Scope Process RemoteSigned` first. The one skipped test belongs to the dashboard, which has its own environment.
+
+**2. Try a small data sample**
+
+```powershell
+python scripts/get_boundaries.py
+python scripts/get_etopo.py
+python scripts/get_gefs.py --limit 3
+```
+
+This fetches the district borders, the terrain and 3 forecast dates, about 55 MB in all. The last command should end with `ok 3` and `not reached 2457`: it stopped early, as asked. It also rewrites `reports/gefs_download_log.csv`. Undo that with `git checkout -- reports/gefs_download_log.csv`.
+
+**3. Look at the results.** All result tables and charts are in `reports/final/`.
+
+**4. Dashboard.** It needs `reports/final/predictions.parquet`. That file is not in this repository, so a fresh copy must do step 5 first.
+
+```powershell
+py -m venv .venv-app
+.venv-app\Scripts\python -m pip install -r requirements-app.txt
+.venv-app\Scripts\python -m pip install -e . --no-deps
+.venv-app\Scripts\python -m streamlit run app/dashboard.py
+```
+
+**5. Repeat everything (optional).** This downloads about 41 GB of forecast rain and about 22 GB of moisture and wind fields, and keeps only the cropped region. IMERG needs a free Google Earth Engine account and `pip install -e ".[truth]"`. Run in this order:
+
+```powershell
+python scripts/get_imd.py
+python scripts/get_boundaries.py
+python scripts/check_imd.py
+python scripts/get_etopo.py
+python scripts/get_imerg.py
+python scripts/add_imerg.py
+python scripts/get_gefs.py
+python scripts/check_gefs.py
+python scripts/build_table.py
+python scripts/get_extra.py
+python scripts/build_extra.py
+python scripts/get_extra.py --test-years
+python scripts/build_extra.py --test-years
+python scripts/final_test.py --unlock "unlock the test" --into reports/rerun
+```
+
+The last command repeats the saved test in a new folder and changes no saved result. On a fresh copy it ends with a missing-file message for `raw_predictions.parquet`, after the tables are saved. Compare `reports/rerun` with `reports/final`, and copy its `predictions.parquet` into `reports/final` for the dashboard. The rerun was checked on the original computer, where every prediction matched. The full download from zero on a second computer has not been tried.
+
+## Limits
+
+- **Coarse map.** One grid cell is about 28 km wide. It cannot show a hillside or predict a landslide or flood.
+- **No perfect record.** Both rainfall records are estimates, and IMERG also uses some gauges.
+- **Too many alerts.** The false alarm ratio is about 86%.
+- **The target is an average, not a promise.** Single years varied widely. The worst, 2015 against IMD, had a miss rate of 34.1% from only 11 episodes.
+- **Very heavy rain (115.6 mm or more) has limited evidence,** and there is no miss-rate result for it. 204.5 mm or more is counted only.
+- **The data end in 2019.** The 2024 Wayanad disaster is not included.
+
+## Data credits
+
+| Data | Source | Terms |
+|---|---|---|
+| Daily gridded rainfall | [India Meteorological Department](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html), Pai and others (2014), through [IMDLIB](https://github.com/iamsaswata/imdlib) | Not shared here; the script downloads it |
+| IMERG V07 Final | [NASA GPM, through Google Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07) | Free to use |
+| GEFSv12 reforecast | [NOAA, through AWS Open Data](https://registry.opendata.aws/noaa-gefs-reforecast/) | Open, with attribution |
+| District borders | [DataMeet, Census 2011](https://github.com/datameet/maps/tree/master/Districts) | CC BY 2.5 India |
+| Terrain | [NOAA ETOPO 2022](https://doi.org/10.25921/fd45-gt74) | CC0 1.0 |
+
+The idea of borrowing data from similar places is published work by others. See the related work in the [report](reports/REPORT.md).
+
+## Where things are
+
+| Path | What it holds |
 |---|---|
-| 64.5 mm or more (heavy) | Main target |
-| 115.6 mm or more (very heavy) | Secondary, limited evidence |
-| 204.5 mm or more (extremely heavy) | Counts only, no miss-rate target |
-
-**Status:** Phases 0 to 7 done on development years (2006-2009); 2010-2019 is still locked. The plan for the one final test is in `docs/TEST_LOCK.md`. Gate A passed at 64.5 mm. Gate B passed on a four-month forecast pilot. The full forecast download is complete except one start date, 2006-09-15, which NOAA cannot supply in full. The model table has 80,487 rows.
-
-## Set up
-
-Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
-
-1. Extract the zip into a new folder, such as `C:\projects\kerala-rain`.
-2. In VS Code, choose **File > Open Folder** and pick the folder that directly contains `CLAUDE.md`. If you open the folder above it, the skills will not load.
-3. In the VS Code terminal:
-
-   **Windows (PowerShell)**
-   ```powershell
-   py -m venv .venv
-   .venv\Scripts\activate
-   pip install -e ".[dev]"
-   pytest -q
-   git init
-   ```
-   If PowerShell blocks activation, run `Set-ExecutionPolicy -Scope Process RemoteSigned` first.
-
-   **WSL Ubuntu**
-   ```bash
-   sudo apt install -y python3-venv libgomp1
-   python3 -m venv .venv && source .venv/bin/activate
-   pip install -e ".[dev]"
-   pytest -q
-   git init
-   ```
-   Expect 140 passed. Without the `truth` extra, one is skipped.
-4. Start Claude Code, type `/` and check that the eight project skills are listed.
-5. Open `docs/PROMPTS.md`. Paste **one phase at a time**, starting with Phase 0.
-
-## What is in here
-
-| File | Purpose |
-|---|---|
-| `CLAUDE.md` | Rules Claude Code follows in every session |
-| `docs/SPEC.md` | The full project: problem, method, tests, limits |
-| `docs/GAPS.md` | What was missing in version 1, the evidence, the fix and what remains |
-| `docs/PROMPTS.md` | Prompts for phases 0 to 11 (plus 1B), each with its own checks |
-| `docs/SOURCES.md` | Every source, what was confirmed, and what was not |
-| `docs/DECISIONS.md` | Log of choices, so you can explain them later |
-| `docs/DATA_DICTIONARY.md` | Every column of the model table, and when it is known |
-| `.claude/skills/` | Eight skills for downloads, dates, rainfall records, leakage, scoring, alerts, final test and phase checks |
-| `src/kerala_rain/`, `tests/` | Tested starter code |
-
-## Two gates before you invest time
-
-- **Gate A (Phase 1):** are there enough separate heavy-rain episodes in Kerala? **Passed** at 64.5 mm.
-- **Gate B (Phase 2):** do the forecast and rainfall dates really line up? **Passed** on the pilot; repeated on 2006-2009, where shift 0 won every year.
-
-If either fails, stop and decide what to change. Do not build past a failed gate.
-
-## Not a warning service
-
-This is a student research project. For real warnings, use IMD and the Kerala State Disaster Management Authority.
+| [reports/REPORT.md](reports/REPORT.md) | Technical report |
+| `reports/final/` | Saved results of the one final test |
+| `reports/report_numbers.csv` | Each result number in this page, the report and the interview notes, with its source file |
+| [docs/SPEC.md](docs/SPEC.md) | Definitions and method |
+| [docs/TEST_LOCK.md](docs/TEST_LOCK.md) | The test plan, fixed before the test, and its result |
+| [docs/DECISIONS.md](docs/DECISIONS.md) | Every choice, with the reason |
+| [docs/INTERVIEW.md](docs/INTERVIEW.md) | Likely questions with short answers |
+| `src/kerala_rain/`, `scripts/`, `tests/`, `app/` | Code, tests and dashboard |

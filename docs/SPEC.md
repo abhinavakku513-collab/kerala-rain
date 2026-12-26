@@ -158,9 +158,15 @@ Never report accuracy. Never report a score without the number of events and epi
 - Borrowing training data from places with similar terrain and climate (Hamill and others; Lerch and Baran, 2017; arXiv:1912.11827)
 - Comparing rainfall records for Kerala district extremes (`eldho-joshy/kerala-rainfall-extremes`). It does not test forecasts or alerts
 - Checking forecasts against several rainfall records, for example over Africa (arXiv:2609.31775)
-- District probabilities for Kerala from an ensemble, shown for the August 2018 floods (Ashrit and others, 2020)
-- ML correction for extreme Kerala rain, using the August 2018 event (2026 study)
+- Ensemble probabilities for the August 2018 floods in Kerala (Ashrit and others, 2020)
+- ML correction for extreme rain over the Western Ghats (Athira and others, 2026)
 - Risk-controlled decisions for extreme-precipitation warnings in general (arXiv:2609.14821, 2026)
+
+**Added after the repeat search of 26 December 2026** (terms in `SOURCES.md`)
+- **Closest to our forecast model:** calibrated chances of at least 64.5 and 115.6 mm for 641 districts of India from the same GEFSv12 reforecast and IMD grid, with LightGBM and held-out tests (`saransh2809/SIH26080-Rainfall-Regime`, 2026)
+- GEFSv12 heavy-rain chances and district products together with IMERG-IMD reliability checks, on July 2018 only (`AlanSajiArayani/Regime-Aware-Monsoon-Rainfall-Intelligence_`, 2026)
+- Verification of heavy-rain forecasts over India that also tests how far the conclusions depend on the choice of record (arXiv:2612.10419, 2026)
+- The choice of record can change model rankings, shown for climate models (Kotlarski and others, 2017)
 
 **Your contribution, in safe wording**
 
@@ -169,6 +175,8 @@ Never report accuracy. Never report a score without the number of events and epi
 **One line:** "I tested whether heavy-rain alerts can be trusted when even the rainfall records disagree."
 
 Say "I did not find an existing project combining these" only if you have repeated the search yourself. Do not say "first" or "never done before".
+
+**Search repeated on 26 December 2026.** No project combining these was found. The first two added items come close, so always name them when asked "Is this new?".
 
 ## 9. Known limits
 
