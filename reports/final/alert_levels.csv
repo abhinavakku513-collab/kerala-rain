@@ -1,0 +1,481 @@
+threshold_mm,model,evaluate,alert_level,calibration_events,calibration_episodes,weighted_evidence,evidence_needed,enough_evidence,rule,weights,target,evidence
+64.500000,corrected forecast,2010,0.015466,552,35,35.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2011,0.019586,417,37,37.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2012,0.020210,371,41,41.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2013,0.022132,232,38,38.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2014,0.023124,379,31,31.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2015,0.017391,482,29,29.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2016,0.016585,554,30,30.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2017,0.018422,350,31,31.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2018,0.016733,276,33,33.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2019,0.016205,481,30,30.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,neither,2010,0.004403,552,35,35.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2011,0.005892,417,37,37.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2012,0.004843,371,41,41.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2013,0.006410,232,38,38.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2014,0.013926,379,31,31.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2015,0.001547,482,29,29.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2016,0.001437,554,30,30.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2017,0.001710,350,31,31.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2018,0.002939,276,33,33.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,neither,2019,0.005881,481,30,30.000000,19,True,"neither, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2010,0.004422,552,35,35.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2011,0.005480,417,37,37.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2012,0.006142,371,41,41.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2013,0.006002,232,38,38.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2014,0.019295,379,31,31.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2015,0.001965,482,29,29.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2016,0.001678,554,30,30.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2017,0.001946,350,31,31.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2018,0.003228,276,33,33.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2019,0.006496,481,30,30.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+115.600000,corrected forecast,2010,0.002641,126,19,19.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2011,-inf,77,14,14.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2012,-inf,57,11,11.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,8.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,8.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2015,-inf,70,11,11.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2016,-inf,85,14,14.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2017,-inf,51,11,11.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2018,-inf,32,11,11.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2019,-inf,106,15,15.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2010,0.001312,126,19,19.000000,19,True,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2011,-inf,77,14,14.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2012,-inf,57,11,11.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2013,-inf,25,8,8.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2014,-inf,44,8,8.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2015,-inf,70,11,11.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2016,-inf,85,14,14.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2017,-inf,51,11,11.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2018,-inf,32,11,11.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,neither,2019,-inf,106,15,15.000000,19,False,"neither, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2010,0.000874,126,19,19.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2011,-inf,77,14,14.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2012,-inf,57,11,11.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,8.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,8.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2015,-inf,70,11,11.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2016,-inf,85,14,14.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2017,-inf,51,11,11.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2018,-inf,32,11,11.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2019,-inf,106,15,15.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+64.500000,corrected forecast,2010,0.017566,552,35,35.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2011,0.023049,417,37,37.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2012,0.022057,371,41,41.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2013,0.026682,232,38,38.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2014,0.027883,379,31,31.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2015,0.023479,482,29,29.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2016,0.018435,554,30,30.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2017,0.022620,350,31,31.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2018,0.023425,276,33,33.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2019,0.023680,481,30,30.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,neither,2010,0.008475,552,35,35.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2011,0.016066,417,37,37.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2012,0.012496,371,41,41.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2013,0.018716,232,38,38.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2014,0.020416,379,31,31.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2015,0.021721,482,29,29.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2016,0.003990,554,30,30.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2017,0.004467,350,31,31.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2018,0.005741,276,33,33.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,neither,2019,0.014387,481,30,30.000000,10,True,"neither, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2010,0.009293,552,35,35.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2011,0.017818,417,37,37.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2012,0.013297,371,41,41.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2013,0.018955,232,38,38.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2014,0.022355,379,31,31.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2015,0.016624,482,29,29.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2016,0.005122,554,30,30.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2017,0.005720,350,31,31.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2018,0.006007,276,33,33.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2019,0.015822,481,30,30.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+115.600000,corrected forecast,2010,0.003554,126,19,19.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2011,0.004772,77,14,14.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2012,0.003542,57,11,11.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,8.000000,10,False,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,8.000000,10,False,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2015,0.001338,70,11,11.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2016,0.003930,85,14,14.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2017,0.005713,51,11,11.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2018,0.005024,32,11,11.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2019,0.006289,106,15,15.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2010,0.002170,126,19,19.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2011,0.002180,77,14,14.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2012,0.001330,57,11,11.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2013,-inf,25,8,8.000000,10,False,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2014,-inf,44,8,8.000000,10,False,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2015,0.002072,70,11,11.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2016,0.001036,85,14,14.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2017,0.001099,51,11,11.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2018,0.000862,32,11,11.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,neither,2019,0.001075,106,15,15.000000,10,True,"neither, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2010,0.001311,126,19,19.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2011,0.002141,77,14,14.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2012,0.001290,57,11,11.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,8.000000,10,False,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,8.000000,10,False,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2015,0.002033,70,11,11.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2016,0.000991,85,14,14.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2017,0.000931,51,11,11.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2018,0.000875,32,11,11.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2019,0.001107,106,15,15.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+64.500000,corrected forecast,2010,0.024540,552,35,35.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2011,0.032414,417,37,37.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2012,0.030742,371,41,41.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2013,0.036474,232,38,38.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2014,0.038880,379,31,31.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2015,0.029391,482,29,29.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2016,0.022811,554,30,30.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2017,0.025251,350,31,31.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2018,0.029444,276,33,33.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2019,0.037207,481,30,30.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,neither,2010,0.021670,552,35,35.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2011,0.029940,417,37,37.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2012,0.026822,371,41,41.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2013,0.032443,232,38,38.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2014,0.037508,379,31,31.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2015,0.030303,482,29,29.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2016,0.015338,554,30,30.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2017,0.019822,350,31,31.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2018,0.017531,276,33,33.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,neither,2019,0.038511,481,30,30.000000,10,True,"neither, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2010,0.020514,552,35,35.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2011,0.030950,417,37,37.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2012,0.030463,371,41,41.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2013,0.033567,232,38,38.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2014,0.038397,379,31,31.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2015,0.029154,482,29,29.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2016,0.016315,554,30,30.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2017,0.013489,350,31,31.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2018,0.022975,276,33,33.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2019,0.031843,481,30,30.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+115.600000,corrected forecast,2010,0.006634,126,19,19.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2011,0.006291,77,14,14.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2012,0.004904,57,11,11.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,8.000000,10,False,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,8.000000,10,False,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2015,0.006834,70,11,11.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2016,0.005241,85,14,14.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2017,0.008224,51,11,11.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2018,0.008586,32,11,11.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2019,0.009577,106,15,15.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2010,0.013733,126,19,19.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2011,0.002598,77,14,14.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2012,0.001546,57,11,11.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2013,-inf,25,8,8.000000,10,False,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2014,-inf,44,8,8.000000,10,False,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2015,0.003378,70,11,11.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2016,0.005148,85,14,14.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2017,0.003666,51,11,11.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2018,0.004902,32,11,11.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,neither,2019,0.005178,106,15,15.000000,10,True,"neither, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2010,0.008473,126,19,19.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2011,0.002907,77,14,14.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2012,0.001512,57,11,11.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,8.000000,10,False,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,8.000000,10,False,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2015,0.002707,70,11,11.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2016,0.004404,85,14,14.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2017,0.002598,51,11,11.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2018,0.003709,32,11,11.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2019,0.004604,106,15,15.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+64.500000,corrected forecast,2010,0.027983,552,35,35.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2011,0.038800,417,37,37.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2012,0.041604,371,41,41.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2013,0.043402,232,38,38.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2014,0.046420,379,31,31.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2015,0.038675,482,29,29.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2016,0.030478,554,30,30.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2017,0.034436,350,31,31.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2018,0.042555,276,33,33.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2019,0.047196,481,30,30.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,neither,2010,0.037379,552,35,35.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2011,0.039674,417,37,37.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2012,0.047822,371,41,41.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2013,0.050555,232,38,38.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2014,0.066005,379,31,31.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2015,0.042915,482,29,29.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2016,0.030999,554,30,30.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2017,0.037528,350,31,31.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2018,0.045382,276,33,33.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,neither,2019,0.053477,481,30,30.000000,10,True,"neither, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2010,0.034521,552,35,35.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2011,0.041642,417,37,37.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2012,0.054643,371,41,41.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2013,0.058721,232,38,38.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2014,0.066721,379,31,31.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2015,0.041125,482,29,29.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2016,0.031197,554,30,30.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2017,0.034245,350,31,31.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2018,0.049078,276,33,33.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2019,0.055312,481,30,30.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+115.600000,corrected forecast,2010,0.018800,126,19,19.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2011,0.009778,77,14,14.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2012,0.006559,57,11,11.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,8.000000,10,False,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,8.000000,10,False,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2015,0.008101,70,11,11.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2016,0.009383,85,14,14.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2017,0.010887,51,11,11.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2018,0.011792,32,11,11.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2019,0.018749,106,15,15.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2010,0.027377,126,19,19.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2011,0.007836,77,14,14.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2012,0.006397,57,11,11.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2013,-inf,25,8,8.000000,10,False,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2014,-inf,44,8,8.000000,10,False,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2015,0.006942,70,11,11.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2016,0.010808,85,14,14.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2017,0.012661,51,11,11.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2018,0.012595,32,11,11.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,neither,2019,0.015555,106,15,15.000000,10,True,"neither, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2010,0.018760,126,19,19.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2011,0.006477,77,14,14.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2012,0.005965,57,11,11.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,8.000000,10,False,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,8.000000,10,False,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2015,0.007052,70,11,11.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2016,0.008349,85,14,14.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2017,0.010206,51,11,11.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2018,0.010665,32,11,11.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2019,0.014525,106,15,15.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+64.500000,corrected forecast,2010,0.015346,552,35,28.680000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2011,0.019586,417,37,30.800000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2012,0.019879,371,41,33.520000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2013,0.021889,232,38,30.160000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2014,0.021671,379,31,23.960000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2015,0.017391,482,29,24.000000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2016,0.016081,554,30,25.080000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2017,0.017797,350,31,24.480000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2018,0.016204,276,33,27.440000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2019,0.015745,481,30,24.320000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,neither,2010,0.004305,552,35,28.680000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2011,0.005508,417,37,30.800000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2012,0.004444,371,41,33.520000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2013,0.006410,232,38,30.160000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2014,0.012323,379,31,23.960000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2015,0.001547,482,29,24.000000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2016,0.001437,554,30,25.080000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2017,0.001710,350,31,24.480000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2018,0.002939,276,33,27.440000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,neither,2019,0.004761,481,30,24.320000,19,True,"neither, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2010,0.004232,552,35,28.680000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2011,0.004436,417,37,30.800000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2012,0.005547,371,41,33.520000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2013,0.006002,232,38,30.160000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2014,0.011643,379,31,23.960000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2015,0.001965,482,29,24.000000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2016,0.001678,554,30,25.080000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2017,0.001946,350,31,24.480000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2018,0.003104,276,33,27.440000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2019,0.004525,481,30,24.320000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+115.600000,corrected forecast,2010,-inf,126,19,14.240000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2011,-inf,77,14,11.760000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2012,-inf,57,11,8.360000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,5.640000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,7.440000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2015,-inf,70,11,9.440000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2016,-inf,85,14,11.040000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2017,-inf,51,11,8.760000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2018,-inf,32,11,8.960000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2019,-inf,106,15,13.120000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2010,-inf,126,19,14.240000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2011,-inf,77,14,11.760000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2012,-inf,57,11,8.360000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2013,-inf,25,8,5.640000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2014,-inf,44,8,7.440000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2015,-inf,70,11,9.440000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2016,-inf,85,14,11.040000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2017,-inf,51,11,8.760000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2018,-inf,32,11,8.960000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,neither,2019,-inf,106,15,13.120000,19,False,"neither, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2010,-inf,126,19,14.240000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2011,-inf,77,14,11.760000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2012,-inf,57,11,8.360000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,5.640000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,7.440000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2015,-inf,70,11,9.440000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2016,-inf,85,14,11.040000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2017,-inf,51,11,8.760000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2018,-inf,32,11,8.960000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2019,-inf,106,15,13.120000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+64.500000,corrected forecast,2010,0.016576,552,35,28.680000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2011,0.022551,417,37,30.800000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2012,0.022057,371,41,33.520000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2013,0.026682,232,38,30.160000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2014,0.027883,379,31,23.960000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2015,0.023479,482,29,24.000000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2016,0.018420,554,30,25.080000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2017,0.022620,350,31,24.480000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2018,0.023425,276,33,27.440000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2019,0.023680,481,30,24.320000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,neither,2010,0.008331,552,35,28.680000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2011,0.013800,417,37,30.800000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2012,0.009144,371,41,33.520000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2013,0.018716,232,38,30.160000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2014,0.020416,379,31,23.960000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2015,0.016243,482,29,24.000000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2016,0.002902,554,30,25.080000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2017,0.004467,350,31,24.480000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2018,0.005741,276,33,27.440000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,neither,2019,0.012711,481,30,24.320000,10,True,"neither, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2010,0.009293,552,35,28.680000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2011,0.014175,417,37,30.800000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2012,0.012172,371,41,33.520000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2013,0.018955,232,38,30.160000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2014,0.021350,379,31,23.960000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2015,0.016624,482,29,24.000000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2016,0.004323,554,30,25.080000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2017,0.005720,350,31,24.480000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2018,0.006007,276,33,27.440000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2019,0.015822,481,30,24.320000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+115.600000,corrected forecast,2010,0.003554,126,19,14.240000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2011,0.003781,77,14,11.760000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2012,-inf,57,11,8.360000,10,False,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,5.640000,10,False,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,7.440000,10,False,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2015,-inf,70,11,9.440000,10,False,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2016,0.001584,85,14,11.040000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2017,-inf,51,11,8.760000,10,False,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2018,-inf,32,11,8.960000,10,False,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2019,0.005772,106,15,13.120000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2010,0.002170,126,19,14.240000,10,True,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2011,0.002180,77,14,11.760000,10,True,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2012,-inf,57,11,8.360000,10,False,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2013,-inf,25,8,5.640000,10,False,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2014,-inf,44,8,7.440000,10,False,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2015,-inf,70,11,9.440000,10,False,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2016,0.001036,85,14,11.040000,10,True,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2017,-inf,51,11,8.760000,10,False,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2018,-inf,32,11,8.960000,10,False,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,neither,2019,0.001075,106,15,13.120000,10,True,"neither, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2010,0.001311,126,19,14.240000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2011,0.002104,77,14,11.760000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2012,-inf,57,11,8.360000,10,False,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,5.640000,10,False,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,7.440000,10,False,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2015,-inf,70,11,9.440000,10,False,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2016,0.000991,85,14,11.040000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2017,-inf,51,11,8.760000,10,False,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2018,-inf,32,11,8.960000,10,False,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2019,0.001107,106,15,13.120000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+64.500000,corrected forecast,2010,0.024094,552,35,28.680000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2011,0.032287,417,37,30.800000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2012,0.030742,371,41,33.520000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2013,0.035598,232,38,30.160000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2014,0.038880,379,31,23.960000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2015,0.029391,482,29,24.000000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2016,0.022172,554,30,25.080000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2017,0.025251,350,31,24.480000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2018,0.029444,276,33,27.440000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2019,0.035814,481,30,24.320000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,neither,2010,0.020858,552,35,28.680000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2011,0.026818,417,37,30.800000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2012,0.026822,371,41,33.520000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2013,0.032443,232,38,30.160000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2014,0.036674,379,31,23.960000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2015,0.029326,482,29,24.000000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2016,0.006841,554,30,25.080000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2017,0.019822,350,31,24.480000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2018,0.028517,276,33,27.440000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,neither,2019,0.033586,481,30,24.320000,10,True,"neither, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2010,0.019443,552,35,28.680000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2011,0.030866,417,37,30.800000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2012,0.030463,371,41,33.520000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2013,0.032440,232,38,30.160000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2014,0.038397,379,31,23.960000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2015,0.024674,482,29,24.000000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2016,0.009173,554,30,25.080000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2017,0.013489,350,31,24.480000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2018,0.023642,276,33,27.440000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2019,0.030576,481,30,24.320000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+115.600000,corrected forecast,2010,0.007560,126,19,14.240000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2011,0.006291,77,14,11.760000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2012,-inf,57,11,8.360000,10,False,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,5.640000,10,False,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,7.440000,10,False,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2015,-inf,70,11,9.440000,10,False,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2016,0.005241,85,14,11.040000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2017,-inf,51,11,8.760000,10,False,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2018,-inf,32,11,8.960000,10,False,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2019,0.008423,106,15,13.120000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2010,0.013793,126,19,14.240000,10,True,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2011,0.002598,77,14,11.760000,10,True,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2012,-inf,57,11,8.360000,10,False,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2013,-inf,25,8,5.640000,10,False,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2014,-inf,44,8,7.440000,10,False,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2015,-inf,70,11,9.440000,10,False,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2016,0.003503,85,14,11.040000,10,True,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2017,-inf,51,11,8.760000,10,False,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2018,-inf,32,11,8.960000,10,False,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,neither,2019,0.005178,106,15,13.120000,10,True,"neither, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2010,0.008677,126,19,14.240000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2011,0.002907,77,14,11.760000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2012,-inf,57,11,8.360000,10,False,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,5.640000,10,False,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,7.440000,10,False,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2015,-inf,70,11,9.440000,10,False,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2016,0.003128,85,14,11.040000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2017,-inf,51,11,8.760000,10,False,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2018,-inf,32,11,8.960000,10,False,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2019,0.004604,106,15,13.120000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+64.500000,corrected forecast,2010,0.027013,552,35,28.680000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2011,0.038800,417,37,30.800000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2012,0.042802,371,41,33.520000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2013,0.043402,232,38,30.160000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2014,0.045940,379,31,23.960000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2015,0.037047,482,29,24.000000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2016,0.028221,554,30,25.080000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2017,0.036116,350,31,24.480000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2018,0.042555,276,33,27.440000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2019,0.046304,481,30,24.320000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,neither,2010,0.037001,552,35,28.680000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2011,0.038961,417,37,30.800000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2012,0.048167,371,41,33.520000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2013,0.053189,232,38,30.160000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2014,0.066005,379,31,23.960000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2015,0.038781,482,29,24.000000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2016,0.029914,554,30,25.080000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2017,0.037619,350,31,24.480000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2018,0.045382,276,33,27.440000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,neither,2019,0.053477,481,30,24.320000,10,True,"neither, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2010,0.031220,552,35,28.680000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2011,0.039444,417,37,30.800000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2012,0.055664,371,41,33.520000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2013,0.058721,232,38,30.160000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2014,0.065429,379,31,23.960000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2015,0.039684,482,29,24.000000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2016,0.025371,554,30,25.080000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2017,0.040488,350,31,24.480000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2018,0.049078,276,33,27.440000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2019,0.054607,481,30,24.320000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+115.600000,corrected forecast,2010,0.019042,126,19,14.240000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2011,0.007802,77,14,11.760000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2012,-inf,57,11,8.360000,10,False,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,5.640000,10,False,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,7.440000,10,False,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2015,-inf,70,11,9.440000,10,False,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2016,0.009383,85,14,11.040000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2017,-inf,51,11,8.760000,10,False,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2018,-inf,32,11,8.960000,10,False,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2019,0.018749,106,15,13.120000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2010,0.033512,126,19,14.240000,10,True,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2011,0.007836,77,14,11.760000,10,True,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2012,-inf,57,11,8.360000,10,False,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2013,-inf,25,8,5.640000,10,False,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2014,-inf,44,8,7.440000,10,False,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2015,-inf,70,11,9.440000,10,False,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2016,0.010446,85,14,11.040000,10,True,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2017,-inf,51,11,8.760000,10,False,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2018,-inf,32,11,8.960000,10,False,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,neither,2019,0.015555,106,15,13.120000,10,True,"neither, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2010,0.024058,126,19,14.240000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2011,0.006477,77,14,11.760000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2012,-inf,57,11,8.360000,10,False,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,5.640000,10,False,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,7.440000,10,False,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2015,-inf,70,11,9.440000,10,False,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2016,0.008349,85,14,11.040000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2017,-inf,51,11,8.760000,10,False,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2018,-inf,32,11,8.960000,10,False,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2019,0.014061,106,15,13.120000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence

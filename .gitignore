@@ -11,3 +11,5 @@ data/interim/*
 *.grd
 *.nc
 .env
+reports/final/predictions.parquet
+reports/final/raw_predictions.parquet

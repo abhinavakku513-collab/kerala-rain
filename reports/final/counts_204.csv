@@ -1,0 +1,12 @@
+threshold_mm,scope,record,district_days,events,episodes,evidence
+204.500000,2010,IMD,1708,0,0,counts only
+204.500000,2011,IMD,1708,0,0,counts only
+204.500000,2012,IMD,1708,0,0,counts only
+204.500000,2013,IMD,1708,3,2,counts only
+204.500000,2014,IMD,1708,0,0,counts only
+204.500000,2015,IMD,1708,0,0,counts only
+204.500000,2016,IMD,1708,0,0,counts only
+204.500000,2017,IMD,1708,1,1,counts only
+204.500000,2018,IMD,1708,21,4,counts only
+204.500000,2019,IMD,1708,18,2,counts only
+204.500000,2010-2019,IMD,17080,43,9,counts only

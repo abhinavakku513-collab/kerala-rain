@@ -1,0 +1,161 @@
+evaluate,threshold_mm,kind,model,setting,held_out_brier,held_out_brier_kerala_alone,borrowed,calibration_intercept,calibration_slope,imd_label_only,train_years,train_events,train_episodes,fallback,evidence
+2010,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.052176,0.051845,False,0.087817,1.049996,,,,,,main
+2011,64.500000,LightGBM,B tau 1,"today+previous, 8 leaves, 200 trees",0.058340,0.058695,True,-0.129872,0.978794,,,,,,main
+2012,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.057555,0.057792,True,-0.144144,0.971474,,,,,,main
+2013,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.057867,0.058021,True,-0.129048,0.981465,,,,,,main
+2014,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.056804,0.056759,False,-0.003598,0.987952,,,,,,main
+2015,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.055212,0.055207,False,0.001780,0.989310,,,,,,main
+2016,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.052562,0.052683,True,-0.107562,0.993709,,,,,,main
+2017,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.056072,0.056065,False,0.012427,0.995357,,,,,,main
+2018,64.500000,LightGBM,B tau 1,"today+previous, 4 leaves, 400 trees",0.057104,0.057264,True,-0.112862,0.983381,,,,,,main
+2019,64.500000,LightGBM,B tau 1,"today+previous, 8 leaves, 400 trees",0.055763,0.056029,True,-0.083401,0.977404,,,,,,main
+2010,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.052176,0.051845,False,0.087817,1.049996,,,,,,main
+2011,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 8 leaves, 200 trees",0.058423,0.058695,True,-0.130586,0.977292,,,,,,main
+2012,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.057543,0.057792,True,-0.145737,0.971958,,,,,,main
+2013,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.057855,0.058021,True,-0.131482,0.981915,,,,,,main
+2014,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.056810,0.056759,False,-0.003598,0.987952,,,,,,main
+2015,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.055273,0.055207,False,0.001780,0.989310,,,,,,main
+2016,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.052582,0.052683,True,-0.109187,0.993968,,,,,,main
+2017,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.056092,0.056065,False,0.012427,0.995357,,,,,,main
+2018,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 400 trees",0.057153,0.057264,True,-0.110548,0.984646,,,,,,main
+2019,64.500000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 8 leaves, 400 trees",0.055710,0.056029,True,-0.082161,0.978319,,,,,,main
+2010,64.500000,,climatology,,,,,,,,2000-2006,906.000000,72.000000,,main
+2011,64.500000,,climatology,,,,,,,,2000-2007,1153.000000,84.000000,,main
+2012,64.500000,,climatology,,,,,,,,2000-2008,1284.000000,94.000000,,main
+2013,64.500000,,climatology,,,,,,,,2000-2009,1458.000000,107.000000,,main
+2014,64.500000,,climatology,,,,,,,,2000-2010,1570.000000,121.000000,,main
+2015,64.500000,,climatology,,,,,,,,2000-2011,1655.000000,135.000000,,main
+2016,64.500000,,climatology,,,,,,,,2000-2012,1690.000000,145.000000,,main
+2017,64.500000,,climatology,,,,,,,,2000-2013,1949.000000,152.000000,,main
+2018,64.500000,,climatology,,,,,,,,2000-2014,2137.000000,164.000000,,main
+2019,64.500000,,climatology,,,,,,,,2000-2015,2244.000000,175.000000,,main
+2010,64.500000,,corrected forecast,mean and spread,,,,-0.020681,0.990106,,2000-2006,906.000000,72.000000,,main
+2011,64.500000,,corrected forecast,mean and spread,,,,-0.032201,0.982773,,2000-2007,1153.000000,84.000000,,main
+2012,64.500000,,corrected forecast,mean and spread,,,,-0.026811,0.985905,,2000-2008,1284.000000,94.000000,,main
+2013,64.500000,,corrected forecast,mean and spread,,,,-0.020716,0.988960,,2000-2009,1458.000000,107.000000,,main
+2014,64.500000,,corrected forecast,mean and spread,,,,-0.014087,0.993328,,2000-2010,1570.000000,121.000000,,main
+2015,64.500000,,corrected forecast,mean and spread,,,,-0.010129,0.994380,,2000-2011,1655.000000,135.000000,,main
+2016,64.500000,,corrected forecast,mean and spread,,,,-0.009004,0.994686,,2000-2012,1690.000000,145.000000,,main
+2017,64.500000,,corrected forecast,mean and spread,,,,-0.012364,0.992790,,2000-2013,1949.000000,152.000000,,main
+2018,64.500000,,corrected forecast,mean and spread,,,,-0.012263,0.993214,,2000-2014,2137.000000,164.000000,,main
+2019,64.500000,,corrected forecast,mean and spread,,,,-0.011528,0.993827,,2000-2015,2244.000000,175.000000,,main
+2010,64.500000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.051845,0.051845,False,0.087817,1.049996,,,,,,main
+2011,64.500000,LightGBM,neither,"today+previous, 8 leaves, 200 trees",0.058695,0.058695,False,-0.008185,0.973457,,,,,,main
+2012,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.057792,0.057792,False,-0.029404,0.967070,,,,,,main
+2013,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.058021,0.058021,False,-0.020260,0.978930,,,,,,main
+2014,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.056759,0.056759,False,-0.003598,0.987952,,,,,,main
+2015,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.055207,0.055207,False,0.001780,0.989310,,,,,,main
+2016,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.052683,0.052683,False,-0.000103,0.988824,,,,,,main
+2017,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.056065,0.056065,False,0.012427,0.995357,,,,,,main
+2018,64.500000,LightGBM,neither,"today+previous, 4 leaves, 400 trees",0.057264,0.057264,False,0.010226,0.995255,,,,,,main
+2019,64.500000,LightGBM,neither,"today+previous, 8 leaves, 400 trees",0.056029,0.056029,False,-0.036077,0.960134,,,,,,main
+2010,64.500000,,raw forecast,,,,,,,,2000-2006,906.000000,72.000000,,main
+2011,64.500000,,raw forecast,,,,,,,,2000-2007,1153.000000,84.000000,,main
+2012,64.500000,,raw forecast,,,,,,,,2000-2008,1284.000000,94.000000,,main
+2013,64.500000,,raw forecast,,,,,,,,2000-2009,1458.000000,107.000000,,main
+2014,64.500000,,raw forecast,,,,,,,,2000-2010,1570.000000,121.000000,,main
+2015,64.500000,,raw forecast,,,,,,,,2000-2011,1655.000000,135.000000,,main
+2016,64.500000,,raw forecast,,,,,,,,2000-2012,1690.000000,145.000000,,main
+2017,64.500000,,raw forecast,,,,,,,,2000-2013,1949.000000,152.000000,,main
+2018,64.500000,,raw forecast,,,,,,,,2000-2014,2137.000000,164.000000,,main
+2019,64.500000,,raw forecast,,,,,,,,2000-2015,2244.000000,175.000000,,main
+2010,64.500000,,simplified CSGD,mean and spread,,,,-0.202886,0.980369,,2000-2006,906.000000,72.000000,,main
+2011,64.500000,,simplified CSGD,mean and spread,,,,-0.368011,0.907609,,2000-2007,1153.000000,84.000000,,main
+2012,64.500000,,simplified CSGD,mean and spread,,,,-0.281005,0.941883,,2000-2008,1284.000000,94.000000,,main
+2013,64.500000,,simplified CSGD,mean and spread,,,,-0.249427,0.952169,,2000-2009,1458.000000,107.000000,,main
+2014,64.500000,,simplified CSGD,mean and spread,,,,-0.329218,0.911855,,2000-2010,1570.000000,121.000000,,main
+2015,64.500000,,simplified CSGD,mean and spread,,,,-0.275639,0.928409,,2000-2011,1655.000000,135.000000,,main
+2016,64.500000,,simplified CSGD,mean and spread,,,,-0.295823,0.917146,,2000-2012,1690.000000,145.000000,,main
+2017,64.500000,,simplified CSGD,mean and spread,,,,-0.292961,0.904100,,2000-2013,1949.000000,152.000000,,main
+2018,64.500000,,simplified CSGD,mean and spread,,,,-0.286478,0.906199,,2000-2014,2137.000000,164.000000,,main
+2019,64.500000,,simplified CSGD,mean and spread,,,,-0.267759,0.915163,,2000-2015,2244.000000,175.000000,,main
+2010,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.050913,0.050913,False,0.094910,1.059142,,,,,,main
+2011,64.500000,LightGBM,with moisture and wind,"today+previous, 8 leaves, 200 trees",0.056595,0.056595,False,0.008774,0.991637,,,,,,main
+2012,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.056199,0.056199,False,-0.017562,0.981024,,,,,,main
+2013,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.056955,0.056955,False,-0.018758,0.985746,,,,,,main
+2014,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.055784,0.055784,False,0.000147,0.996613,,,,,,main
+2015,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.054288,0.054288,False,0.005247,0.998998,,,,,,main
+2016,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.051685,0.051685,False,0.005986,0.997633,,,,,,main
+2017,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.055273,0.055273,False,0.019937,1.003364,,,,,,main
+2018,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 400 trees",0.056311,0.056311,False,0.021625,1.006024,,,,,,main
+2019,64.500000,LightGBM,with moisture and wind,"today+previous, 8 leaves, 400 trees",0.054965,0.054965,False,-0.029868,0.966763,,,,,,main
+2010,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.014262,0.014838,True,0.010550,1.094542,,,,,,limited evidence
+2011,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 100 trees",0.017141,0.017476,True,0.117069,1.182827,,,,,,limited evidence
+2012,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.016346,0.016765,True,-0.077537,1.059569,,,,,,limited evidence
+2013,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.015968,0.016239,True,0.007175,1.098760,,,,,,limited evidence
+2014,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.015567,0.015888,True,-0.010958,1.086729,,,,,,limited evidence
+2015,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.014512,0.014828,True,-0.001743,1.088082,,,,,,limited evidence
+2016,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.013464,0.013737,True,0.009083,1.093304,,,,,,limited evidence
+2017,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.014128,0.014382,True,-0.007141,1.082010,,,,,,limited evidence
+2018,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.014187,0.014360,True,-0.034265,1.072571,,,,,,limited evidence
+2019,115.600000,LightGBM,B tau 1,"today+previous, 4 leaves, 200 trees",0.013805,0.013967,True,-0.037841,1.072049,,,,,,limited evidence
+2010,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.014262,0.014838,True,0.010550,1.094542,,,,,,limited evidence
+2011,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 100 trees",0.017111,0.017476,True,0.130507,1.186561,,,,,,limited evidence
+2012,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.016318,0.016765,True,-0.068506,1.063325,,,,,,limited evidence
+2013,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.015959,0.016239,True,-0.004591,1.096832,,,,,,limited evidence
+2014,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.015558,0.015888,True,-0.006139,1.087301,,,,,,limited evidence
+2015,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.014495,0.014828,True,-0.006827,1.086859,,,,,,limited evidence
+2016,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.013439,0.013737,True,0.015167,1.095510,,,,,,limited evidence
+2017,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.014115,0.014382,True,-0.018032,1.079235,,,,,,limited evidence
+2018,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.014197,0.014360,True,-0.039583,1.071721,,,,,,limited evidence
+2019,115.600000,LightGBM,B tau 1 without the 550 mm value,"today+previous, 4 leaves, 200 trees",0.013791,0.013967,True,-0.042638,1.071231,,,,,,limited evidence
+2010,115.600000,,climatology,,,,,,,,2000-2006,198.000000,33.000000,,limited evidence
+2011,115.600000,,climatology,,,,,,,,2000-2007,269.000000,44.000000,,limited evidence
+2012,115.600000,,climatology,,,,,,,,2000-2008,291.000000,48.000000,,limited evidence
+2013,115.600000,,climatology,,,,,,,,2000-2009,324.000000,52.000000,,limited evidence
+2014,115.600000,,climatology,,,,,,,,2000-2010,346.000000,58.000000,,limited evidence
+2015,115.600000,,climatology,,,,,,,,2000-2011,348.000000,59.000000,,limited evidence
+2016,115.600000,,climatology,,,,,,,,2000-2012,349.000000,60.000000,,limited evidence
+2017,115.600000,,climatology,,,,,,,,2000-2013,390.000000,66.000000,,limited evidence
+2018,115.600000,,climatology,,,,,,,,2000-2014,418.000000,70.000000,,limited evidence
+2019,115.600000,,climatology,,,,,,,,2000-2015,434.000000,74.000000,,limited evidence
+2010,115.600000,,corrected forecast,mean and spread,,,,-0.036931,0.984025,,2000-2006,198.000000,33.000000,,limited evidence
+2011,115.600000,,corrected forecast,mean and spread,,,,-0.068340,0.975053,,2000-2007,269.000000,44.000000,,limited evidence
+2012,115.600000,,corrected forecast,mean and spread,,,,-0.057673,0.978595,,2000-2008,291.000000,48.000000,,limited evidence
+2013,115.600000,,corrected forecast,mean and spread,,,,-0.051292,0.981333,,2000-2009,324.000000,52.000000,,limited evidence
+2014,115.600000,,corrected forecast,mean and spread,,,,-0.133066,0.957183,,2000-2010,346.000000,58.000000,,limited evidence
+2015,115.600000,,corrected forecast,mean and spread,,,,-0.192187,0.942745,,2000-2011,348.000000,59.000000,,limited evidence
+2016,115.600000,,corrected forecast,mean and spread,,,,-0.189025,0.944632,,2000-2012,349.000000,60.000000,,limited evidence
+2017,115.600000,,corrected forecast,mean and spread,,,,-0.192976,0.944369,,2000-2013,390.000000,66.000000,,limited evidence
+2018,115.600000,,corrected forecast,mean and spread,,,,-0.193296,0.944840,,2000-2014,418.000000,70.000000,,limited evidence
+2019,115.600000,,corrected forecast,mean and spread,,,,-0.191789,0.946325,,2000-2015,434.000000,74.000000,,limited evidence
+2010,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.014838,0.014838,False,-0.024201,0.954254,,,,,,limited evidence
+2011,115.600000,LightGBM,neither,"today+previous, 4 leaves, 100 trees",0.017476,0.017476,False,0.348174,1.097069,,,,,,limited evidence
+2012,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.016765,0.016765,False,-0.029166,0.957229,,,,,,limited evidence
+2013,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.016239,0.016239,False,0.027462,0.978315,,,,,,limited evidence
+2014,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.015888,0.015888,False,0.019373,0.978014,,,,,,limited evidence
+2015,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.014828,0.014828,False,0.010364,0.973367,,,,,,limited evidence
+2016,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.013737,0.013737,False,0.019328,0.977230,,,,,,limited evidence
+2017,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.014382,0.014382,False,0.028029,0.984517,,,,,,limited evidence
+2018,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.014360,0.014360,False,0.070925,1.005238,,,,,,limited evidence
+2019,115.600000,LightGBM,neither,"today+previous, 4 leaves, 200 trees",0.013967,0.013967,False,0.061262,1.001919,,,,,,limited evidence
+2010,115.600000,,raw forecast,,,,,,,,2000-2006,198.000000,33.000000,,limited evidence
+2011,115.600000,,raw forecast,,,,,,,,2000-2007,269.000000,44.000000,,limited evidence
+2012,115.600000,,raw forecast,,,,,,,,2000-2008,291.000000,48.000000,,limited evidence
+2013,115.600000,,raw forecast,,,,,,,,2000-2009,324.000000,52.000000,,limited evidence
+2014,115.600000,,raw forecast,,,,,,,,2000-2010,346.000000,58.000000,,limited evidence
+2015,115.600000,,raw forecast,,,,,,,,2000-2011,348.000000,59.000000,,limited evidence
+2016,115.600000,,raw forecast,,,,,,,,2000-2012,349.000000,60.000000,,limited evidence
+2017,115.600000,,raw forecast,,,,,,,,2000-2013,390.000000,66.000000,,limited evidence
+2018,115.600000,,raw forecast,,,,,,,,2000-2014,418.000000,70.000000,,limited evidence
+2019,115.600000,,raw forecast,,,,,,,,2000-2015,434.000000,74.000000,,limited evidence
+2010,115.600000,,simplified CSGD,mean and spread,,,,-0.068412,0.921167,,2000-2006,198.000000,33.000000,,limited evidence
+2011,115.600000,,simplified CSGD,mean and spread,,,,-0.383308,0.849789,,2000-2007,269.000000,44.000000,,limited evidence
+2012,115.600000,,simplified CSGD,mean and spread,,,,-0.203010,0.892009,,2000-2008,291.000000,48.000000,,limited evidence
+2013,115.600000,,simplified CSGD,mean and spread,,,,-0.190012,0.905044,,2000-2009,324.000000,52.000000,,limited evidence
+2014,115.600000,,simplified CSGD,mean and spread,,,,-0.519208,0.810947,,2000-2010,346.000000,58.000000,,limited evidence
+2015,115.600000,,simplified CSGD,mean and spread,,,,-0.730433,0.749203,,2000-2011,348.000000,59.000000,,limited evidence
+2016,115.600000,,simplified CSGD,mean and spread,,,,-0.750308,0.740427,,2000-2012,349.000000,60.000000,,limited evidence
+2017,115.600000,,simplified CSGD,mean and spread,,,,-0.813081,0.730372,,2000-2013,390.000000,66.000000,,limited evidence
+2018,115.600000,,simplified CSGD,mean and spread,,,,-0.816292,0.739366,,2000-2014,418.000000,70.000000,,limited evidence
+2019,115.600000,,simplified CSGD,mean and spread,,,,-0.785933,0.745493,,2000-2015,434.000000,74.000000,,limited evidence
+2010,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.014047,0.014047,False,0.248463,1.042708,,,,,,limited evidence
+2011,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 100 trees",0.016951,0.016951,False,0.389472,1.111956,,,,,,limited evidence
+2012,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.016082,0.016082,False,0.032872,0.978383,,,,,,limited evidence
+2013,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.015722,0.015722,False,0.053407,0.993814,,,,,,limited evidence
+2014,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.015429,0.015429,False,0.079139,0.997767,,,,,,limited evidence
+2015,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.014385,0.014385,False,0.080346,0.995535,,,,,,limited evidence
+2016,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.013299,0.013299,False,0.091182,1.000637,,,,,,limited evidence
+2017,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.014025,0.014025,False,0.051271,0.992997,,,,,,limited evidence
+2018,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.014048,0.014048,False,0.065726,1.002978,,,,,,limited evidence
+2019,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.013655,0.013655,False,0.063011,1.002220,,,,,,limited evidence

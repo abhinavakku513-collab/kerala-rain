@@ -1,6 +1,6 @@
 # Lock file for the final test (2010-2019)
 
-**State: LOCKED. The owner's decisions are in; the 2010-2019 extra fields are downloaded and built, with no source gap. The test has not been run. No model result for 2010-2019 exists.**
+**State: LOCKED. The owner's decisions are in; the 2010-2019 extra fields are downloaded and built, with no source gap. The test was run once, on 2026-12-26. The result is in section 10.**
 
 Everything below was chosen on 2006-2009. Once the state line says LOCKED, only the table below and the result may be filled in.
 
@@ -8,7 +8,7 @@ Everything below was chosen on 2006-2009. Once the state line says LOCKED, only 
 |---|---|
 | Commit ID | 5c9d0de6c732352e7d2325e9036166065b927660 |
 | Owner's decisions | Given on 2026-12-26, see section 7 |
-| Date of the test and result | *(Phase 8)* |
+| Date of the test and result | 2026-12-26, started 17:05 on commit aeec711 (same code as 5c9d0de). IMD, 64.5 mm: the main model clearly beat both the corrected forecast and climatology. 10% target: met against IMD (9.6%); above target, not clearly, against IMERG (10.1%). See section 10 |
 
 ## 1. What is tested
 
@@ -118,3 +118,53 @@ It writes `reports/final/started.txt` before the first fit. If the run crashes, 
 2. **Done 2026-12-26 (17,080 rows, no gap).** Build: `python scripts/build_extra.py --test-years`
 3. **Done 2026-12-26, nothing failed.** Rehearse again, run the tests, ruff and the leakage audits; none may fail
 4. The owner commits the code, fills in the commit ID, and changes the state line to LOCKED
+
+## 10. Result (2026-12-26)
+
+Run once with `python scripts/final_test.py --unlock "unlock the test"`. No crash, and no fallback to climatology. Everything is in `reports/final/`; every prediction is in `predictions.parquet`. Unless stated, numbers are for 64.5 mm, 2010-2019, 17,080 district-days: 1,453 events in 116 episodes for IMD, 1,543 events in 131 episodes for IMERG. Brackets are 95% intervals. Differences are first minus second, so a negative Brier difference favours the first.
+
+### Main comparison 1: Brier score (`differences.csv`, `scores.csv`)
+
+| Main model against | Record | Brier difference | Brier skill | Verdict |
+|---|---|---|---|---|
+| Corrected forecast | **IMD (decides)** | -0.00270 [-0.00481, -0.00064] | 4.5% [1.3%, 7.4%] | **clearly better** |
+| Corrected forecast | IMERG | -0.00182 [-0.00386, 0.00020] | 2.7% [-0.3%, 5.5%] | no clear difference |
+| Climatology | **IMD (decides)** | -0.01881 [-0.02645, -0.01208] | 24.9% [19.1%, 30.1%] | **clearly better** |
+| Climatology | IMERG | -0.01054 [-0.01610, -0.00558] | 13.8% [8.0%, 19.1%] | clearly better |
+
+By rule 1 the main model wins. The gain over climatology holds against both records. **The gain over the corrected forecast is small and does not clearly hold against IMERG.** Without 2018 and 2019 it is also not clear against IMD (-0.00200 [-0.00413, 0.00016]), though it is clear against IMERG (-0.00250 [-0.00476, -0.00030]).
+
+### Main comparison 2: the 10% target (`alert_targets.csv`)
+
+| Record | Miss rate per episode | Wording | Plain share of events missed | False alarm ratio | Alert days per district per season | False alarms per district per season |
+|---|---|---|---|---|---|---|
+| IMD | 9.6% [4.7%, 15.4%] | **met** | 3.6% | 86.2% | 72.4 of 122 | 62.4 |
+| IMERG | 10.1% [6.1%, 14.5%] | **above target, not clearly** | 5.5% | 85.6% | 72.4 of 122 | 62.0 |
+
+**The price is an alert on 59% of season days, and about 6 in 7 alerts are false.** Without 2018 and 2019 the miss rate is 10.2% (IMD) and 11.3% (IMERG); for 2013-2019 alone it is 11.3% (IMD) and 9.4% (IMERG). Each value above 10% is "above target, not clearly". Single years vary widely: the worst against IMD is 2015, at 34.1% [4.9%, 66.7%] from 11 episodes.
+
+### Secondary comparisons
+
+| # | Result |
+|---|---|
+| 3. Extra fields against "neither" | IMD: clearly better but tiny, -0.00073 [-0.00136, -0.00013]. IMERG: no clear difference, 0.00017 [-0.00043, 0.00079] |
+| 4. 20% target against 10% | IMD: measured miss rate 18.0% [12.3%, 24.5%], with 16.0 fewer alert days per season; IMERG: 18.5%. The 5% target gave 2.7% (IMD) with 90.3 alert days, the 30% target 28.6% with 41.9 |
+| 5. Borrowing, `tau` 1, against "neither" | No clear difference: IMD -0.00029 [-0.00097, 0.00025], IMERG -0.00031 [-0.00089, 0.00023]. Same without the 550 mm value, and no clear difference between the two. Fallback to Kerala alone: 4 of 10 splits at 64.5 mm, 0 of 10 at 115.6 mm, with and without that value |
+| 6. Simple rules | Miss rates are not clearly different from the corrected forecast's or "neither"'s at 10%, against either record; the main rule has 5.0 and 1.4 fewer alert days per season, both clear. "Chance at least 50%" and "raw forecast passes the limit" miss 91.9% and 94.8% per episode against IMERG, and are as poor against IMD. "Alert every day" misses nothing, with 49.6 more alert days |
+| 7. Recency against equal weights | Miss rate: no clear difference. 0.9 more alert days per season, clear. No reason to switch |
+| 8. Best model by record | It changes: the main model has the lowest Brier score against IMD, borrowing with `tau` 1 against IMERG (0.0655, main model 0.0660). That last gap was not a planned comparison, so it has no interval |
+
+**Which events are missed** (`alert_misses_by_agreement.csv`, plain share): seen by both records 1.6% (12 of 760), IMD only 5.8% (40 of 693), IMERG only 9.3% (73 of 783). About half of each record's events are not seen by the other.
+
+**Reliability** (`reliability.csv`): against IMD, chances from about 20% upwards are somewhat too low (forecast 25%, happened 34%). Against IMERG they are close.
+
+**Relative value** (`alert_relative_value.csv`): the 10% rule is worth using for cost-loss ratios of 0.02 to 0.1 against both records, and is worse than the better of "always act" and "never act" from 0.15 upwards. No real Kerala costs are claimed.
+
+### 115.6 mm (limited evidence)
+
+- Brier against the corrected forecast: IMD -0.00225 [-0.00469, -0.00038], clearly better; IMERG no clear difference. Against climatology: IMD no clear difference; IMERG clearly better. IMD has 273 events in 41 episodes
+- **No miss-rate result:** the calibration years of 2013 and 2014 have only 8 episodes, so those years are "always alert: too little evidence". The 115.6 mm rows of `alert_misses_by_agreement.csv` include those always-alert years and must not be quoted as performance
+
+### 204.5 mm (counts only)
+
+IMD: 43 district-day events in 9 episodes, 39 of them in 2018 and 2019 (`counts_204.csv`).

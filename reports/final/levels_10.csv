@@ -1,0 +1,161 @@
+threshold_mm,model,evaluate,alert_level,calibration_events,calibration_episodes,weighted_evidence,evidence_needed,enough_evidence,evidence
+64.500000,B tau 1,2010,0.008475,552,35,35.000000,10,True,main
+64.500000,B tau 1,2011,0.018086,417,37,37.000000,10,True,main
+64.500000,B tau 1,2012,0.013060,371,41,41.000000,10,True,main
+64.500000,B tau 1,2013,0.016466,232,38,38.000000,10,True,main
+64.500000,B tau 1,2014,0.020416,379,31,31.000000,10,True,main
+64.500000,B tau 1,2015,0.021721,482,29,29.000000,10,True,main
+64.500000,B tau 1,2016,0.004883,554,30,30.000000,10,True,main
+64.500000,B tau 1,2017,0.004467,350,31,31.000000,10,True,main
+64.500000,B tau 1,2018,0.007202,276,33,33.000000,10,True,main
+64.500000,B tau 1,2019,0.014172,481,30,30.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2010,0.008475,552,35,35.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2011,0.015774,417,37,37.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2012,0.013146,371,41,41.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2013,0.015973,232,38,38.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2014,0.020416,379,31,31.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2015,0.021721,482,29,29.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2016,0.005300,554,30,30.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2017,0.004467,350,31,31.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2018,0.007752,276,33,33.000000,10,True,main
+64.500000,B tau 1 without the 550 mm value,2019,0.013829,481,30,30.000000,10,True,main
+64.500000,climatology,2010,0.027650,552,35,35.000000,10,True,main
+64.500000,climatology,2011,0.032258,417,37,37.000000,10,True,main
+64.500000,climatology,2012,0.041667,371,41,41.000000,10,True,main
+64.500000,climatology,2013,0.032258,232,38,38.000000,10,True,main
+64.500000,climatology,2014,0.032258,379,31,31.000000,10,True,main
+64.500000,climatology,2015,0.024324,482,29,29.000000,10,True,main
+64.500000,climatology,2016,0.024938,554,30,30.000000,10,True,main
+64.500000,climatology,2017,0.025463,350,31,31.000000,10,True,main
+64.500000,climatology,2018,0.032397,276,33,33.000000,10,True,main
+64.500000,climatology,2019,0.029740,481,30,30.000000,10,True,main
+64.500000,corrected forecast,2010,0.017566,552,35,35.000000,10,True,main
+64.500000,corrected forecast,2011,0.023049,417,37,37.000000,10,True,main
+64.500000,corrected forecast,2012,0.022057,371,41,41.000000,10,True,main
+64.500000,corrected forecast,2013,0.026682,232,38,38.000000,10,True,main
+64.500000,corrected forecast,2014,0.027883,379,31,31.000000,10,True,main
+64.500000,corrected forecast,2015,0.023479,482,29,29.000000,10,True,main
+64.500000,corrected forecast,2016,0.018435,554,30,30.000000,10,True,main
+64.500000,corrected forecast,2017,0.022620,350,31,31.000000,10,True,main
+64.500000,corrected forecast,2018,0.023425,276,33,33.000000,10,True,main
+64.500000,corrected forecast,2019,0.023680,481,30,30.000000,10,True,main
+64.500000,neither,2010,0.008475,552,35,35.000000,10,True,main
+64.500000,neither,2011,0.016066,417,37,37.000000,10,True,main
+64.500000,neither,2012,0.012496,371,41,41.000000,10,True,main
+64.500000,neither,2013,0.018716,232,38,38.000000,10,True,main
+64.500000,neither,2014,0.020416,379,31,31.000000,10,True,main
+64.500000,neither,2015,0.021721,482,29,29.000000,10,True,main
+64.500000,neither,2016,0.003990,554,30,30.000000,10,True,main
+64.500000,neither,2017,0.004467,350,31,31.000000,10,True,main
+64.500000,neither,2018,0.005741,276,33,33.000000,10,True,main
+64.500000,neither,2019,0.014387,481,30,30.000000,10,True,main
+64.500000,raw forecast,2010,0.000000,552,35,35.000000,10,True,main
+64.500000,raw forecast,2011,0.000000,417,37,37.000000,10,True,main
+64.500000,raw forecast,2012,0.000000,371,41,41.000000,10,True,main
+64.500000,raw forecast,2013,0.000000,232,38,38.000000,10,True,main
+64.500000,raw forecast,2014,0.000000,379,31,31.000000,10,True,main
+64.500000,raw forecast,2015,0.000000,482,29,29.000000,10,True,main
+64.500000,raw forecast,2016,0.000000,554,30,30.000000,10,True,main
+64.500000,raw forecast,2017,0.000000,350,31,31.000000,10,True,main
+64.500000,raw forecast,2018,0.000000,276,33,33.000000,10,True,main
+64.500000,raw forecast,2019,0.000000,481,30,30.000000,10,True,main
+64.500000,simplified CSGD,2010,0.010471,552,35,35.000000,10,True,main
+64.500000,simplified CSGD,2011,0.016169,417,37,37.000000,10,True,main
+64.500000,simplified CSGD,2012,0.017225,371,41,41.000000,10,True,main
+64.500000,simplified CSGD,2013,0.018296,232,38,38.000000,10,True,main
+64.500000,simplified CSGD,2014,0.023847,379,31,31.000000,10,True,main
+64.500000,simplified CSGD,2015,0.019870,482,29,29.000000,10,True,main
+64.500000,simplified CSGD,2016,0.008784,554,30,30.000000,10,True,main
+64.500000,simplified CSGD,2017,0.011812,350,31,31.000000,10,True,main
+64.500000,simplified CSGD,2018,0.015667,276,33,33.000000,10,True,main
+64.500000,simplified CSGD,2019,0.024917,481,30,30.000000,10,True,main
+64.500000,with moisture and wind,2010,0.009293,552,35,35.000000,10,True,main
+64.500000,with moisture and wind,2011,0.017818,417,37,37.000000,10,True,main
+64.500000,with moisture and wind,2012,0.013297,371,41,41.000000,10,True,main
+64.500000,with moisture and wind,2013,0.018955,232,38,38.000000,10,True,main
+64.500000,with moisture and wind,2014,0.022355,379,31,31.000000,10,True,main
+64.500000,with moisture and wind,2015,0.016624,482,29,29.000000,10,True,main
+64.500000,with moisture and wind,2016,0.005122,554,30,30.000000,10,True,main
+64.500000,with moisture and wind,2017,0.005720,350,31,31.000000,10,True,main
+64.500000,with moisture and wind,2018,0.006007,276,33,33.000000,10,True,main
+64.500000,with moisture and wind,2019,0.015822,481,30,30.000000,10,True,main
+115.600000,B tau 1,2010,0.001204,126,19,19.000000,10,True,limited evidence
+115.600000,B tau 1,2011,0.001700,77,14,14.000000,10,True,limited evidence
+115.600000,B tau 1,2012,0.000967,57,11,11.000000,10,True,limited evidence
+115.600000,B tau 1,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,B tau 1,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,B tau 1,2015,0.001691,70,11,11.000000,10,True,limited evidence
+115.600000,B tau 1,2016,0.000738,85,14,14.000000,10,True,limited evidence
+115.600000,B tau 1,2017,0.000843,51,11,11.000000,10,True,limited evidence
+115.600000,B tau 1,2018,0.000771,32,11,11.000000,10,True,limited evidence
+115.600000,B tau 1,2019,0.000744,106,15,15.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2010,0.001204,126,19,19.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2011,0.001680,77,14,14.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2012,0.000942,57,11,11.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,B tau 1 without the 550 mm value,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,B tau 1 without the 550 mm value,2015,0.001891,70,11,11.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2016,0.000736,85,14,14.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2017,0.000810,51,11,11.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2018,0.000798,32,11,11.000000,10,True,limited evidence
+115.600000,B tau 1 without the 550 mm value,2019,0.000766,106,15,15.000000,10,True,limited evidence
+115.600000,climatology,2010,0.004608,126,19,19.000000,10,True,limited evidence
+115.600000,climatology,2011,0.006061,77,14,14.000000,10,True,limited evidence
+115.600000,climatology,2012,0.005376,57,11,11.000000,10,True,limited evidence
+115.600000,climatology,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,climatology,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,climatology,2015,0.000000,70,11,11.000000,10,True,limited evidence
+115.600000,climatology,2016,0.000000,85,14,14.000000,10,True,limited evidence
+115.600000,climatology,2017,0.000000,51,11,11.000000,10,True,limited evidence
+115.600000,climatology,2018,0.000000,32,11,11.000000,10,True,limited evidence
+115.600000,climatology,2019,0.000000,106,15,15.000000,10,True,limited evidence
+115.600000,corrected forecast,2010,0.003554,126,19,19.000000,10,True,limited evidence
+115.600000,corrected forecast,2011,0.004772,77,14,14.000000,10,True,limited evidence
+115.600000,corrected forecast,2012,0.003542,57,11,11.000000,10,True,limited evidence
+115.600000,corrected forecast,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,corrected forecast,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,corrected forecast,2015,0.001338,70,11,11.000000,10,True,limited evidence
+115.600000,corrected forecast,2016,0.003930,85,14,14.000000,10,True,limited evidence
+115.600000,corrected forecast,2017,0.005713,51,11,11.000000,10,True,limited evidence
+115.600000,corrected forecast,2018,0.005024,32,11,11.000000,10,True,limited evidence
+115.600000,corrected forecast,2019,0.006289,106,15,15.000000,10,True,limited evidence
+115.600000,neither,2010,0.002170,126,19,19.000000,10,True,limited evidence
+115.600000,neither,2011,0.002180,77,14,14.000000,10,True,limited evidence
+115.600000,neither,2012,0.001330,57,11,11.000000,10,True,limited evidence
+115.600000,neither,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,neither,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,neither,2015,0.002072,70,11,11.000000,10,True,limited evidence
+115.600000,neither,2016,0.001036,85,14,14.000000,10,True,limited evidence
+115.600000,neither,2017,0.001099,51,11,11.000000,10,True,limited evidence
+115.600000,neither,2018,0.000862,32,11,11.000000,10,True,limited evidence
+115.600000,neither,2019,0.001075,106,15,15.000000,10,True,limited evidence
+115.600000,raw forecast,2010,0.000000,126,19,19.000000,10,True,limited evidence
+115.600000,raw forecast,2011,0.000000,77,14,14.000000,10,True,limited evidence
+115.600000,raw forecast,2012,0.000000,57,11,11.000000,10,True,limited evidence
+115.600000,raw forecast,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,raw forecast,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,raw forecast,2015,0.000000,70,11,11.000000,10,True,limited evidence
+115.600000,raw forecast,2016,0.000000,85,14,14.000000,10,True,limited evidence
+115.600000,raw forecast,2017,0.000000,51,11,11.000000,10,True,limited evidence
+115.600000,raw forecast,2018,0.000000,32,11,11.000000,10,True,limited evidence
+115.600000,raw forecast,2019,0.000000,106,15,15.000000,10,True,limited evidence
+115.600000,simplified CSGD,2010,0.003819,126,19,19.000000,10,True,limited evidence
+115.600000,simplified CSGD,2011,0.004332,77,14,14.000000,10,True,limited evidence
+115.600000,simplified CSGD,2012,0.002643,57,11,11.000000,10,True,limited evidence
+115.600000,simplified CSGD,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,simplified CSGD,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,simplified CSGD,2015,0.006260,70,11,11.000000,10,True,limited evidence
+115.600000,simplified CSGD,2016,0.003069,85,14,14.000000,10,True,limited evidence
+115.600000,simplified CSGD,2017,0.003305,51,11,11.000000,10,True,limited evidence
+115.600000,simplified CSGD,2018,0.003162,32,11,11.000000,10,True,limited evidence
+115.600000,simplified CSGD,2019,0.004815,106,15,15.000000,10,True,limited evidence
+115.600000,with moisture and wind,2010,0.001311,126,19,19.000000,10,True,limited evidence
+115.600000,with moisture and wind,2011,0.002141,77,14,14.000000,10,True,limited evidence
+115.600000,with moisture and wind,2012,0.001290,57,11,11.000000,10,True,limited evidence
+115.600000,with moisture and wind,2013,-inf,25,8,8.000000,10,False,limited evidence
+115.600000,with moisture and wind,2014,-inf,44,8,8.000000,10,False,limited evidence
+115.600000,with moisture and wind,2015,0.002033,70,11,11.000000,10,True,limited evidence
+115.600000,with moisture and wind,2016,0.000991,85,14,14.000000,10,True,limited evidence
+115.600000,with moisture and wind,2017,0.000931,51,11,11.000000,10,True,limited evidence
+115.600000,with moisture and wind,2018,0.000875,32,11,11.000000,10,True,limited evidence
+115.600000,with moisture and wind,2019,0.001107,106,15,15.000000,10,True,limited evidence

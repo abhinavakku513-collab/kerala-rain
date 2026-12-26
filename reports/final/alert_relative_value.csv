@@ -1,0 +1,1596 @@
+record,rule,cost_loss,relative_value,threshold_mm,evidence
+IMD,alert every day,0.010000,0.000000,64.500000,main
+IMD,alert every day,0.020000,0.000000,64.500000,main
+IMD,alert every day,0.030000,0.000000,64.500000,main
+IMD,alert every day,0.050000,0.000000,64.500000,main
+IMD,alert every day,0.075000,0.000000,64.500000,main
+IMD,alert every day,0.100000,-0.194999,64.500000,main
+IMD,alert every day,0.150000,-0.897939,64.500000,main
+IMD,alert every day,0.200000,-1.688747,64.500000,main
+IMD,alert every day,0.300000,-3.609281,64.500000,main
+IMD,alert every day,0.400000,-6.169993,64.500000,main
+IMD,alert every day,0.500000,-9.754990,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.010000,-6.408844,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.020000,-2.671722,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.030000,-1.426015,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.050000,-0.429449,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.075000,0.068834,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.100000,0.184981,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.150000,0.178414,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.200000,0.171025,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.300000,0.153082,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.400000,0.129158,64.500000,main
+IMD,"corrected forecast, chance at least 50%",0.500000,0.095664,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.010000,0.072823,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.020000,0.236002,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.030000,0.290395,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.050000,0.333909,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.075000,0.355666,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.100000,0.243022,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.150000,-0.181612,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.200000,-0.659326,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.300000,-1.819487,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.400000,-3.366368,64.500000,main
+IMD,"corrected forecast, equal, 10% target",0.500000,-5.532003,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.010000,-0.114993,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.020000,0.224163,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.030000,0.337216,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.050000,0.427657,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.075000,0.472878,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.100000,0.397109,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.150000,0.085381,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.200000,-0.265313,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.300000,-1.116999,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.400000,-2.252581,64.500000,main
+IMD,"corrected forecast, equal, 20% target",0.500000,-3.842395,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.010000,-0.396173,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.020000,0.138158,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.030000,0.316269,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.050000,0.458757,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.075000,0.530001,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.100000,0.480921,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.150000,0.243189,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.200000,-0.024260,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.300000,-0.673778,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.400000,-1.539803,64.500000,main
+IMD,"corrected forecast, equal, 30% target",0.500000,-2.752237,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.010000,0.139758,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.020000,0.197351,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.030000,0.216548,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.050000,0.231906,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.075000,0.239585,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.100000,0.095894,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.150000,-0.428647,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.200000,-1.018754,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.300000,-2.451873,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.400000,-4.362698,64.500000,main
+IMD,"corrected forecast, equal, 5% target",0.500000,-7.037853,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.010000,0.074806,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.020000,0.234786,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.030000,0.288112,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.050000,0.330774,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.075000,0.352104,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.100000,0.238510,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.150000,-0.189183,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.200000,-0.670337,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.300000,-1.838856,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.400000,-3.396880,64.500000,main
+IMD,"corrected forecast, recency, 10% target",0.500000,-5.578114,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.010000,-0.113010,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.020000,0.222947,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.030000,0.334933,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.050000,0.424522,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.075000,0.469316,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.100000,0.392598,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.150000,0.077811,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.200000,-0.276325,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.300000,-1.136368,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.400000,-2.283092,64.500000,main
+IMD,"corrected forecast, recency, 20% target",0.500000,-3.888507,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.010000,-0.409164,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.020000,0.128368,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.030000,0.307545,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.050000,0.450886,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.075000,0.522557,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.100000,0.472280,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.150000,0.229869,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.200000,-0.042842,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.300000,-0.705142,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.400000,-1.588208,64.500000,main
+IMD,"corrected forecast, recency, 30% target",0.500000,-2.824501,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.010000,0.119985,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.020000,0.177577,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.030000,0.196775,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.050000,0.212133,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.075000,0.219812,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.100000,0.072264,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.150000,-0.466175,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.200000,-1.071920,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.300000,-2.543014,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.400000,-4.504474,64.500000,main
+IMD,"corrected forecast, recency, 5% target",0.500000,-7.250516,64.500000,main
+IMD,"neither, chance at least 50%",0.010000,-6.389198,64.500000,main
+IMD,"neither, chance at least 50%",0.020000,-2.661675,64.500000,main
+IMD,"neither, chance at least 50%",0.030000,-1.419168,64.500000,main
+IMD,"neither, chance at least 50%",0.050000,-0.425162,64.500000,main
+IMD,"neither, chance at least 50%",0.075000,0.071841,64.500000,main
+IMD,"neither, chance at least 50%",0.100000,0.187811,64.500000,main
+IMD,"neither, chance at least 50%",0.150000,0.181693,64.500000,main
+IMD,"neither, chance at least 50%",0.200000,0.174811,64.500000,main
+IMD,"neither, chance at least 50%",0.300000,0.158097,64.500000,main
+IMD,"neither, chance at least 50%",0.400000,0.135811,64.500000,main
+IMD,"neither, chance at least 50%",0.500000,0.104611,64.500000,main
+IMD,"neither, equal, 10% target",0.010000,0.118065,64.500000,main
+IMD,"neither, equal, 10% target",0.020000,0.274845,64.500000,main
+IMD,"neither, equal, 10% target",0.030000,0.327105,64.500000,main
+IMD,"neither, equal, 10% target",0.050000,0.368913,64.500000,main
+IMD,"neither, equal, 10% target",0.075000,0.389817,64.500000,main
+IMD,"neither, equal, 10% target",0.100000,0.283322,64.500000,main
+IMD,"neither, equal, 10% target",0.150000,-0.118416,64.500000,main
+IMD,"neither, equal, 10% target",0.200000,-0.570372,64.500000,main
+IMD,"neither, equal, 10% target",0.300000,-1.667978,64.500000,main
+IMD,"neither, equal, 10% target",0.400000,-3.131452,64.500000,main
+IMD,"neither, equal, 10% target",0.500000,-5.180317,64.500000,main
+IMD,"neither, equal, 20% target",0.010000,-0.058808,64.500000,main
+IMD,"neither, equal, 20% target",0.020000,0.264350,64.500000,main
+IMD,"neither, equal, 20% target",0.030000,0.372070,64.500000,main
+IMD,"neither, equal, 20% target",0.050000,0.458245,64.500000,main
+IMD,"neither, equal, 20% target",0.075000,0.501333,64.500000,main
+IMD,"neither, equal, 20% target",0.100000,0.429839,64.500000,main
+IMD,"neither, equal, 20% target",0.150000,0.135339,64.500000,main
+IMD,"neither, equal, 20% target",0.200000,-0.195974,64.500000,main
+IMD,"neither, equal, 20% target",0.300000,-1.000590,64.500000,main
+IMD,"neither, equal, 20% target",0.400000,-2.073411,64.500000,main
+IMD,"neither, equal, 20% target",0.500000,-3.575361,64.500000,main
+IMD,"neither, equal, 30% target",0.010000,-0.492545,64.500000,main
+IMD,"neither, equal, 30% target",0.020000,0.108978,64.500000,main
+IMD,"neither, equal, 30% target",0.030000,0.309486,64.500000,main
+IMD,"neither, equal, 30% target",0.050000,0.469892,64.500000,main
+IMD,"neither, equal, 30% target",0.075000,0.550095,64.500000,main
+IMD,"neither, equal, 30% target",0.100000,0.510285,64.500000,main
+IMD,"neither, equal, 30% target",0.150000,0.298328,64.500000,main
+IMD,"neither, equal, 30% target",0.200000,0.059876,64.500000,main
+IMD,"neither, equal, 30% target",0.300000,-0.519221,64.500000,main
+IMD,"neither, equal, 30% target",0.400000,-1.291351,64.500000,main
+IMD,"neither, equal, 30% target",0.500000,-2.372333,64.500000,main
+IMD,"neither, equal, 5% target",0.010000,0.193319,64.500000,main
+IMD,"neither, equal, 5% target",0.020000,0.222116,64.500000,main
+IMD,"neither, equal, 5% target",0.030000,0.231714,64.500000,main
+IMD,"neither, equal, 5% target",0.050000,0.239393,64.500000,main
+IMD,"neither, equal, 5% target",0.075000,0.243233,64.500000,main
+IMD,"neither, equal, 5% target",0.100000,0.097958,64.500000,main
+IMD,"neither, equal, 5% target",0.150000,-0.429011,64.500000,main
+IMD,"neither, equal, 5% target",0.200000,-1.021851,64.500000,main
+IMD,"neither, equal, 5% target",0.300000,-2.461607,64.500000,main
+IMD,"neither, equal, 5% target",0.400000,-4.381280,64.500000,main
+IMD,"neither, equal, 5% target",0.500000,-7.068823,64.500000,main
+IMD,"neither, recency, 10% target",0.010000,0.118257,64.500000,main
+IMD,"neither, recency, 10% target",0.020000,0.265438,64.500000,main
+IMD,"neither, recency, 10% target",0.030000,0.314498,64.500000,main
+IMD,"neither, recency, 10% target",0.050000,0.353747,64.500000,main
+IMD,"neither, recency, 10% target",0.075000,0.373371,64.500000,main
+IMD,"neither, recency, 10% target",0.100000,0.262904,64.500000,main
+IMD,"neither, recency, 10% target",0.150000,-0.152059,64.500000,main
+IMD,"neither, recency, 10% target",0.200000,-0.618892,64.500000,main
+IMD,"neither, recency, 10% target",0.300000,-1.752630,64.500000,main
+IMD,"neither, recency, 10% target",0.400000,-3.264281,64.500000,main
+IMD,"neither, recency, 10% target",0.500000,-5.380592,64.500000,main
+IMD,"neither, recency, 20% target",0.010000,-0.125936,64.500000,main
+IMD,"neither, recency, 20% target",0.020000,0.222819,64.500000,main
+IMD,"neither, recency, 20% target",0.030000,0.339071,64.500000,main
+IMD,"neither, recency, 20% target",0.050000,0.432073,64.500000,main
+IMD,"neither, recency, 20% target",0.075000,0.478573,64.500000,main
+IMD,"neither, recency, 20% target",0.100000,0.404680,64.500000,main
+IMD,"neither, recency, 20% target",0.150000,0.098619,64.500000,main
+IMD,"neither, recency, 20% target",0.200000,-0.245699,64.500000,main
+IMD,"neither, recency, 20% target",0.300000,-1.081900,64.500000,main
+IMD,"neither, recency, 20% target",0.400000,-2.196834,64.500000,main
+IMD,"neither, recency, 20% target",0.500000,-3.757743,64.500000,main
+IMD,"neither, recency, 30% target",0.010000,-0.502656,64.500000,main
+IMD,"neither, recency, 30% target",0.020000,0.102067,64.500000,main
+IMD,"neither, recency, 30% target",0.030000,0.303641,64.500000,main
+IMD,"neither, recency, 30% target",0.050000,0.464900,64.500000,main
+IMD,"neither, recency, 30% target",0.075000,0.545530,64.500000,main
+IMD,"neither, recency, 30% target",0.100000,0.505085,64.500000,main
+IMD,"neither, recency, 30% target",0.150000,0.290474,64.500000,main
+IMD,"neither, recency, 30% target",0.200000,0.049036,64.500000,main
+IMD,"neither, recency, 30% target",0.300000,-0.537312,64.500000,main
+IMD,"neither, recency, 30% target",0.400000,-1.319110,64.500000,main
+IMD,"neither, recency, 30% target",0.500000,-2.413627,64.500000,main
+IMD,"neither, recency, 5% target",0.010000,0.184488,64.500000,main
+IMD,"neither, recency, 5% target",0.020000,0.213285,64.500000,main
+IMD,"neither, recency, 5% target",0.030000,0.222883,64.500000,main
+IMD,"neither, recency, 5% target",0.050000,0.230562,64.500000,main
+IMD,"neither, recency, 5% target",0.075000,0.234402,64.500000,main
+IMD,"neither, recency, 5% target",0.100000,0.087405,64.500000,main
+IMD,"neither, recency, 5% target",0.150000,-0.445771,64.500000,main
+IMD,"neither, recency, 5% target",0.200000,-1.045595,64.500000,main
+IMD,"neither, recency, 5% target",0.300000,-2.502310,64.500000,main
+IMD,"neither, recency, 5% target",0.400000,-4.444597,64.500000,main
+IMD,"neither, recency, 5% target",0.500000,-7.163799,64.500000,main
+IMD,raw forecast average passes the limit,0.010000,-7.236706,64.500000,main
+IMD,raw forecast average passes the limit,0.020000,-3.080438,64.500000,main
+IMD,raw forecast average passes the limit,0.030000,-1.695015,64.500000,main
+IMD,raw forecast average passes the limit,0.050000,-0.586677,64.500000,main
+IMD,raw forecast average passes the limit,0.075000,-0.032508,64.500000,main
+IMD,raw forecast average passes the limit,0.100000,0.097270,64.500000,main
+IMD,raw forecast average passes the limit,0.150000,0.092142,64.500000,main
+IMD,raw forecast average passes the limit,0.200000,0.086373,64.500000,main
+IMD,raw forecast average passes the limit,0.300000,0.072363,64.500000,main
+IMD,raw forecast average passes the limit,0.400000,0.053682,64.500000,main
+IMD,raw forecast average passes the limit,0.500000,0.027529,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.010000,-6.275357,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.020000,-2.605427,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.030000,-1.382116,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.050000,-0.403468,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.075000,0.085856,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.100000,0.199969,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.150000,0.193717,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.200000,0.186683,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.300000,0.169600,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.400000,0.146823,64.500000,main
+IMD,"with moisture and wind, chance at least 50%",0.500000,0.114935,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.010000,0.111410,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.020000,0.277788,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.030000,0.333248,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.050000,0.377616,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.075000,0.399799,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.100000,0.296016,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.150000,-0.097041,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.200000,-0.539229,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.300000,-1.613116,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.400000,-3.044964,64.500000,main
+IMD,"with moisture and wind, equal, 10% target",0.500000,-5.049553,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.010000,-0.078198,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.020000,0.254559,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.030000,0.365479,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.050000,0.454214,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.075000,0.498582,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.100000,0.427315,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.150000,0.132545,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.200000,-0.199071,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.300000,-1.004424,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.400000,-2.078229,64.500000,main
+IMD,"with moisture and wind, equal, 20% target",0.500000,-3.581555,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.010000,-0.529852,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.020000,0.094068,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.030000,0.302041,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.050000,0.468420,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.075000,0.551609,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.100000,0.513879,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.150000,0.306870,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.200000,0.073985,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.300000,-0.491594,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.400000,-1.245699,64.500000,main
+IMD,"with moisture and wind, equal, 30% target",0.500000,-2.301445,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.010000,0.200486,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.020000,0.242081,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.030000,0.255946,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.050000,0.267038,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.075000,0.272584,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.100000,0.134052,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.150000,-0.370066,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.200000,-0.937199,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.300000,-2.314522,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.400000,-4.150952,64.500000,main
+IMD,"with moisture and wind, equal, 5% target",0.500000,-6.721955,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.010000,0.103667,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.020000,0.270045,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.030000,0.325505,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.050000,0.369873,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.075000,0.392056,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.100000,0.286763,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.150000,-0.111736,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.200000,-0.560048,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.300000,-1.648805,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.400000,-3.100482,64.500000,main
+IMD,"with moisture and wind, recency, 10% target",0.500000,-5.132829,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.010000,-0.088373,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.020000,0.241185,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.030000,0.351038,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.050000,0.438920,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.075000,0.482861,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.100000,0.408274,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.150000,0.101899,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.200000,-0.242774,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.300000,-1.079835,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.400000,-2.195916,64.500000,main
+IMD,"with moisture and wind, recency, 20% target",0.500000,-3.758431,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.010000,-0.516542,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.020000,0.097779,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.030000,0.302553,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.050000,0.466372,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.075000,0.548282,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.100000,0.509138,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.150000,0.298126,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.200000,0.060736,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.300000,-0.515780,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.400000,-1.284469,64.500000,main
+IMD,"with moisture and wind, recency, 30% target",0.500000,-2.360633,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.010000,0.198695,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.020000,0.230690,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.030000,0.241356,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.050000,0.249888,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.075000,0.254154,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.100000,0.111264,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.150000,-0.407473,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.200000,-0.991053,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.300000,-2.408318,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.400000,-4.298004,64.500000,main
+IMD,"with moisture and wind, recency, 5% target",0.500000,-6.943565,64.500000,main
+IMERG,alert every day,0.010000,0.000000,64.500000,main
+IMERG,alert every day,0.020000,0.000000,64.500000,main
+IMERG,alert every day,0.030000,0.000000,64.500000,main
+IMERG,alert every day,0.050000,0.000000,64.500000,main
+IMERG,alert every day,0.075000,0.000000,64.500000,main
+IMERG,alert every day,0.100000,-0.118816,64.500000,main
+IMERG,alert every day,0.150000,-0.776943,64.500000,main
+IMERG,alert every day,0.200000,-1.517336,64.500000,main
+IMERG,alert every day,0.300000,-3.315434,64.500000,main
+IMERG,alert every day,0.400000,-5.712897,64.500000,main
+IMERG,alert every day,0.500000,-9.069345,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.010000,-7.108901,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.020000,-3.018665,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.030000,-1.655253,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.050000,-0.564523,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.075000,-0.019159,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.100000,0.164830,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.150000,0.158095,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.200000,0.150518,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.300000,0.132117,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.400000,0.107583,64.500000,main
+IMERG,"corrected forecast, chance at least 50%",0.500000,0.073234,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.010000,-0.171333,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.020000,0.115080,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.030000,0.210551,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.050000,0.286928,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.075000,0.325116,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.100000,0.266292,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.150000,-0.131371,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.200000,-0.578743,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.300000,-1.665216,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.400000,-3.113847,64.500000,main
+IMERG,"corrected forecast, equal, 10% target",0.500000,-5.141931,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.010000,-0.669177,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.020000,-0.051297,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.030000,0.154663,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.050000,0.319431,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.075000,0.401815,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.100000,0.376827,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.150000,0.083451,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.200000,-0.246598,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.300000,-1.048144,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.400000,-2.116872,64.500000,main
+IMERG,"corrected forecast, equal, 20% target",0.500000,-3.613091,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.010000,-1.190127,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.020000,-0.256871,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.030000,0.054215,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.050000,0.303083,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.075000,0.427517,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.100000,0.429106,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.150000,0.203843,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.200000,-0.049579,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.300000,-0.665031,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.400000,-1.485634,64.500000,main
+IMERG,"corrected forecast, equal, 30% target",0.500000,-2.634478,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.010000,0.018279,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.020000,0.137350,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.030000,0.177040,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.050000,0.208792,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.075000,0.224668,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.100000,0.141427,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.150000,-0.349510,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.200000,-0.901815,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.300000,-2.243126,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.400000,-4.031540,64.500000,main
+IMERG,"corrected forecast, equal, 5% target",0.500000,-6.535321,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.010000,-0.162901,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.020000,0.117075,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.030000,0.210401,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.050000,0.285061,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.075000,0.322392,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.100000,0.262764,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.150000,-0.137738,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.200000,-0.588302,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.300000,-1.682529,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.400000,-3.141499,64.500000,main
+IMERG,"corrected forecast, recency, 10% target",0.500000,-5.184057,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.010000,-0.660745,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.020000,-0.049302,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.030000,0.154513,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.050000,0.317565,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.075000,0.399090,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.100000,0.373299,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.150000,0.077084,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.200000,-0.256157,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.300000,-1.065457,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.400000,-2.144524,64.500000,main
+IMERG,"corrected forecast, recency, 20% target",0.500000,-3.655217,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.010000,-1.125957,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.020000,-0.228101,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.030000,0.071185,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.050000,0.310613,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.075000,0.430328,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.100000,0.429610,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.150000,0.200450,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.200000,-0.057356,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.300000,-0.683455,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.400000,-1.518254,64.500000,main
+IMERG,"corrected forecast, recency, 30% target",0.500000,-2.686973,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.010000,0.030572,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.020000,0.133552,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.030000,0.167879,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.050000,0.195340,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.075000,0.209071,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.100000,0.122777,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.150000,-0.381038,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.200000,-0.947829,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.300000,-2.324322,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.400000,-4.159646,64.500000,main
+IMERG,"corrected forecast, recency, 5% target",0.500000,-6.729099,64.500000,main
+IMERG,"neither, chance at least 50%",0.010000,-7.159941,64.500000,main
+IMERG,"neither, chance at least 50%",0.020000,-3.043960,64.500000,main
+IMERG,"neither, chance at least 50%",0.030000,-1.671966,64.500000,main
+IMERG,"neither, chance at least 50%",0.050000,-0.574371,64.500000,main
+IMERG,"neither, chance at least 50%",0.075000,-0.025573,64.500000,main
+IMERG,"neither, chance at least 50%",0.100000,0.159574,64.500000,main
+IMERG,"neither, chance at least 50%",0.150000,0.152796,64.500000,main
+IMERG,"neither, chance at least 50%",0.200000,0.145172,64.500000,main
+IMERG,"neither, chance at least 50%",0.300000,0.126655,64.500000,main
+IMERG,"neither, chance at least 50%",0.400000,0.101966,64.500000,main
+IMERG,"neither, chance at least 50%",0.500000,0.067401,64.500000,main
+IMERG,"neither, equal, 10% target",0.010000,-0.151574,64.500000,main
+IMERG,"neither, equal, 10% target",0.020000,0.141276,64.500000,main
+IMERG,"neither, equal, 10% target",0.030000,0.238892,64.500000,main
+IMERG,"neither, equal, 10% target",0.050000,0.316985,64.500000,main
+IMERG,"neither, equal, 10% target",0.075000,0.356032,64.500000,main
+IMERG,"neither, equal, 10% target",0.100000,0.301361,64.500000,main
+IMERG,"neither, equal, 10% target",0.150000,-0.074911,64.500000,main
+IMERG,"neither, equal, 10% target",0.200000,-0.498218,64.500000,main
+IMERG,"neither, equal, 10% target",0.300000,-1.526248,64.500000,main
+IMERG,"neither, equal, 10% target",0.400000,-2.896954,64.500000,main
+IMERG,"neither, equal, 10% target",0.500000,-4.815943,64.500000,main
+IMERG,"neither, equal, 20% target",0.010000,-0.561177,64.500000,main
+IMERG,"neither, equal, 20% target",0.020000,0.014868,64.500000,main
+IMERG,"neither, equal, 20% target",0.030000,0.206882,64.500000,main
+IMERG,"neither, equal, 20% target",0.050000,0.360494,64.500000,main
+IMERG,"neither, equal, 20% target",0.075000,0.437300,64.500000,main
+IMERG,"neither, equal, 20% target",0.100000,0.413408,64.500000,main
+IMERG,"neither, equal, 20% target",0.150000,0.136594,64.500000,main
+IMERG,"neither, equal, 20% target",0.200000,-0.174822,64.500000,main
+IMERG,"neither, equal, 20% target",0.300000,-0.931117,64.500000,main
+IMERG,"neither, equal, 20% target",0.400000,-1.939512,64.500000,main
+IMERG,"neither, equal, 20% target",0.500000,-3.351264,64.500000,main
+IMERG,"neither, equal, 30% target",0.010000,-1.068224,64.500000,main
+IMERG,"neither, equal, 30% target",0.020000,-0.176804,64.500000,main
+IMERG,"neither, equal, 30% target",0.030000,0.120336,64.500000,main
+IMERG,"neither, equal, 30% target",0.050000,0.358049,64.500000,main
+IMERG,"neither, equal, 30% target",0.075000,0.476905,64.500000,main
+IMERG,"neither, equal, 30% target",0.100000,0.481241,64.500000,main
+IMERG,"neither, equal, 30% target",0.150000,0.281690,64.500000,main
+IMERG,"neither, equal, 30% target",0.200000,0.057194,64.500000,main
+IMERG,"neither, equal, 30% target",0.300000,-0.488010,64.500000,main
+IMERG,"neither, equal, 30% target",0.400000,-1.214949,64.500000,main
+IMERG,"neither, equal, 30% target",0.500000,-2.232664,64.500000,main
+IMERG,"neither, equal, 5% target",0.010000,0.065714,64.500000,main
+IMERG,"neither, equal, 5% target",0.020000,0.159040,64.500000,main
+IMERG,"neither, equal, 5% target",0.030000,0.190148,64.500000,main
+IMERG,"neither, equal, 5% target",0.050000,0.215035,64.500000,main
+IMERG,"neither, equal, 5% target",0.075000,0.227478,64.500000,main
+IMERG,"neither, equal, 5% target",0.100000,0.142651,64.500000,main
+IMERG,"neither, equal, 5% target",0.150000,-0.350616,64.500000,main
+IMERG,"neither, equal, 5% target",0.200000,-0.905541,64.500000,main
+IMERG,"neither, equal, 5% target",0.300000,-2.253217,64.500000,main
+IMERG,"neither, equal, 5% target",0.400000,-4.050119,64.500000,main
+IMERG,"neither, equal, 5% target",0.500000,-6.565781,64.500000,main
+IMERG,"neither, recency, 10% target",0.010000,-0.099891,64.500000,main
+IMERG,"neither, recency, 10% target",0.020000,0.157559,64.500000,main
+IMERG,"neither, recency, 10% target",0.030000,0.243376,64.500000,main
+IMERG,"neither, recency, 10% target",0.050000,0.312029,64.500000,main
+IMERG,"neither, recency, 10% target",0.075000,0.346356,64.500000,main
+IMERG,"neither, recency, 10% target",0.100000,0.287895,64.500000,main
+IMERG,"neither, recency, 10% target",0.150000,-0.100492,64.500000,main
+IMERG,"neither, recency, 10% target",0.200000,-0.537427,64.500000,main
+IMERG,"neither, recency, 10% target",0.300000,-1.598556,64.500000,main
+IMERG,"neither, recency, 10% target",0.400000,-3.013394,64.500000,main
+IMERG,"neither, recency, 10% target",0.500000,-4.994167,64.500000,main
+IMERG,"neither, recency, 20% target",0.010000,-0.557894,64.500000,main
+IMERG,"neither, recency, 20% target",0.020000,0.008496,64.500000,main
+IMERG,"neither, recency, 20% target",0.030000,0.197292,64.500000,main
+IMERG,"neither, recency, 20% target",0.050000,0.348330,64.500000,main
+IMERG,"neither, recency, 20% target",0.075000,0.423848,64.500000,main
+IMERG,"neither, recency, 20% target",0.100000,0.397638,64.500000,main
+IMERG,"neither, recency, 20% target",0.150000,0.110404,64.500000,main
+IMERG,"neither, recency, 20% target",0.200000,-0.212735,64.500000,main
+IMERG,"neither, recency, 20% target",0.300000,-0.997500,64.500000,main
+IMERG,"neither, recency, 20% target",0.400000,-2.043854,64.500000,main
+IMERG,"neither, recency, 20% target",0.500000,-3.508749,64.500000,main
+IMERG,"neither, recency, 30% target",0.010000,-1.065521,64.500000,main
+IMERG,"neither, recency, 30% target",0.020000,-0.177319,64.500000,main
+IMERG,"neither, recency, 30% target",0.030000,0.118749,64.500000,main
+IMERG,"neither, recency, 30% target",0.050000,0.355603,64.500000,main
+IMERG,"neither, recency, 30% target",0.075000,0.474030,64.500000,main
+IMERG,"neither, recency, 30% target",0.100000,0.477785,64.500000,main
+IMERG,"neither, recency, 30% target",0.150000,0.275819,64.500000,main
+IMERG,"neither, recency, 30% target",0.200000,0.048607,64.500000,main
+IMERG,"neither, recency, 30% target",0.300000,-0.503194,64.500000,main
+IMERG,"neither, recency, 30% target",0.400000,-1.238928,64.500000,main
+IMERG,"neither, recency, 30% target",0.500000,-2.268957,64.500000,main
+IMERG,"neither, recency, 5% target",0.010000,0.089013,64.500000,main
+IMERG,"neither, recency, 5% target",0.020000,0.166248,64.500000,main
+IMERG,"neither, recency, 5% target",0.030000,0.191993,64.500000,main
+IMERG,"neither, recency, 5% target",0.050000,0.212589,64.500000,main
+IMERG,"neither, recency, 5% target",0.075000,0.222887,64.500000,main
+IMERG,"neither, recency, 5% target",0.100000,0.136315,64.500000,main
+IMERG,"neither, recency, 5% target",0.150000,-0.362586,64.500000,main
+IMERG,"neither, recency, 5% target",0.200000,-0.923850,64.500000,main
+IMERG,"neither, recency, 5% target",0.300000,-2.286918,64.500000,main
+IMERG,"neither, recency, 5% target",0.400000,-4.104342,64.500000,main
+IMERG,"neither, recency, 5% target",0.500000,-6.648736,64.500000,main
+IMERG,raw forecast average passes the limit,0.010000,-7.748471,64.500000,main
+IMERG,raw forecast average passes the limit,0.020000,-3.333205,64.500000,main
+IMERG,raw forecast average passes the limit,0.030000,-1.861449,64.500000,main
+IMERG,raw forecast average passes the limit,0.050000,-0.684045,64.500000,main
+IMERG,raw forecast average passes the limit,0.075000,-0.095342,64.500000,main
+IMERG,raw forecast average passes the limit,0.100000,0.103838,64.500000,main
+IMERG,raw forecast average passes the limit,0.150000,0.099729,64.500000,main
+IMERG,raw forecast average passes the limit,0.200000,0.095107,64.500000,main
+IMERG,raw forecast average passes the limit,0.300000,0.083881,64.500000,main
+IMERG,raw forecast average passes the limit,0.400000,0.068913,64.500000,main
+IMERG,raw forecast average passes the limit,0.500000,0.047959,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.010000,-7.077621,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.020000,-3.003476,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.030000,-1.645427,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.050000,-0.558988,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.075000,-0.015769,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.100000,0.167423,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.150000,0.160307,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.200000,0.152301,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.300000,0.132858,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.400000,0.106935,64.500000,main
+IMERG,"with moisture and wind, chance at least 50%",0.500000,0.070642,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.010000,-0.100341,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.020000,0.173199,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.030000,0.264380,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.050000,0.337324,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.075000,0.373796,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.100000,0.319795,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.150000,-0.047920,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.200000,-0.461601,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.300000,-1.466253,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.400000,-2.805790,64.500000,main
+IMERG,"with moisture and wind, equal, 10% target",0.500000,-4.681141,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.010000,-0.548497,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.020000,0.021111,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.030000,0.210980,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.050000,0.362876,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.075000,0.438823,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.100000,0.414632,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.150000,0.137776,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.200000,-0.173688,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.300000,-0.930099,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.400000,-1.938648,64.500000,main
+IMERG,"with moisture and wind, equal, 20% target",0.500000,-3.350616,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.010000,-1.112184,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.020000,-0.195018,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.030000,0.110703,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.050000,0.355281,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.075000,0.477570,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.100000,0.483906,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.150000,0.288971,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.200000,0.069669,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.300000,-0.462920,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.400000,-1.173040,64.500000,main
+IMERG,"with moisture and wind, equal, 30% target",0.500000,-2.167207,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.010000,0.085795,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.020000,0.185557,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.030000,0.218811,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.050000,0.245414,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.075000,0.258716,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.100000,0.178080,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.150000,-0.293584,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.200000,-0.824206,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.300000,-2.112860,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.400000,-3.831065,64.500000,main
+IMERG,"with moisture and wind, equal, 5% target",0.500000,-6.236552,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.010000,-0.088820,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.020000,0.175066,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.030000,0.263028,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.050000,0.333398,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.075000,0.368583,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.100000,0.313243,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.150000,-0.059472,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.200000,-0.478775,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.300000,-1.497084,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.400000,-2.854828,64.500000,main
+IMERG,"with moisture and wind, recency, 10% target",0.500000,-4.755671,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.010000,-0.513677,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.020000,0.030186,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.030000,0.211474,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.050000,0.356504,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.075000,0.429019,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.100000,0.401743,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.150000,0.114254,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.200000,-0.209170,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.300000,-0.994630,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.400000,-2.041910,64.500000,main
+IMERG,"with moisture and wind, recency, 20% target",0.500000,-3.508101,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.010000,-1.066615,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.020000,-0.175195,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.030000,0.121945,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.050000,0.359658,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.075000,0.478514,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.100000,0.483042,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.150000,0.284549,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.200000,0.061244,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.300000,-0.481067,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.400000,-1.204148,64.500000,main
+IMERG,"with moisture and wind, recency, 30% target",0.500000,-2.216461,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.010000,0.109738,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.020000,0.186973,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.030000,0.212718,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.050000,0.233314,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.075000,0.243612,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.100000,0.159502,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.150000,-0.325760,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.200000,-0.871679,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.300000,-2.197482,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.400000,-3.965219,64.500000,main
+IMERG,"with moisture and wind, recency, 5% target",0.500000,-6.440052,64.500000,main
+IMD,alert every day,0.010000,0.000000,115.600000,limited evidence
+IMD,alert every day,0.020000,-0.256410,115.600000,limited evidence
+IMD,alert every day,0.030000,-0.904044,115.600000,limited evidence
+IMD,alert every day,0.050000,-2.240216,115.600000,limited evidence
+IMD,alert every day,0.075000,-3.991684,115.600000,limited evidence
+IMD,alert every day,0.100000,-5.840456,115.600000,limited evidence
+IMD,alert every day,0.150000,-9.864253,115.600000,limited evidence
+IMD,alert every day,0.200000,-14.391026,115.600000,limited evidence
+IMD,alert every day,0.300000,-25.384615,115.600000,limited evidence
+IMD,alert every day,0.400000,-40.042735,115.600000,limited evidence
+IMD,alert every day,0.500000,-60.564103,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.010000,-0.551556,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.020000,0.033640,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.030000,0.032098,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.050000,0.028918,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.075000,0.024750,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.100000,0.020350,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.150000,0.010774,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.200000,0.000000,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.300000,-0.026164,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.400000,-0.061050,115.600000,limited evidence
+IMD,"corrected forecast, chance at least 50%",0.500000,-0.109890,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.010000,0.248349,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.020000,0.074307,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.030000,-0.393414,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.050000,-1.358396,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.075000,-2.623305,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.100000,-3.958486,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.150000,-6.864469,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.200000,-10.133700,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.300000,-18.073260,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.400000,-28.659341,115.600000,limited evidence
+IMD,"corrected forecast, equal, 10% target",0.500000,-43.479853,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.010000,0.413756,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.020000,0.312028,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.030000,-0.018051,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.050000,-0.699055,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.075000,-1.591724,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.100000,-2.533985,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.150000,-4.584788,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.200000,-6.891941,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.300000,-12.495029,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.400000,-19.965812,115.600000,limited evidence
+IMD,"corrected forecast, equal, 20% target",0.500000,-30.424908,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.010000,0.461534,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.020000,0.416910,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.030000,0.163551,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.050000,-0.359167,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.075000,-1.044352,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.100000,-1.767603,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.150000,-3.341737,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.200000,-5.112637,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.300000,-9.413396,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.400000,-15.147741,115.600000,limited evidence
+IMD,"corrected forecast, equal, 30% target",0.500000,-23.175824,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.010000,0.026715,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.020000,-0.219107,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.030000,-0.845625,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.050000,-2.138230,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.075000,-3.832591,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.100000,-5.621083,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.150000,-9.513682,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.200000,-13.892857,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.300000,-24.527996,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.400000,-38.708181,115.600000,limited evidence
+IMD,"corrected forecast, equal, 5% target",0.500000,-58.560440,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.010000,0.108645,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.020000,-0.112432,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.030000,-0.682074,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.050000,-1.857336,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.075000,-3.397881,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.100000,-5.024013,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.150000,-8.563241,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.200000,-12.544872,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.300000,-22.214547,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.400000,-35.107448,115.600000,limited evidence
+IMD,"corrected forecast, recency, 10% target",0.500000,-53.157509,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.010000,0.198965,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.020000,0.015998,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.030000,-0.479891,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.050000,-1.502988,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.075000,-2.844075,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.100000,-4.259666,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.150000,-7.340659,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.200000,-10.806777,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.300000,-19.224490,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.400000,-30.448107,115.600000,limited evidence
+IMD,"corrected forecast, recency, 20% target",0.500000,-46.161172,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.010000,0.233177,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.020000,0.085146,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.030000,-0.361882,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.050000,-1.284172,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.075000,-2.493119,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.100000,-3.769231,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.150000,-6.546649,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.200000,-9.671245,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.300000,-17.259550,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.400000,-27.377289,115.600000,limited evidence
+IMD,"corrected forecast, recency, 30% target",0.500000,-41.542125,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.020000,-0.256410,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.030000,-0.904044,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.050000,-2.240216,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.075000,-3.991684,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.100000,-5.840456,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.150000,-9.864253,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.200000,-14.391026,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.300000,-25.384615,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.400000,-40.042735,115.600000,limited evidence
+IMD,"corrected forecast, recency, 5% target",0.500000,-60.564103,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.010000,-0.584518,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.020000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.030000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.050000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.075000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.100000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.150000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.200000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.300000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.400000,0.014652,115.600000,limited evidence
+IMD,"neither, chance at least 50%",0.500000,0.014652,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.010000,0.183316,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.020000,-0.011139,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.030000,-0.524791,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.050000,-1.584538,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.075000,-2.973666,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.100000,-4.439967,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.150000,-7.631329,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.200000,-11.221612,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.300000,-19.940869,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.400000,-31.566545,115.600000,limited evidence
+IMD,"neither, equal, 10% target",0.500000,-47.842491,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.010000,0.434997,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.020000,0.349929,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.030000,0.045051,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.050000,-0.583960,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.075000,-1.408474,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.100000,-2.278795,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.150000,-4.173023,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.200000,-6.304029,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.300000,-11.479330,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.400000,-18.379731,115.600000,limited evidence
+IMD,"neither, equal, 20% target",0.500000,-28.040293,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.010000,0.503124,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.020000,0.472901,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.030000,0.250293,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.050000,-0.208984,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.075000,-0.811009,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.100000,-1.446479,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.150000,-2.829563,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.200000,-4.385531,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.300000,-8.164312,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.400000,-13.202686,115.600000,limited evidence
+IMD,"neither, equal, 30% target",0.500000,-20.256410,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.010000,0.007556,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.020000,-0.239441,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.030000,-0.874552,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.050000,-2.184885,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.075000,-3.902485,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.100000,-5.715507,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.150000,-9.661495,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.200000,-14.100733,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.300000,-24.881737,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.400000,-39.256410,115.600000,limited evidence
+IMD,"neither, equal, 5% target",0.500000,-59.380952,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.010000,0.071399,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.020000,-0.155491,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.030000,-0.745440,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.050000,-1.962599,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.075000,-3.558064,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.100000,-5.242165,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.150000,-8.907563,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.200000,-13.031136,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.300000,-23.045526,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.400000,-36.398046,115.600000,limited evidence
+IMD,"neither, recency, 10% target",0.500000,-55.091575,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.010000,0.210508,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.020000,0.045451,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.030000,-0.427703,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.050000,-1.403894,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.075000,-2.683497,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.100000,-4.034188,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.150000,-6.973928,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.200000,-10.281136,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.300000,-18.312925,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.400000,-29.021978,115.600000,limited evidence
+IMD,"neither, recency, 20% target",0.500000,-44.014652,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.010000,0.257988,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.020000,0.112581,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.030000,-0.322193,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.050000,-1.219202,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.075000,-2.395010,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.100000,-3.636142,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.150000,-6.337427,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.200000,-9.376374,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.300000,-16.756672,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.400000,-26.597070,115.600000,limited evidence
+IMD,"neither, recency, 30% target",0.500000,-40.373626,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.020000,-0.256410,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.030000,-0.904044,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.050000,-2.240216,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.075000,-3.991684,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.100000,-5.840456,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.150000,-9.864253,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.200000,-14.391026,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.300000,-25.384615,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.400000,-40.042735,115.600000,limited evidence
+IMD,"neither, recency, 5% target",0.500000,-60.564103,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.010000,-0.522401,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.020000,0.051581,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.030000,0.049847,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.050000,0.046270,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.075000,0.041580,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.100000,0.036630,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.150000,0.025856,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.200000,0.013736,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.300000,-0.015699,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.400000,-0.054945,115.600000,limited evidence
+IMD,raw forecast average passes the limit,0.500000,-0.109890,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.010000,-0.531624,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.020000,0.047470,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.030000,0.047392,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.050000,0.047233,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.075000,0.047025,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.100000,0.046805,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.150000,0.046326,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.200000,0.045788,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.300000,0.044479,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.400000,0.042735,115.600000,limited evidence
+IMD,"with moisture and wind, chance at least 50%",0.500000,0.040293,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.010000,0.158327,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.020000,-0.042536,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.030000,-0.572373,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.050000,-1.665510,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.075000,-3.098406,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.100000,-4.610908,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.150000,-7.902823,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.200000,-11.606227,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.300000,-20.600209,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.400000,-32.592186,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 10% target",0.500000,-49.380952,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.010000,0.422741,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.020000,0.330792,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.030000,0.014161,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.050000,-0.639098,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.075000,-1.495396,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.100000,-2.399267,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.150000,-4.366516,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.200000,-6.579670,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.300000,-11.954474,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.400000,-19.120879,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 20% target",0.500000,-29.153846,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.010000,0.502945,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.020000,0.468939,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.030000,0.242400,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.050000,-0.224986,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.075000,-0.837640,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.100000,-1.484330,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.150000,-2.891834,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.200000,-4.475275,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.300000,-8.320774,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.400000,-13.448107,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 30% target",0.500000,-20.626374,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.010000,0.005176,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.020000,-0.249907,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.030000,-0.894188,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.050000,-2.223443,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.075000,-3.965845,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.100000,-5.805047,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.150000,-9.808016,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.200000,-14.311355,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.300000,-25.248038,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.400000,-39.830281,115.600000,limited evidence
+IMD,"with moisture and wind, equal, 5% target",0.500000,-60.245421,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.010000,0.056108,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.020000,-0.174703,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.030000,-0.774555,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.050000,-2.012146,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.075000,-3.634393,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.100000,-5.346764,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.150000,-9.073691,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.200000,-13.266484,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.300000,-23.448980,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.400000,-37.025641,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 10% target",0.500000,-56.032967,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.010000,0.221872,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.020000,0.052254,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.030000,-0.421170,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.050000,-1.397918,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.075000,-2.678250,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.100000,-4.029711,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.150000,-6.971127,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.200000,-10.280220,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.300000,-18.316588,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.400000,-29.031746,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 20% target",0.500000,-44.032967,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.010000,0.259297,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.020000,0.110488,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.030000,-0.327254,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.050000,-1.230384,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.075000,-2.414216,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.100000,-3.663818,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.150000,-6.383538,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.200000,-9.443223,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.300000,-16.873888,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.400000,-26.781441,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 30% target",0.500000,-40.652015,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.020000,-0.256410,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.030000,-0.904044,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.050000,-2.240216,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.075000,-3.991684,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.100000,-5.840456,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.150000,-9.864253,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.200000,-14.391026,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.300000,-25.384615,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.400000,-40.042735,115.600000,limited evidence
+IMD,"with moisture and wind, recency, 5% target",0.500000,-60.564103,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.010000,0.000000,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.020000,-0.187875,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.030000,-0.800182,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.050000,-2.063467,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.075000,-3.719396,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.100000,-5.467320,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.150000,-9.271626,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.200000,-13.551471,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.300000,-23.945378,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.400000,-37.803922,115.600000,limited evidence
+"IMD, same rows as IMERG",alert every day,0.500000,-57.205882,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.010000,-0.640854,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.020000,0.033764,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.030000,0.032216,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.050000,0.029025,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.075000,0.024841,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.100000,0.020425,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.150000,0.010813,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.200000,0.000000,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.300000,-0.026261,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.400000,-0.061275,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, chance at least 50%",0.500000,-0.110294,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.010000,0.240273,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.020000,0.116297,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.030000,-0.329745,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.050000,-1.250000,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.075000,-2.456280,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.100000,-3.729575,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.150000,-6.500865,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.200000,-9.618566,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.300000,-17.190126,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.400000,-27.285539,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 10% target",0.500000,-41.419118,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.010000,0.404118,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.020000,0.340936,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.030000,0.025849,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.050000,-0.624226,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.075000,-1.476351,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.100000,-2.375817,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.150000,-4.333478,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.200000,-6.535846,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.300000,-11.884454,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.400000,-19.015931,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 20% target",0.500000,-29.000000,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.010000,0.450227,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.020000,0.440726,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.030000,0.199818,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.050000,-0.297214,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.075000,-0.948728,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.100000,-1.636438,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.150000,-3.133218,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.200000,-4.817096,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.300000,-8.906513,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.400000,-14.359069,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 30% target",0.500000,-21.992647,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.010000,0.023686,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.020000,-0.155987,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.030000,-0.749962,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.050000,-1.975426,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.075000,-3.581777,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.100000,-5.277369,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.150000,-8.967777,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.200000,-13.119485,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.300000,-23.202206,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.400000,-36.645833,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, equal, 5% target",0.500000,-55.466912,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.010000,0.105230,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.020000,-0.055372,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.030000,-0.595588,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.050000,-1.710139,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.075000,-3.171105,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.100000,-4.713235,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.150000,-8.069637,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.200000,-11.845588,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.300000,-21.015756,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.400000,-33.242647,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 10% target",0.500000,-50.360294,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.010000,0.193785,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.020000,0.064826,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.030000,-0.405852,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.050000,-1.376935,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.075000,-2.649841,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.100000,-3.993464,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.150000,-6.917820,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.200000,-10.207721,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.300000,-18.197479,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.400000,-28.850490,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 20% target",0.500000,-43.764706,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.010000,0.227577,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.020000,0.131227,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.030000,-0.291957,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.050000,-1.165054,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.075000,-2.309519,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.100000,-3.517565,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.150000,-6.146843,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.200000,-9.104779,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.300000,-16.288340,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.400000,-25.866422,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 30% target",0.500000,-39.275735,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.020000,-0.187875,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.030000,-0.800182,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.050000,-2.063467,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.075000,-3.719396,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.100000,-5.467320,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.150000,-9.271626,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.200000,-13.551471,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.300000,-23.945378,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.400000,-37.803922,115.600000,limited evidence
+"IMD, same rows as IMERG","corrected forecast, recency, 5% target",0.500000,-57.205882,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.010000,-0.675846,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.020000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.030000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.050000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.075000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.100000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.150000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.200000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.300000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.400000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, chance at least 50%",0.500000,0.014706,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.010000,0.171425,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.020000,0.030762,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.030000,-0.461264,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.050000,-1.476393,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.075000,-2.807035,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.100000,-4.211601,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.150000,-7.268599,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.200000,-10.707721,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.300000,-19.059874,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.400000,-30.196078,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 10% target",0.500000,-45.786765,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.010000,0.422183,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.020000,0.373649,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.030000,0.081110,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.050000,-0.522446,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.075000,-1.313593,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.100000,-2.148693,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.150000,-3.966263,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.200000,-6.011029,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.300000,-10.976891,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.400000,-17.598039,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 20% target",0.500000,-26.867647,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.010000,0.489831,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.020000,0.491522,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.030000,0.278692,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.050000,-0.160410,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.075000,-0.735990,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.100000,-1.343546,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.150000,-2.665874,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.200000,-4.153493,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.300000,-7.766282,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.400000,-12.583333,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 30% target",0.500000,-19.327206,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.010000,0.003600,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.020000,-0.176095,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.030000,-0.778540,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.050000,-2.021478,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.075000,-3.650735,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.100000,-5.370507,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.150000,-9.113538,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.200000,-13.324449,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.300000,-23.550945,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.400000,-37.186275,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, equal, 5% target",0.500000,-56.275735,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.010000,0.066764,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.020000,-0.097314,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.030000,-0.657254,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.050000,-1.812500,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.075000,-3.326808,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.100000,-4.925245,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.150000,-8.404196,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.200000,-12.318015,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.300000,-21.823004,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.400000,-34.496324,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 10% target",0.500000,-52.238971,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.010000,0.203701,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.020000,0.091612,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.030000,-0.357679,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.050000,-1.284636,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.075000,-2.499702,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.100000,-3.782271,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.150000,-6.573746,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.200000,-9.714154,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.300000,-17.340861,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.400000,-27.509804,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 20% target",0.500000,-41.746324,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.010000,0.251579,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.020000,0.155987,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.030000,-0.256330,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.050000,-1.107005,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.075000,-2.222079,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.100000,-3.399101,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.150000,-5.960856,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.200000,-8.842831,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.300000,-15.841912,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.400000,-25.174020,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 30% target",0.500000,-38.238971,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.020000,-0.187875,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.030000,-0.800182,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.050000,-2.063467,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.075000,-3.719396,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.100000,-5.467320,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.150000,-9.271626,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.200000,-13.551471,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.300000,-23.945378,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.400000,-37.803922,115.600000,limited evidence
+"IMD, same rows as IMERG","neither, recency, 5% target",0.500000,-57.205882,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.010000,-0.609904,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.020000,0.051771,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.030000,0.050030,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.050000,0.046440,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.075000,0.041733,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.100000,0.036765,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.150000,0.025952,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.200000,0.013787,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.300000,-0.015756,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.400000,-0.055147,115.600000,limited evidence
+"IMD, same rows as IMERG",raw forecast average passes the limit,0.500000,-0.110294,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.010000,-0.619694,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.020000,0.047644,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.030000,0.047567,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.050000,0.047407,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.075000,0.047198,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.100000,0.046977,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.150000,0.046497,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.200000,0.045956,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.300000,0.044643,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.400000,0.042892,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, chance at least 50%",0.500000,0.040441,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.010000,0.146791,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.020000,0.001501,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.030000,-0.505609,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.050000,-1.551858,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.075000,-2.923291,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.100000,-4.370915,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.150000,-7.521626,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.200000,-11.066176,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.300000,-19.674370,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.400000,-31.151961,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 10% target",0.500000,-47.220588,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.010000,0.410245,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.020000,0.355717,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.030000,0.052039,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.050000,-0.574497,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.075000,-1.395767,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.100000,-2.262663,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.150000,-4.149438,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.200000,-6.272059,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.300000,-11.426996,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.400000,-18.300245,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 20% target",0.500000,-27.922794,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.010000,0.490273,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.020000,0.488295,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.030000,0.271907,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.050000,-0.174536,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.075000,-0.759738,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.100000,-1.377451,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.150000,-2.721886,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.200000,-4.234375,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.300000,-7.907563,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.400000,-12.805147,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 30% target",0.500000,-19.661765,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.010000,0.002842,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.020000,-0.184499,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.030000,-0.795065,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.050000,-2.054760,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.075000,-3.705982,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.100000,-5.448938,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.150000,-9.242431,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.200000,-13.510110,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.300000,-23.874475,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.400000,-37.693627,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, equal, 5% target",0.500000,-57.040441,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.010000,0.052868,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.020000,-0.113821,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.030000,-0.682270,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.050000,-1.855070,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.075000,-3.392389,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.100000,-5.015114,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.150000,-8.546929,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.200000,-12.520221,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.300000,-22.169643,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.400000,-35.035539,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 10% target",0.500000,-53.047794,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.010000,0.216018,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.020000,0.098739,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.030000,-0.350667,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.050000,-1.277864,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.075000,-2.493243,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.100000,-3.776144,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.150000,-6.568339,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.200000,-9.709559,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.300000,-17.338235,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.400000,-27.509804,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 20% target",0.500000,-41.750000,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.010000,0.253600,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.020000,0.154637,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.030000,-0.260271,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.050000,-1.116293,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.075000,-2.238374,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.100000,-3.422794,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.150000,-6.000649,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.200000,-8.900735,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.300000,-15.943803,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.400000,-25.334559,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 30% target",0.500000,-38.481618,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.020000,-0.187875,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.030000,-0.800182,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.050000,-2.063467,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.075000,-3.719396,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.100000,-5.467320,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.150000,-9.271626,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.200000,-13.551471,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.300000,-23.945378,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.400000,-37.803922,115.600000,limited evidence
+"IMD, same rows as IMERG","with moisture and wind, recency, 5% target",0.500000,-57.205882,115.600000,limited evidence
+IMERG,alert every day,0.010000,0.000000,115.600000,limited evidence
+IMERG,alert every day,0.020000,-0.043194,115.600000,limited evidence
+IMERG,alert every day,0.030000,-0.580923,115.600000,limited evidence
+IMERG,alert every day,0.050000,-1.690342,115.600000,limited evidence
+IMERG,alert every day,0.075000,-3.144581,115.600000,limited evidence
+IMERG,alert every day,0.100000,-4.679612,115.600000,limited evidence
+IMERG,alert every day,0.150000,-8.020560,115.600000,limited evidence
+IMERG,alert every day,0.200000,-11.779126,115.600000,limited evidence
+IMERG,alert every day,0.300000,-20.907074,115.600000,limited evidence
+IMERG,alert every day,0.400000,-33.077670,115.600000,limited evidence
+IMERG,alert every day,0.500000,-50.116505,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.010000,-0.825958,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.020000,0.056139,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.030000,0.055050,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.050000,0.052802,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.075000,0.049856,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.100000,0.046746,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.150000,0.039977,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.200000,0.032362,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.300000,0.013870,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.400000,-0.010787,115.600000,limited evidence
+IMERG,"corrected forecast, chance at least 50%",0.500000,-0.045307,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.010000,0.221842,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.020000,0.214649,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.030000,-0.176826,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.050000,-0.984500,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.075000,-2.043208,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.100000,-3.160734,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.150000,-5.592994,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.200000,-8.329288,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.300000,-14.974572,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.400000,-23.834951,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 10% target",0.500000,-36.239482,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.010000,0.303767,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.020000,0.369460,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.030000,0.092817,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.050000,-0.477942,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.075000,-1.226100,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.100000,-2.015822,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.150000,-3.734628,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.200000,-5.668285,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.300000,-10.364309,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.400000,-16.625674,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 20% target",0.500000,-25.391586,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.010000,0.381640,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.020000,0.473813,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.030000,0.262636,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.050000,-0.173054,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.075000,-0.744162,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.100000,-1.346997,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.150000,-2.659052,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.200000,-4.135113,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.300000,-7.719834,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.400000,-12.499461,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 30% target",0.500000,-19.190939,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.010000,-0.001583,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.020000,-0.028334,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.030000,-0.550062,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.050000,-1.626469,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.075000,-3.037435,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.100000,-4.526789,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.150000,-7.768323,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.200000,-11.415049,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.300000,-20.271382,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.400000,-32.079827,115.600000,limited evidence
+IMERG,"corrected forecast, equal, 5% target",0.500000,-48.611650,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.010000,0.073821,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.020000,0.056932,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.030000,-0.417509,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.050000,-1.396355,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.075000,-2.679437,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.100000,-4.033801,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.150000,-6.981534,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.200000,-10.297735,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.300000,-18.351364,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.400000,-29.089536,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 10% target",0.500000,-44.122977,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.010000,0.124596,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.020000,0.142923,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.030000,-0.270510,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.050000,-1.123488,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.075000,-2.241581,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.100000,-3.421791,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.150000,-5.990482,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.200000,-8.880259,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.300000,-15.898289,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.400000,-25.255663,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 20% target",0.500000,-38.355987,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.010000,0.171130,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.020000,0.207978,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.030000,-0.163581,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.050000,-0.930165,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.075000,-1.935013,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.100000,-2.995685,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.150000,-5.304207,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.200000,-7.901294,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.300000,-14.208507,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.400000,-22.618123,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 30% target",0.500000,-34.391586,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.020000,-0.043194,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.030000,-0.580923,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.050000,-1.690342,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.075000,-3.144581,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.100000,-4.679612,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.150000,-8.020560,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.200000,-11.779126,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.300000,-20.907074,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.400000,-33.077670,115.600000,limited evidence
+IMERG,"corrected forecast, recency, 5% target",0.500000,-50.116505,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.010000,-0.911681,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.020000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.030000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.050000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.075000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.100000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.150000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.200000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.300000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.400000,0.012945,115.600000,limited evidence
+IMERG,"neither, chance at least 50%",0.500000,0.012945,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.010000,0.108515,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.020000,0.116241,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.030000,-0.315951,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.050000,-1.207631,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.075000,-2.376454,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.100000,-3.610212,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.150000,-6.295450,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.200000,-9.316343,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.300000,-16.652797,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.400000,-26.434736,115.600000,limited evidence
+IMERG,"neither, equal, 10% target",0.500000,-40.129450,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.010000,0.321874,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.020000,0.398256,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.030000,0.141461,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.050000,-0.388350,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.075000,-1.082830,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.100000,-1.815894,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.150000,-3.411384,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.200000,-5.206311,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.300000,-9.565418,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.400000,-15.377562,115.600000,limited evidence
+IMERG,"neither, equal, 20% target",0.500000,-23.514563,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.010000,0.402343,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.020000,0.508619,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.030000,0.322057,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.050000,-0.062851,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.075000,-0.567393,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.100000,-1.099964,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.150000,-2.259090,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.200000,-3.563107,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.300000,-6.730005,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.400000,-10.952535,115.600000,limited evidence
+IMERG,"neither, equal, 30% target",0.500000,-16.864078,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.010000,-0.009053,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.020000,-0.039429,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.030000,-0.568545,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.050000,-1.660194,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.075000,-3.091140,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.100000,-4.601582,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.150000,-7.889016,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.200000,-11.587379,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.300000,-20.569117,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.400000,-32.544768,115.600000,limited evidence
+IMERG,"neither, equal, 5% target",0.500000,-49.310680,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.010000,0.022602,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.020000,0.013407,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.030000,-0.478464,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.050000,-1.493272,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.075000,-2.823493,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.100000,-4.227616,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.150000,-7.283647,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.200000,-10.721683,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.300000,-19.071197,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.400000,-30.203883,115.600000,limited evidence
+IMERG,"neither, recency, 10% target",0.500000,-45.789644,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.010000,0.159861,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.020000,0.179711,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.030000,-0.214760,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.050000,-1.028615,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.075000,-2.095426,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.100000,-3.221503,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.150000,-5.672378,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.200000,-8.429612,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.300000,-15.125751,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.400000,-24.053937,115.600000,limited evidence
+IMERG,"neither, recency, 20% target",0.500000,-36.553398,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.010000,0.195188,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.020000,0.229773,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.030000,-0.132219,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.050000,-0.879067,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.075000,-1.858043,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.100000,-2.891406,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.150000,-5.140491,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.200000,-7.670712,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.300000,-13.815534,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.400000,-22.008630,115.600000,limited evidence
+IMERG,"neither, recency, 30% target",0.500000,-33.478964,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.020000,-0.043194,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.030000,-0.580923,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.050000,-1.690342,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.075000,-3.144581,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.100000,-4.679612,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.150000,-8.020560,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.200000,-11.779126,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.300000,-20.907074,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.400000,-33.077670,115.600000,limited evidence
+IMERG,"neither, recency, 5% target",0.500000,-50.116505,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.010000,-0.775942,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.020000,0.081897,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.030000,0.080739,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.050000,0.078351,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.075000,0.075221,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.100000,0.071917,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.150000,0.064725,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.200000,0.056634,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.300000,0.036986,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.400000,0.010787,115.600000,limited evidence
+IMERG,raw forecast average passes the limit,0.500000,-0.025890,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.010000,-0.874391,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.020000,0.032032,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.030000,0.031862,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.050000,0.031511,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.075000,0.031050,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.100000,0.030565,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.150000,0.029507,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.200000,0.028317,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.300000,0.025428,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.400000,0.021575,115.600000,limited evidence
+IMERG,"with moisture and wind, chance at least 50%",0.500000,0.016181,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.010000,0.077493,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.020000,0.087181,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.030000,-0.358322,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.050000,-1.277466,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.075000,-2.482288,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.100000,-3.754045,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.150000,-6.521987,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.200000,-9.635922,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.300000,-17.198336,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.400000,-27.281553,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 10% target",0.500000,-41.398058,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.010000,0.328902,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.020000,0.392378,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.030000,0.125880,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.050000,-0.423948,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.075000,-1.144669,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.100000,-1.905430,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.150000,-3.561203,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.200000,-5.423948,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.300000,-9.947758,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.400000,-15.979504,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 20% target",0.500000,-24.423948,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.010000,0.390123,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.020000,0.499174,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.030000,0.309412,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.050000,-0.082098,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.075000,-0.595294,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.100000,-1.137001,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.150000,-2.316010,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.200000,-3.642395,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.300000,-6.863615,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.400000,-11.158576,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 30% target",0.500000,-17.171521,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.010000,0.002849,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.020000,-0.040222,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.030000,-0.576419,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.050000,-1.682678,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.075000,-3.132774,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.100000,-4.663430,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.150000,-7.994860,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.200000,-11.742718,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.300000,-20.844660,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.400000,-32.980583,115.600000,limited evidence
+IMERG,"with moisture and wind, equal, 5% target",0.500000,-49.970874,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.010000,0.008674,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.020000,-0.001123,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.030000,-0.500484,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.050000,-1.530744,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.075000,-2.881221,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.100000,-4.306724,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.150000,-7.409290,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.200000,-10.899676,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.300000,-19.376329,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.400000,-30.678533,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 10% target",0.500000,-46.501618,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.010000,0.165875,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.020000,0.182683,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.030000,-0.211924,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.050000,-1.026060,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.075000,-2.093239,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.100000,-3.219705,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.150000,-5.671426,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.200000,-8.429612,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.300000,-15.128063,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.400000,-24.059331,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 20% target",0.500000,-36.563107,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.010000,0.184552,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.020000,0.221980,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.030000,-0.142361,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.050000,-0.894056,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.075000,-1.879384,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.100000,-2.919453,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.150000,-5.183133,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.200000,-7.729773,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.300000,-13.914471,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.400000,-22.160734,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 30% target",0.500000,-33.705502,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.010000,0.000000,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.020000,-0.043194,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.030000,-0.580923,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.050000,-1.690342,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.075000,-3.144581,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.100000,-4.679612,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.150000,-8.020560,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.200000,-11.779126,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.300000,-20.907074,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.400000,-33.077670,115.600000,limited evidence
+IMERG,"with moisture and wind, recency, 5% target",0.500000,-50.116505,115.600000,limited evidence

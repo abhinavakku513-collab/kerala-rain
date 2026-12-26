@@ -1,0 +1,241 @@
+evaluate,threshold_mm,model,setting,held_out_brier,chosen,evidence
+2019,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.057847,False,main
+2019,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.057084,False,main
+2019,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.056645,False,main
+2019,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.057268,False,main
+2019,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.056767,False,main
+2019,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.056793,False,main
+2019,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.057421,False,main
+2019,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.056591,False,main
+2019,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.056158,False,main
+2019,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.056711,False,main
+2019,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.056127,False,main
+2019,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.056058,True,main
+2019,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.014204,False,limited evidence
+2019,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.014162,False,limited evidence
+2019,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.014271,False,limited evidence
+2019,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.014231,False,limited evidence
+2019,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.014359,False,limited evidence
+2019,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.014553,False,limited evidence
+2019,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.014084,False,limited evidence
+2019,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.014008,True,limited evidence
+2019,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.014069,False,limited evidence
+2019,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.014125,False,limited evidence
+2019,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.014171,False,limited evidence
+2019,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.014335,False,limited evidence
+2018,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.058926,False,main
+2018,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.058187,False,main
+2018,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.057805,False,main
+2018,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.058350,False,main
+2018,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.057820,False,main
+2018,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.057982,False,main
+2018,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.058535,False,main
+2018,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.057669,False,main
+2018,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.057256,True,main
+2018,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.057891,False,main
+2018,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.057304,False,main
+2018,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.057273,False,main
+2018,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.014586,False,limited evidence
+2018,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.014563,False,limited evidence
+2018,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.014697,False,limited evidence
+2018,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.014664,False,limited evidence
+2018,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.014801,False,limited evidence
+2018,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.015028,False,limited evidence
+2018,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.014466,False,limited evidence
+2018,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.014381,True,limited evidence
+2018,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.014469,False,limited evidence
+2018,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.014506,False,limited evidence
+2018,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.014600,False,limited evidence
+2018,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.014770,False,limited evidence
+2017,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.057747,False,main
+2017,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.056953,False,main
+2017,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.056657,False,main
+2017,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.057214,False,main
+2017,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.056768,False,main
+2017,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.056885,False,main
+2017,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.057381,False,main
+2017,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.056555,False,main
+2017,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.056164,True,main
+2017,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.056659,False,main
+2017,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.056178,False,main
+2017,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.056307,False,main
+2017,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.014528,False,limited evidence
+2017,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.014531,False,limited evidence
+2017,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.014661,False,limited evidence
+2017,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.014632,False,limited evidence
+2017,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.014735,False,limited evidence
+2017,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.014971,False,limited evidence
+2017,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.014400,False,limited evidence
+2017,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.014389,True,limited evidence
+2017,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.014470,False,limited evidence
+2017,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.014454,False,limited evidence
+2017,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.014549,False,limited evidence
+2017,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.014703,False,limited evidence
+2016,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.054134,False,main
+2016,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.053382,False,main
+2016,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.053135,False,main
+2016,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.053792,False,main
+2016,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.053402,False,main
+2016,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.053682,False,main
+2016,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.053747,False,main
+2016,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.052904,False,main
+2016,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.052645,True,main
+2016,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.053166,False,main
+2016,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.052783,False,main
+2016,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.052934,False,main
+2016,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.013845,False,limited evidence
+2016,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.013834,False,limited evidence
+2016,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.013958,False,limited evidence
+2016,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.013898,False,limited evidence
+2016,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.013969,False,limited evidence
+2016,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.014127,False,limited evidence
+2016,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.013808,False,limited evidence
+2016,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.013760,True,limited evidence
+2016,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.013846,False,limited evidence
+2016,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.013861,False,limited evidence
+2016,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.013913,False,limited evidence
+2016,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.014130,False,limited evidence
+2015,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.056802,False,main
+2015,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.055977,False,main
+2015,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.055742,False,main
+2015,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.056414,False,main
+2015,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.055998,False,main
+2015,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.056364,False,main
+2015,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.056407,False,main
+2015,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.055490,False,main
+2015,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.055195,True,main
+2015,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.055858,False,main
+2015,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.055483,False,main
+2015,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.055675,False,main
+2015,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.014940,False,limited evidence
+2015,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.014899,False,limited evidence
+2015,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.015053,False,limited evidence
+2015,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.014992,False,limited evidence
+2015,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.015062,False,limited evidence
+2015,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.015236,False,limited evidence
+2015,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.014887,False,limited evidence
+2015,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.014838,True,limited evidence
+2015,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.014986,False,limited evidence
+2015,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.014941,False,limited evidence
+2015,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.015014,False,limited evidence
+2015,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.015249,False,limited evidence
+2014,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.058604,False,main
+2014,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.057773,False,main
+2014,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.057623,False,main
+2014,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.058179,False,main
+2014,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.057852,False,main
+2014,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.058314,False,main
+2014,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.058120,False,main
+2014,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.057105,False,main
+2014,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.056861,True,main
+2014,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.057518,False,main
+2014,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.057052,False,main
+2014,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.057348,False,main
+2014,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.016048,False,limited evidence
+2014,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.016028,False,limited evidence
+2014,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.016189,False,limited evidence
+2014,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.016172,False,limited evidence
+2014,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.016230,False,limited evidence
+2014,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.016374,False,limited evidence
+2014,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.015941,False,limited evidence
+2014,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.015843,True,limited evidence
+2014,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.015997,False,limited evidence
+2014,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.015988,False,limited evidence
+2014,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.016031,False,limited evidence
+2014,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.016333,False,limited evidence
+2013,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.059656,False,main
+2013,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.058924,False,main
+2013,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.058907,False,main
+2013,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.059224,False,main
+2013,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.059017,False,main
+2013,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.059609,False,main
+2013,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.059091,False,main
+2013,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.058197,False,main
+2013,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.058163,True,main
+2013,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.058597,False,main
+2013,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.058190,False,main
+2013,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.058519,False,main
+2013,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.016466,False,limited evidence
+2013,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.016337,False,limited evidence
+2013,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.016471,False,limited evidence
+2013,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.016472,False,limited evidence
+2013,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.016500,False,limited evidence
+2013,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.016696,False,limited evidence
+2013,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.016361,False,limited evidence
+2013,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.016196,True,limited evidence
+2013,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.016347,False,limited evidence
+2013,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.016349,False,limited evidence
+2013,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.016367,False,limited evidence
+2013,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.016596,False,limited evidence
+2012,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.059187,False,main
+2012,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.058650,False,main
+2012,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.058717,False,main
+2012,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.059020,False,main
+2012,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.058859,False,main
+2012,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.059656,False,main
+2012,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.058610,False,main
+2012,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.057943,False,main
+2012,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.057897,True,main
+2012,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.058356,False,main
+2012,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.058152,False,main
+2012,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.058516,False,main
+2012,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.016823,False,limited evidence
+2012,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.016817,False,limited evidence
+2012,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.017022,False,limited evidence
+2012,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.016903,False,limited evidence
+2012,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.017031,False,limited evidence
+2012,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.017260,False,limited evidence
+2012,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.016745,False,limited evidence
+2012,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.016732,True,limited evidence
+2012,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.017033,False,limited evidence
+2012,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.016817,False,limited evidence
+2012,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.016934,False,limited evidence
+2012,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.017334,False,limited evidence
+2011,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.059513,False,main
+2011,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.059096,False,main
+2011,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.059104,False,main
+2011,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.059358,False,main
+2011,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.059422,False,main
+2011,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.060152,False,main
+2011,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.059220,False,main
+2011,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.058609,False,main
+2011,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.058566,False,main
+2011,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.058695,False,main
+2011,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.058515,True,main
+2011,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.059081,False,main
+2011,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.017512,False,limited evidence
+2011,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.017573,False,limited evidence
+2011,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.017767,False,limited evidence
+2011,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.017628,False,limited evidence
+2011,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.017800,False,limited evidence
+2011,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.018124,False,limited evidence
+2011,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.017462,True,limited evidence
+2011,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.017515,False,limited evidence
+2011,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.017912,False,limited evidence
+2011,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.017614,False,limited evidence
+2011,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.017822,False,limited evidence
+2011,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.018266,False,limited evidence
+2010,64.500000,LightGBM,"today, 4 leaves, 100 trees",0.053401,False,main
+2010,64.500000,LightGBM,"today, 4 leaves, 200 trees",0.052788,False,main
+2010,64.500000,LightGBM,"today, 4 leaves, 400 trees",0.052968,False,main
+2010,64.500000,LightGBM,"today, 8 leaves, 100 trees",0.053263,False,main
+2010,64.500000,LightGBM,"today, 8 leaves, 200 trees",0.053333,False,main
+2010,64.500000,LightGBM,"today, 8 leaves, 400 trees",0.054271,False,main
+2010,64.500000,LightGBM,"today+previous, 4 leaves, 100 trees",0.052970,False,main
+2010,64.500000,LightGBM,"today+previous, 4 leaves, 200 trees",0.052048,True,main
+2010,64.500000,LightGBM,"today+previous, 4 leaves, 400 trees",0.052191,False,main
+2010,64.500000,LightGBM,"today+previous, 8 leaves, 100 trees",0.052610,False,main
+2010,64.500000,LightGBM,"today+previous, 8 leaves, 200 trees",0.052436,False,main
+2010,64.500000,LightGBM,"today+previous, 8 leaves, 400 trees",0.053302,False,main
+2010,115.600000,LightGBM,"today, 4 leaves, 100 trees",0.014992,False,limited evidence
+2010,115.600000,LightGBM,"today, 4 leaves, 200 trees",0.014968,False,limited evidence
+2010,115.600000,LightGBM,"today, 4 leaves, 400 trees",0.015135,False,limited evidence
+2010,115.600000,LightGBM,"today, 8 leaves, 100 trees",0.015083,False,limited evidence
+2010,115.600000,LightGBM,"today, 8 leaves, 200 trees",0.015163,False,limited evidence
+2010,115.600000,LightGBM,"today, 8 leaves, 400 trees",0.015445,False,limited evidence
+2010,115.600000,LightGBM,"today+previous, 4 leaves, 100 trees",0.014947,False,limited evidence
+2010,115.600000,LightGBM,"today+previous, 4 leaves, 200 trees",0.014818,True,limited evidence
+2010,115.600000,LightGBM,"today+previous, 4 leaves, 400 trees",0.015000,False,limited evidence
+2010,115.600000,LightGBM,"today+previous, 8 leaves, 100 trees",0.014926,False,limited evidence
+2010,115.600000,LightGBM,"today+previous, 8 leaves, 200 trees",0.015000,False,limited evidence
+2010,115.600000,LightGBM,"today+previous, 8 leaves, 400 trees",0.015355,False,limited evidence

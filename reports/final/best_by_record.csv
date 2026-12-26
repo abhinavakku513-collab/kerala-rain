@@ -1,0 +1,27 @@
+threshold_mm,scope,IMD,"IMD, same rows as IMERG",IMERG,same_best,evidence
+64.500000,2010,B tau 1,,B tau 1,True,main
+64.500000,2010-2019,with moisture and wind,,B tau 1,False,main
+64.500000,2011,simplified CSGD,,corrected forecast,False,main
+64.500000,2012,with moisture and wind,,B tau 1,False,main
+64.500000,2013,B tau 1,,B tau 1,True,main
+64.500000,2013-2019,with moisture and wind,,B tau 1,False,main
+64.500000,2014,with moisture and wind,,corrected forecast,False,main
+64.500000,2015,with moisture and wind,,B tau 1,False,main
+64.500000,2016,corrected forecast,,B tau 1,False,main
+64.500000,2017,B tau 1,,with moisture and wind,False,main
+64.500000,2018,with moisture and wind,,neither,False,main
+64.500000,2019,B tau 1,,B tau 1,True,main
+64.500000,without 2018 and 2019,with moisture and wind,,B tau 1,False,main
+115.600000,2010,neither,neither,climatology,False,limited evidence
+115.600000,2010-2019,with moisture and wind,with moisture and wind,B tau 1,False,limited evidence
+115.600000,2011,climatology,climatology,simplified CSGD,False,limited evidence
+115.600000,2012,with moisture and wind,with moisture and wind,neither,False,limited evidence
+115.600000,2013,climatology,climatology,neither,False,limited evidence
+115.600000,2013-2019,with moisture and wind,with moisture and wind,neither,False,limited evidence
+115.600000,2014,simplified CSGD,simplified CSGD,simplified CSGD,True,limited evidence
+115.600000,2015,B tau 1,B tau 1,neither,False,limited evidence
+115.600000,2016,corrected forecast,corrected forecast,corrected forecast,True,limited evidence
+115.600000,2017,with moisture and wind,with moisture and wind,neither,False,limited evidence
+115.600000,2018,with moisture and wind,,with moisture and wind,True,limited evidence
+115.600000,2019,B tau 1,,B tau 1,True,limited evidence
+115.600000,without 2018 and 2019,with moisture and wind,with moisture and wind,B tau 1,False,limited evidence

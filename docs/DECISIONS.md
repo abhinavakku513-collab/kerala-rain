@@ -105,6 +105,7 @@ Add a row for each real choice. Newest at the bottom.
 | 2026-12-26 | RULE set by the owner before any 2010-2019 result: IMD decides the main verdict of comparison 1 in `docs/TEST_LOCK.md` (Brier score, 64.5 mm). IMERG is always reported beside it, whatever it shows, as a check on whether the conclusion holds | IMD is the main record, and fixing this first stops the kinder record from being picked afterwards | Need both records to agree; decide after the test | 7, for 8 |
 | 2026-12-26 | RULE set by the owner before any 2010-2019 result: for the 10% target, separately for IMD and IMERG, "met" = measured miss rate 10% or less; "above target, not clearly" = over 10% but the 95% interval includes 10%; "clearly missed" = the whole interval is above 10%. Alert days and false alarms are always shown beside it | Same cut-offs as `alert_rules.against_target`, so no code changed; only the words in the report differ from its labels | Call the target met whenever the interval includes 10% | 7, for 8 |
 | 2026-12-26 | RULE set by the owner before any 2010-2019 result: all planned results are reported even if the main model loses or misses the target. Nothing is retuned or rerun because of a disappointing result | Negative results stay in | None | 7, for 8 |
+| 2026-12-26 | The final test was run once on 2010-2019, after the owner wrote "unlock the test". Nothing was changed afterwards | `reports/final/`, result in `docs/TEST_LOCK.md` section 10 | None | 8 |
 
 ## Phase status
 
@@ -120,6 +121,7 @@ Add a row for each real choice. Newest at the bottom.
 | 5, added check | done, approved by the owner (2026-12-26) | `scripts/check_full_logistic.py`, `reports/full_logistic_*`; `scripts/recompute_score.py full_logistic` matches |
 | 6 | done, approved by the owner (2026-12-26). Soft labels and borrowing: no clear gain over "neither" against IMD. Moisture and wind features: added by the recorded rule, narrowly | `reports/borrowing_*`, `reports/similarity_*`, `reports/extra_*`; `scripts/recompute_borrowing.py` and `scripts/recompute_extra.py` match; audits by `scripts/audit_borrowing.py` and inside `scripts/run_extra.py` |
 | 7 | done, approved by the owner (2026-12-26). 10% target met against IMD; slightly above, not clearly, against IMERG; alerts are very frequent | `reports/extra_two_week_*`, `reports/two_week_check.csv`, `reports/alert_*`, `docs/TEST_LOCK.md`; `scripts/recompute_two_week.py` and `scripts/recompute_alerts.py` match |
+| 8 | done, approved by the owner (2026-12-26). Test run once and double-checked. A separate script gives the same scores and alerts; an unchanged rerun gave all 1,093,120 predictions exactly | `reports/final/`, `docs/TEST_LOCK.md` section 10, `scripts/recompute_final.py` with `reports/final_recheck.csv`, `scripts/list_worst_cases.py` with `reports/final_worst_cases.csv` |
 
 ## Gate results
 

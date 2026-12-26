@@ -1,0 +1,49 @@
+threshold_mm,model,events,missed,episodes,event_seen_by,miss_rate,evidence
+64.500000,B tau 1,760,10,94,both records,0.013158,main
+64.500000,B tau 1 without the 550 mm value,760,10,94,both records,0.013158,main
+64.500000,climatology,760,33,94,both records,0.043421,main
+64.500000,corrected forecast,760,15,94,both records,0.019737,main
+64.500000,neither,760,11,94,both records,0.014474,main
+64.500000,raw forecast,760,0,94,both records,0.000000,main
+64.500000,simplified CSGD,760,8,94,both records,0.010526,main
+64.500000,with moisture and wind,760,12,94,both records,0.015789,main
+115.600000,B tau 1,115,1,24,both records,0.008696,limited evidence
+115.600000,B tau 1 without the 550 mm value,115,1,24,both records,0.008696,limited evidence
+115.600000,climatology,115,0,24,both records,0.000000,limited evidence
+115.600000,corrected forecast,115,0,24,both records,0.000000,limited evidence
+115.600000,neither,115,1,24,both records,0.008696,limited evidence
+115.600000,raw forecast,115,0,24,both records,0.000000,limited evidence
+115.600000,simplified CSGD,115,0,24,both records,0.000000,limited evidence
+115.600000,with moisture and wind,115,1,24,both records,0.008696,limited evidence
+64.500000,B tau 1,693,39,110,IMD only,0.056277,main
+64.500000,B tau 1 without the 550 mm value,693,38,110,IMD only,0.054834,main
+64.500000,climatology,693,60,110,IMD only,0.086580,main
+64.500000,corrected forecast,693,36,110,IMD only,0.051948,main
+64.500000,neither,693,38,110,IMD only,0.054834,main
+64.500000,raw forecast,693,0,110,IMD only,0.000000,main
+64.500000,simplified CSGD,693,37,110,IMD only,0.053391,main
+64.500000,with moisture and wind,693,40,110,IMD only,0.057720,main
+115.600000,B tau 1,157,4,40,IMD only,0.025478,limited evidence
+115.600000,B tau 1 without the 550 mm value,157,4,40,IMD only,0.025478,limited evidence
+115.600000,climatology,157,0,40,IMD only,0.000000,limited evidence
+115.600000,corrected forecast,157,5,40,IMD only,0.031847,limited evidence
+115.600000,neither,157,3,40,IMD only,0.019108,limited evidence
+115.600000,raw forecast,157,0,40,IMD only,0.000000,limited evidence
+115.600000,simplified CSGD,157,7,40,IMD only,0.044586,limited evidence
+115.600000,with moisture and wind,157,3,40,IMD only,0.019108,limited evidence
+64.500000,B tau 1,783,78,131,IMERG only,0.099617,main
+64.500000,B tau 1 without the 550 mm value,783,77,131,IMERG only,0.098340,main
+64.500000,climatology,783,43,131,IMERG only,0.054917,main
+64.500000,corrected forecast,783,74,131,IMERG only,0.094508,main
+64.500000,neither,783,80,131,IMERG only,0.102171,main
+64.500000,raw forecast,783,0,131,IMERG only,0.000000,main
+64.500000,simplified CSGD,783,57,131,IMERG only,0.072797,main
+64.500000,with moisture and wind,783,73,131,IMERG only,0.093231,main
+115.600000,B tau 1,194,13,72,IMERG only,0.067010,limited evidence
+115.600000,B tau 1 without the 550 mm value,194,13,72,IMERG only,0.067010,limited evidence
+115.600000,climatology,194,4,72,IMERG only,0.020619,limited evidence
+115.600000,corrected forecast,194,8,72,IMERG only,0.041237,limited evidence
+115.600000,neither,194,13,72,IMERG only,0.067010,limited evidence
+115.600000,raw forecast,194,0,72,IMERG only,0.000000,limited evidence
+115.600000,simplified CSGD,194,14,72,IMERG only,0.072165,limited evidence
+115.600000,with moisture and wind,194,14,72,IMERG only,0.072165,limited evidence
