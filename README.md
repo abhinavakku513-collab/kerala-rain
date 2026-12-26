@@ -21,13 +21,35 @@ One locked test on June to September 2010-2019, run once: 17,080 district-days, 
 | Miss rate per episode, when targeting 10% | 9.6% [4.7%, 15.4%]: met | 10.1% [6.1%, 14.5%]: above target, not clearly |
 | False alarm ratio (share of alerts that were false) | 86.2% | 85.6% |
 
-**In plain words:** the chances are useful, but the alerts are not ready for use. Missing few events meant an alert on 59% of season days, and about 6 in 7 alerts were false. The gain over a simple method is small, and it does not clearly hold with the second record.
+**In plain words:** the chances are useful, but the alerts are not ready for use, and on newer years they missed more than planned (next section). In 2010-2019, missing few events meant an alert on 59% of season days, and about 6 in 7 alerts were false. The gain over a simple method is small, and it does not clearly hold with the second record.
 
 ![Measured miss rate, share of alerts that were false, and alert days for four miss-rate targets](reports/final/alert_tradeoff_64.png)
 
 *What each miss-rate target costs. The middle panel is the false alarm ratio. Missing less always means more alerts and more false alarms.*
 
 **What did not work:** borrowing training data from similar districts gave no clear gain. Training on softer labels when the records disagree gave no clear gain against IMD in development, so it was not taken into the final test. The full story, with failures, is in [reports/REPORT.md](reports/REPORT.md).
+
+## Second test, on newer years: the 10% target was not met
+
+The same frozen model was tested once more on June to September 2021-2025: 8,540 district-days, with 783 events in 56 episodes (IMD), or 772 events in 61 episodes (IMERG). This plan too was locked first. Two alert tiers were tested:
+
+- **Signal** is the alert above, which targets a 10% miss rate.
+- **Strong signal** needs a chance of at least 29.8%, and should be false at most half the time. It was added after the first test and chosen on 2006-2009.
+
+| Question | Judged by IMD (main record) | Judged by IMERG |
+|---|---|---|
+| Signal: miss rate per episode, when targeting 10% | **15.1% [8.6%, 22.4%]: above target, not clearly** | 13.9% [7.6%, 20.8%]: above target, not clearly |
+| Signal: false alarm ratio | 83.5% | 83.9% |
+| Strong signal: false alarm ratio, limit 50% | 36.4% [28.7%, 45.6%]: met | 49.7% [40.4%, 60.7%]: met, but the interval goes past 50% |
+| Strong signal: miss rate per episode | **84.3%** | **84.8%** |
+| Better than the usual rate for the time of year? (Brier skill) | Yes, clearly: 22.9% [16.7%, 28.8%] | Yes, clearly: 12.2% [5.9%, 19.2%] |
+| Better than a simple corrected forecast? (Brier skill) | Yes, clearly: 9.4% [5.2%, 13.1%] | Yes, clearly: 5.8% [2.9%, 8.6%] |
+
+**In plain words:** the chances stayed useful, but Signal missed more than its target. Strong signal is right more often than not, but it misses most heavy rain, so its absence never means safe.
+
+**Two things changed at once.** These years use NOAA's live forecasts, while the model learned from NOAA's re-run of past forecasts. The two start from different weather analyses. So the test cannot say whether the years or the forecast source made Signal miss more.
+
+**Wayanad, 30 July 2024, is one case and proves nothing.** The chance of heavy rain was 60.9% and both tiers were on. Strong signal was also on the day before, when neither record had heavy rain. This is about rain over a district. The project does not predict landslides.
 
 ## How to run it
 
@@ -56,7 +78,7 @@ python scripts/get_gefs.py --limit 3
 
 This fetches the district borders, the terrain and 3 forecast dates, about 55 MB in all. The last command should end with `ok 3` and `not reached 2457`: it stopped early, as asked. It also rewrites `reports/gefs_download_log.csv`. Undo that with `git checkout -- reports/gefs_download_log.csv`.
 
-**3. Look at the results.** All result tables and charts are in `reports/final/`.
+**3. Look at the results.** Tables and charts of the 2010-2019 test are in `reports/final/`, and tables of the 2021-2025 test are in `reports/final_2021_2025/`.
 
 **4. Dashboard.** It needs `reports/final/predictions.parquet`. That file is not in this repository, so a fresh copy must do step 5 first.
 
@@ -86,16 +108,18 @@ python scripts/build_extra.py --test-years
 python scripts/final_test.py --unlock "unlock the test" --into reports/rerun
 ```
 
-The last command repeats the saved test in a new folder and changes no saved result. On a fresh copy it ends with a missing-file message for `raw_predictions.parquet`, after the tables are saved. Compare `reports/rerun` with `reports/final`, and copy its `predictions.parquet` into `reports/final` for the dashboard. The rerun was checked on the original computer, where every prediction matched. The full download from zero on a second computer has not been tried.
+The last command works only from the version that was tested, so run `git checkout final-test-2010-2019` before these steps. It repeats the saved test in a new folder and changes no saved result. On a fresh copy it ends with a missing-file message for `raw_predictions.parquet`, after the tables are saved. Compare `reports/rerun` with `reports/final`, and copy its `predictions.parquet` into `reports/final` for the dashboard. The rerun was checked on the original computer, where every prediction matched. The full download from zero on a second computer has not been tried.
+
+The 2021-2025 test is not part of these steps. Its script runs once only, by design. `python scripts/recompute_final_2021_2025.py` checks its scores with separate code, but needs the saved predictions, which are not in this repository.
 
 ## Limits
 
 - **Coarse map.** One grid cell is about 28 km wide. It cannot show a hillside or predict a landslide or flood.
 - **No perfect record.** Both rainfall records are estimates, and IMERG also uses some gauges.
-- **Too many alerts.** The false alarm ratio is about 86%.
-- **The target is an average, not a promise.** Single years varied widely. The worst, 2015 against IMD, had a miss rate of 34.1% from only 11 episodes.
+- **Too many alerts.** Signal's false alarm ratio was about 86% in 2010-2019 and about 84% in 2021-2025.
+- **The target is an average, not a promise.** It was not met on 2021-2025. Single years varied widely. The worst, 2015 against IMD, had a miss rate of 34.1% from only 11 episodes.
 - **Very heavy rain (115.6 mm or more) has limited evidence,** and there is no miss-rate result for it. 204.5 mm or more is counted only.
-- **The data end in 2019.** The 2024 Wayanad disaster is not included.
+- **The forecast source changed.** The model was trained on past forecasts re-run by NOAA (2000-2015) and tested on live forecasts for 2021-2025. The effect of this change on Kerala could not be measured.
 
 ## Data credits
 
@@ -103,7 +127,8 @@ The last command repeats the saved test in a new folder and changes no saved res
 |---|---|---|
 | Daily gridded rainfall | [India Meteorological Department](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html), Pai and others (2014), through [IMDLIB](https://github.com/iamsaswata/imdlib) | Non-commercial use, with credit. The full data are not here; the script downloads them. Short extracts are included, see below |
 | IMERG V07 Final | [NASA GPM, through Google Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07) | Free to use |
-| GEFSv12 reforecast | [NOAA, through AWS Open Data](https://registry.opendata.aws/noaa-gefs-reforecast/) | Open, with attribution |
+| GEFSv12 reforecast (2000-2019) | [NOAA, through AWS Open Data](https://registry.opendata.aws/noaa-gefs-reforecast/) | Open, with attribution |
+| GEFSv12 live forecasts (2021-2025) | [NOAA, through AWS Open Data](https://registry.opendata.aws/noaa-gefs/) | Open, with attribution |
 | District borders | [DataMeet, Census 2011](https://github.com/datameet/maps/tree/master/Districts) | CC BY 2.5 India |
 | Terrain | [NOAA ETOPO 2022](https://doi.org/10.25921/fd45-gt74) | CC0 1.0 |
 
@@ -120,10 +145,11 @@ My code is under the [MIT licence](LICENSE). The licence does **not** cover the 
 | Path | What it holds |
 |---|---|
 | [reports/REPORT.md](reports/REPORT.md) | Technical report |
-| `reports/final/` | Saved results of the one final test |
+| `reports/final/` | Saved results of the 2010-2019 test |
+| `reports/final_2021_2025/` | Saved results of the 2021-2025 test |
 | `reports/report_numbers.csv` | Each result number in this page, the report and the interview notes, with its source file |
 | [docs/SPEC.md](docs/SPEC.md) | Definitions and method |
-| [docs/TEST_LOCK.md](docs/TEST_LOCK.md) | The test plan, fixed before the test, and its result |
+| [docs/TEST_LOCK.md](docs/TEST_LOCK.md), [docs/TEST_LOCK_2021_2025.md](docs/TEST_LOCK_2021_2025.md) | The two test plans, each fixed before its test, and their results |
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Every choice, with the reason |
 | [docs/INTERVIEW.md](docs/INTERVIEW.md) | Likely questions with short answers |
 | `src/kerala_rain/`, `scripts/`, `tests/`, `app/` | Code, tests and dashboard |

@@ -151,7 +151,7 @@ Add a row for each real choice. Newest at the bottom.
 | 8 | done, approved by the owner (2026-12-26). Test run once and double-checked. A separate script gives the same scores and alerts; an unchanged rerun gave all 1,093,120 predictions exactly | `reports/final/`, `docs/TEST_LOCK.md` section 10, `scripts/recompute_final.py` with `reports/final_recheck.csv`, `scripts/list_worst_cases.py` with `reports/final_worst_cases.csv` |
 | 9 | done, approved by the owner (2026-12-26). Dashboard reads `reports/final/` only; nothing was refitted | `app/dashboard.py`, `src/kerala_rain/dashboard_data.py`, `tests/test_dashboard.py`, `requirements-app.txt` |
 | 10 | done, approved by the owner (2026-12-26). No model or result changed | `README.md`, `reports/REPORT.md`, `docs/INTERVIEW.md`, `reports/report_numbers.csv`, SPEC section 8, `docs/SOURCES.md`. README steps 1, 2 and 4 followed in a new folder; the full download was not |
-| 11 | test run once and rechecked (2026-12-26), waiting for the owner's approval. Signal above its 10% target, not clearly; Strong signal met; Brier skill clear | `docs/TEST_LOCK_2021_2025.md` section 10, `reports/final_2021_2025/`, `reports/extra_test_*.csv` |
+| 11 | done, approved by the owner (2026-12-26), after the recheck was run again and matched. Signal above its 10% target, not clearly; Strong signal met; Brier skill clear. `README.md`, `reports/REPORT.md` and `docs/INTERVIEW.md` updated with these results | `docs/TEST_LOCK_2021_2025.md` section 10, `reports/final_2021_2025/`, `reports/extra_test_*.csv` |
 
 ## Gate results
 

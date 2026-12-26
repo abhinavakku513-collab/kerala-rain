@@ -121,3 +121,54 @@ Pairing the weeks differently would have failed the rule,upper end with the othe
 7 to 18 episodes,episodes in single years,reports/final/alert_targets.csv,"(7, 18)",True,reports/REPORT.md
 Three of the five worst false alarms were close to the limit,IMD at 57 mm or more,reports/final_worst_cases.csv,3,True,reports/REPORT.md
 41 GB,forecast rain download,reports/gefs_projection.csv,40.576,True,README.md
+"15.1% [8.6%, 22.4%]","A. Signal, miss rate per episode, IMD: above target, not clearly, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.150714, 0.085681, 0.224482)",True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+15.1%,"A. Signal, miss rate per episode, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.150714,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"36.4% [28.7%, 45.6%]","B. Strong signal, false alarm ratio, IMD: met, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.364008, 0.286723, 0.455891)",True,"README.md, reports/REPORT.md"
+36.4%,"B. Strong signal, false alarm ratio, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.364008,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"22.9% [16.7%, 28.8%]","C. Brier skill against climatology, IMD: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.229225, 0.166765, 0.287686)",True,"README.md, reports/REPORT.md"
+22.9%,"C. Brier skill against climatology, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.229225,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"9.4% [5.2%, 13.1%]","C. Brier skill against corrected forecast, IMD: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.094073, 0.051786, 0.131092)",True,"README.md, reports/REPORT.md"
+9.4%,"C. Brier skill against corrected forecast, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.094073,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"13.9% [7.6%, 20.8%]","A. Signal, miss rate per episode, IMERG: above target, not clearly, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.138685, 0.075577, 0.208113)",True,"README.md, reports/REPORT.md"
+13.9%,"A. Signal, miss rate per episode, IMERG, 2021-2025",reports/final_2021_2025/verdicts.csv,0.138685,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"49.7% [40.4%, 60.7%]","B. Strong signal, false alarm ratio, IMERG: met, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.496933, 0.404202, 0.607148)",True,"README.md, reports/REPORT.md"
+49.7%,"B. Strong signal, false alarm ratio, IMERG, 2021-2025",reports/final_2021_2025/verdicts.csv,0.496933,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"12.2% [5.9%, 19.2%]","C. Brier skill against climatology, IMERG: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.122406, 0.05918, 0.191669)",True,"README.md, reports/REPORT.md"
+"5.8% [2.9%, 8.6%]","C. Brier skill against corrected forecast, IMERG: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.057975, 0.028801, 0.086008)",True,"README.md, reports/REPORT.md"
+783 events in 56 episodes,"events and episodes, IMD, 2021-2025",reports/final_2021_2025/signals.csv,"(783.0, 56.0)",True,"README.md, reports/REPORT.md"
+83.5%,"Signal false alarm ratio, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.83517,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+84.3%,"Strong signal miss rate per episode, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.843357,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+6.4%,"Signal, share of events missed, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.063857,True,reports/REPORT.md
+53.1,"Signal, false alarms per season, IMD, 2021-2025",reports/final_2021_2025/signals.csv,53.057143,True,reports/REPORT.md
+63.5 of 122,"Signal, alert days per season, 2021-2025",reports/final_2021_2025/signals.csv,63.528571,True,reports/REPORT.md
+60.3%,"Strong signal, share of events missed, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.60281,True,reports/REPORT.md
+2.5,"Strong signal, false alarms per season, IMD, 2021-2025",reports/final_2021_2025/signals.csv,2.542857,True,reports/REPORT.md
+7.0 of 122,"Strong signal, alert days per season, 2021-2025",reports/final_2021_2025/signals.csv,6.985714,True,reports/REPORT.md
+772 events in 61 episodes,"events and episodes, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,"(772.0, 61.0)",True,"README.md, reports/REPORT.md"
+83.9%,"Signal false alarm ratio, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,0.839217,True,"README.md, reports/REPORT.md"
+84.8%,"Strong signal miss rate per episode, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,0.848364,True,"README.md, reports/REPORT.md"
+7.4%,"Signal, share of events missed, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,0.073834,True,reports/REPORT.md
+53.3,"Signal, false alarms per season, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,53.314286,True,reports/REPORT.md
+68.1%,"Strong signal, share of events missed, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,0.681347,True,reports/REPORT.md
+3.5,"Strong signal, false alarms per season, IMERG, 2021-2025",reports/final_2021_2025/signals.csv,3.471429,True,reports/REPORT.md
+"8,540","district-days, 2021-2025",reports/final_2021_2025/signals.csv,8540.0,True,"README.md, reports/REPORT.md"
+52% of season days,"Signal, share of season days, 2021-2025",reports/final_2021_2025/signals.csv,0.520726,True,reports/REPORT.md
+about 84%,"Signal false alarm ratio, both records, 2021-2025",reports/final_2021_2025/signals.csv,0.84,True,README.md
+2021; 13 / 14; 14.6% / 26.1%; 66.0; 33.8% / 63.1%; 4.6,2021 row of the yearly table in section 5.4,reports/final_2021_2025/signals.csv,see number,True,reports/REPORT.md
+2022; 10 / 10; 19.8% / 12.2%; 71.0; 40.6% / 63.8%; 9.9,2022 row of the yearly table in section 5.4,reports/final_2021_2025/signals.csv,see number,True,reports/REPORT.md
+2023; 10 / 13; 12.1% / 8.1%; 51.7; 23.8% / 30.2%; 4.5,2023 row of the yearly table in section 5.4,reports/final_2021_2025/signals.csv,see number,True,reports/REPORT.md
+2024; 12 / 13; 26.4% / 13.5%; 67.9; 37.6% / 48.9%; 9.5,2024 row of the yearly table in section 5.4,reports/final_2021_2025/signals.csv,see number,True,reports/REPORT.md
+2025; 11 / 11; 1.7% / 7.0%; 61.1; 38.9% / 33.3%; 6.4,2025 row of the yearly table in section 5.4,reports/final_2021_2025/signals.csv,see number,True,reports/REPORT.md
+10 to 14,"episodes in single years, 2021-2025",reports/final_2021_2025/signals.csv,"(10, 14)",True,reports/REPORT.md
+1.7% to 26.4%,"Signal miss rate, lowest and highest year, IMD, 2021-2025",reports/final_2021_2025/signals.csv,"(0.01722, 0.26369)",True,reports/REPORT.md
+"about 39%, heavy rain happened 55%","reliability, 30-50% bin, IMD, 2021-2025",reports/final_2021_2025/reliability.csv,"(0.390364, 0.545455)",True,reports/REPORT.md
+it said 0.6% on average and heavy rain happened 1.4%,"reliability, below 2%, IMD, 2021-2025",reports/final_2021_2025/reliability.csv,"(0.00616, 0.01447)",True,reports/REPORT.md
+60.9%,"Wayanad, 30 July 2024, chance",reports/final_2021_2025/wayanad_2024.csv,0.608533,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+40.7%,"Wayanad, 29 July 2024, chance (false alarm)",reports/final_2021_2025/wayanad_2024.csv,0.406753,True,reports/REPORT.md
+209.6 mm and IMERG 141.8 mm,"Wayanad, 30 July 2024, rain by both records",reports/final_2021_2025/wayanad_2024.csv,"(209.56839, 141.787045)",True,reports/REPORT.md
+29.8%,"Strong signal level, chosen on 2006-2009",reports/strong_signal_choice.csv,0.298479,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"48.2% false [39.8%, 58.4%]","Strong signal false alarm ratio, IMD, 2006-2009",reports/strong_signal_scores.csv,"(0.48199, 0.39773, 0.584281)",True,reports/REPORT.md
+58.0%,"Strong signal false alarm ratio, IMERG, 2006-2009",reports/strong_signal_scores.csv,0.57976,True,reports/REPORT.md
+"14.99 mm, against 18.25 mm","forecast rain, wettest cell, 2021-2025 against 2000-2019",reports/extra_test_input_shift.csv,"(14.9948, 18.251)",True,reports/REPORT.md
+(0.70),"date check, shift 0, 2021-2025",reports/final_2021_2025/date_check.csv,0.695164,True,reports/REPORT.md
+0.69 against 0.66,"date check, shift -1 against 0, 2022",reports/final_2021_2025/date_check.csv,"(0.685422, 0.664656)",True,reports/REPORT.md

@@ -4,12 +4,13 @@
 
 ## Summary
 
-I built the chance of heavy rain (gridded rainfall of at least 64.5 mm in a day) for Kerala's 14 districts from past NOAA forecasts, and an alert level that targets a 10% miss rate. The method was fixed on 2006-2009 and tested once on 2010-2019, against two rainfall records: IMD (rain gauges) and NASA IMERG (mostly satellite).
+I built the chance of heavy rain (gridded rainfall of at least 64.5 mm in a day) for Kerala's 14 districts from past NOAA forecasts, and an alert level that targets a 10% miss rate. The method was fixed on 2006-2009 and tested once on 2010-2019, against two rainfall records: IMD (rain gauges) and NASA IMERG (mostly satellite). The frozen system was then tested once more on 2021-2025, with NOAA's live forecasts.
 
-- **The chances carry real information.** They clearly beat the usual rate for the time of year against both records.
-- **The gain over a simple correction is small.** It is clear against IMD (4.5% better Brier score), but not against IMERG.
-- **The 10% target was met against IMD (9.6%)** and was slightly above, not clearly, against IMERG (10.1%).
-- **The price is too high for real use.** There was an alert on 59% of season days, and the false alarm ratio was about 86%.
+- **The chances carry real information.** They clearly beat the usual rate for the time of year against both records, in both tests.
+- **The gain over a simple correction is small.** In 2010-2019 it is clear against IMD (4.5% better Brier score), but not against IMERG.
+- **The 10% target was met on 2010-2019 against IMD (9.6%)** and was slightly above, not clearly, against IMERG (10.1%).
+- **It was not met on 2021-2025.** The miss rate was 15.1% against IMD and 13.9% against IMERG, both "above target, not clearly". The years and the forecast source changed together, so the test cannot say why.
+- **The price is too high for real use.** In 2010-2019 there was an alert on 59% of season days, and the false alarm ratio was about 86%. A stricter tier, Strong signal, kept its false alarms below half on 2021-2025 but missed 84.3% per episode against IMD.
 - **My two main ideas did not win.** Softer labels on disputed days and borrowing from similar districts gave no clear gain.
 
 ## 1. Problem
@@ -33,11 +34,12 @@ Floods, landslides and live warnings are outside this project.
 |---|---|---|
 | IMD gridded rainfall [1] | Main record | Daily, 0.25 degree, from gauges |
 | NASA IMERG V07 Final [2] | Second record | Half-hourly, 0.1 degree, mostly satellite with monthly gauge correction |
-| NOAA GEFSv12 reforecast [3] | Forecast inputs | 5 members, one start a day at 00 UTC |
+| NOAA GEFSv12 reforecast [3] | Forecast inputs, 2000-2019 | 5 members, one start a day at 00 UTC |
+| NOAA GEFSv12 operational (live) forecasts [23] | Forecast inputs, 2021-2025 only | The same 5 members and start time |
 | DataMeet Census 2011 borders [4] | Districts | 14 in Kerala, 19 helper districts in the Western Ghats |
 | NOAA ETOPO 2022 [5] | Terrain | Height, relief and distance to the coast |
 
-All data cover June to September 2000-2019.
+All rain and forecast data cover June to September: 2000-2019 for the main study and 2021-2025 for the extra test in section 5.
 
 **Same 24 hours for everything.** An IMD date marks the *end* of a day that runs from 08:30 to 08:30 IST. I summed 48 half-hour IMERG images to that same day, and used forecast hours 27 to 51. For a forecast started on 14 August, that is the rain from 08:30 on 15 August to 08:30 on 16 August. To check the dates, I shifted one record against the other by up to two days. No shift gave the highest correlation for IMERG with IMD (0.81), and for the forecast with IMD in 2006-2009 (0.72).
 
@@ -47,7 +49,7 @@ All data cover June to September 2000-2019.
 
 **A fair IMERG limit.** IMERG reads differently from gauges over the Ghats. Each district therefore gets its own IMERG limit, set on training years only, that gives about as many events as IMD. "Heavy rain" in IMERG means above that limit.
 
-**Gaps.** NOAA lacks files for two start dates, 2006-09-15 and 2004-09-26. I left those dates out for every model and filled nothing. No date in 2010-2019 was lost.
+**Gaps.** NOAA lacks files for two start dates, 2006-09-15 and 2004-09-26. I left those dates out for every model and filled nothing. No date in 2010-2019 or 2021-2025 was lost.
 
 ## 3. Method
 
@@ -83,6 +85,8 @@ On 2006-2009 neither idea clearly beat LightGBM on Kerala alone against IMD, so 
 ### 3.4 Alert level
 
 An alert is given when the chance is at or above a level. Conformal risk control [11] picks that level from the three calibration years, so that the average share missed per episode is about 10%. It only works if future episodes are like past ones. That is a big "if" in a changing climate, so the measured miss rate always stands beside the target.
+
+**A second tier, added after the 2010-2019 test.** The alert above is called *Signal*. *Strong signal* is a higher chance of the same event, at least 29.8%, and not heavier rain. Its aim is that at most half of its alerts are false. I chose it on 2006-2009 with a rule written beforehand, when the 2010-2019 results were already known. There it passed only narrowly against IMD (48.2% false [39.8%, 58.4%]) and was above the limit against IMERG (58.0%). It was not worked out for 2010-2019, so only 2021-2025 is a test of it. These are project signals, not IMD warnings.
 
 ### 3.5 Scores
 
@@ -197,7 +201,68 @@ At 115.6 mm or more, IMD has 273 events in 41 episodes. The main model is clearl
 
 At 204.5 mm or more there are only counts: 43 events in 9 episodes, 39 of them in 2018 and 2019.
 
-## 5. Where it failed
+## 5. Extra test, 2021-2025
+
+This test asks whether the frozen system still works on new years with NOAA's live forecasts. I used the 2019 version of the model, trained on 2000-2015, and its saved alert levels. Nothing was fitted or chosen on later years. The plan and the wording of the verdicts were locked first (`docs/TEST_LOCK_2021_2025.md`), and the test ran once. Its results are not pooled with 2010-2019.
+
+It has 8,540 district-days: 783 events in 56 episodes for IMD, and 772 events in 61 episodes for IMERG.
+
+### 5.1 The forecast source changed too
+
+The model learned from a *reforecast*: past forecasts that NOAA made again with one fixed system. For 2021-2025 only the live forecasts exist. They use the same forecast model but start from a different weather analysis. I found no public period with both, so I could not measure what this does to Kerala's rain. The 850 hPa wind was also saved on a coarser grid and had to be interpolated.
+
+**So two things changed at once, the years and the source, and the test cannot separate them.** It does not show that the model aged or that the climate changed.
+
+The live forecasts were drier. The average over members of the wettest cell in a district was 14.99 mm, against 18.25 mm in 2000-2019. I saw this before the test and changed nothing.
+
+### 5.2 Main results
+
+| Question | IMD (decides) | IMERG |
+|---|---|---|
+| Signal: miss rate per episode, target 10% | 15.1% [8.6%, 22.4%]: **above target, not clearly** | 13.9% [7.6%, 20.8%]: above target, not clearly |
+| Strong signal: false alarm ratio, limit 50% | 36.4% [28.7%, 45.6%]: **met** | 49.7% [40.4%, 60.7%]: met, but the interval goes past 50% |
+| Brier skill over climatology | 22.9% [16.7%, 28.8%]: **clearly better** | 12.2% [5.9%, 19.2%]: clearly better |
+| Brier skill over the corrected forecast | 9.4% [5.2%, 13.1%]: **clearly better** | 5.8% [2.9%, 8.6%]: clearly better |
+
+**The 10% target was not met.** "Not clearly" means that the interval still includes 10%. The intervals of the two tests also overlap, so this is not proof that the true miss rate rose.
+
+The chances were too low, which fits the higher miss rate. When the model said about 39%, heavy rain happened 55% of the time against IMD. Below 2%, it said 0.6% on average and heavy rain happened 1.4% of the time.
+
+### 5.3 What each tier costs
+
+| | Signal, IMD | Signal, IMERG | Strong signal, IMD | Strong signal, IMERG |
+|---|---|---|---|---|
+| Miss rate per episode | 15.1% | 13.9% | **84.3%** | **84.8%** |
+| Share of all events missed | 6.4% | 7.4% | 60.3% | 68.1% |
+| False alarm ratio | 83.5% | 83.9% | 36.4% | 49.7% |
+| Alert days per district per season | 63.5 of 122 | 63.5 of 122 | 7.0 of 122 | 7.0 of 122 |
+| False alarms per district per season | 53.1 | 53.3 | 2.5 | 3.5 |
+
+Signal misses fewer events but is on for 52% of season days. Strong signal picks out a few days and is right more often than not, but it misses most heavy rain. **No Strong signal never means safe.**
+
+### 5.4 Year by year
+
+| Year | Episodes, IMD / IMERG | Signal miss rate, IMD / IMERG | Signal alert days | Strong signal false alarm ratio, IMD / IMERG | Strong signal alert days |
+|---|---|---|---|---|---|
+| 2021 | 13 / 14 | 14.6% / 26.1% | 66.0 | 33.8% / 63.1% | 4.6 |
+| 2022 | 10 / 10 | 19.8% / 12.2% | 71.0 | 40.6% / 63.8% | 9.9 |
+| 2023 | 10 / 13 | 12.1% / 8.1% | 51.7 | 23.8% / 30.2% | 4.5 |
+| 2024 | 12 / 13 | 26.4% / 13.5% | 67.9 | 37.6% / 48.9% | 9.5 |
+| 2025 | 11 / 11 | 1.7% / 7.0% | 61.1 | 38.9% / 33.3% | 6.4 |
+
+Each year has only 10 to 14 episodes, so these are weak evidence. The miss rate against IMD runs from 1.7% to 26.4%.
+
+**Dates in 2022.** Over all five years, the forecast fits IMD best with no shift (0.70). In 2022 alone it fits slightly better one day early (0.69 against 0.66). I moved no dates. IMD and IMERG agree on the day in all four months of that year, so a date fault is unlikely. Most likely the forecasts ran late, but I did not study the cause.
+
+### 5.5 One case: Wayanad, 30 July 2024
+
+For the rain day that ended at 08:30 on 30 July, the model gave Wayanad a 60.9% chance of heavy rain, and both tiers were on. IMD recorded 209.6 mm and IMERG 141.8 mm. Strong signal was also on the day before, with a 40.7% chance, and neither record had heavy rain then.
+
+**This is one case, not evidence that the system works.** It is also not a landslide prediction. The model gives a chance of rain over a district and knows nothing about slopes, soil or people. The verdicts above rest on all 56 episodes, not on this day.
+
+## 6. Where it failed
+
+This section is about 2010-2019. The failure on 2021-2025, the missed 10% target, is in section 5.2.
 
 **The worst misses were days the forecast did not see.** On 1 June 2015 IMD recorded 190 mm in Alappuzha. The five members averaged 9 mm there and the model gave 1.1%, just below that year's level of 1.7%. In all five of the worst misses, no member reached 64.5 mm, and IMERG did not show heavy rain either. A correction cannot add a storm that its input does not contain.
 
@@ -207,18 +272,18 @@ At 204.5 mm or more there are only counts: 43 events in 9 episodes, 39 of them i
 
 **My ideas did not win.** The most original parts, softer labels and careful borrowing, gave no clear gain. The final model is a standard method with three more weather inputs.
 
-## 6. Limits
+## 7. Limits
 
 - **Resolution.** A cell is about 28 km wide. It shows no single hillside, flood or landslide.
 - **Records.** Gauges are sparse in the hills. IMERG also uses monthly gauges, so the two are not fully independent.
-- **Few episodes.** Results for single years rest on 7 to 18 episodes and are weak.
+- **Few episodes.** Results for single years rest on 7 to 18 episodes in 2010-2019 and 10 to 14 in 2021-2025, and are weak.
 - **Intervals.** An episode can cross a block border, so the intervals may be a little narrow.
 - **Shared cells.** Neighbouring districts can share a grid cell.
 - **Notice time.** The rain window opens 27 hours after the forecast start, but I did not confirm how long after the start a forecast is published. The real notice is shorter.
-- **Old forecasts.** The data end in 2019. The Wayanad disaster of 2024 is not included, and newer forecast models were not tested.
+- **Forecast source.** The model was trained on reforecasts and tested on live forecasts for 2021-2025. Years and source changed together, so the higher miss rate has no known cause. Newer forecast models were not tested.
 - **Users.** No official has tried this or given feedback.
 
-## 7. Related work, and what is mine
+## 8. Related work, and what is mine
 
 **Much of this exists already.**
 
@@ -236,15 +301,15 @@ At 204.5 mm or more there are only counts: 43 events in 9 episodes, 39 of them i
 
 I repeated the search on 26 December 2026, with the terms listed in `docs/SOURCES.md`. I did not find an existing project combining these. Several come close, and a search can miss work, so I do not claim that this is new in any wider sense.
 
-## 8. What I would do next
+## 9. What I would do next
 
-1. Test the frozen model on 2021-2025 forecasts, including July 2024 in Wayanad.
+1. Find out why Signal missed more on 2021-2025. That needs a period with both the reforecast and the live forecasts. A new alert level would then need years that nobody has looked at yet, because 2021-2025 is now used.
 2. Use a larger or finer forecast ensemble. The worst misses come from the input, not from the correction.
 3. Ask KSDMA or a district office which false alarm ratio they could accept, before choosing a target.
 
-## 9. How to check this report
+## 10. How to check this report
 
-Every result number here is listed with its source in `reports/report_numbers.csv`. Most come from `reports/final/`. A separate script that shares no code with the project gives the same scores (`reports/final_recheck.csv`), and a second full run gave all 1,093,120 predictions exactly.
+Every result number here is listed with its source in `reports/report_numbers.csv`. Most come from `reports/final/`. A separate script that shares no code with the project gives the same scores (`reports/final_recheck.csv`), and a second full run gave all 1,093,120 predictions exactly. The numbers in section 5 come from `reports/final_2021_2025/`. Separate code gives the same scores, intervals and verdicts (`reports/extra_test_recheck.csv`).
 
 ## References
 
@@ -272,3 +337,4 @@ Checked on 26 December 2026. "Record" means the publisher's page blocked my chec
 20. Sunil A., E R.P., Varma H.K.S., P S. (2026). [Realistic heavy-rainfall intensity in day-1 forecasts of the WeatherEx Forecasting System (WFS v1) over India: verification against IMD gauge-based rainfall and four global models in 2026](https://arxiv.org/abs/2612.10419). arXiv:2612.10419.
 21. Kotlarski S. and others (2017 online). Observational uncertainty and regional climate model evaluation: A pan-European perspective. *International Journal of Climatology* 39(9), 3730-3749. [doi:10.1002/joc.5249](https://doi.org/10.1002/joc.5249) (record)
 22. Lu J. and others (2026). [Decision-Oriented Uncertainty Quantification for Risk Control in Earth System Spatiotemporal Foundation Models](https://arxiv.org/abs/2609.14821). arXiv:2609.14821.
+23. NOAA. [Global Ensemble Forecast System (GEFS)](https://registry.opendata.aws/noaa-gefs/), AWS Open Data.
