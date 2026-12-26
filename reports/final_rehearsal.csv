@@ -1,0 +1,12 @@
+check,compared,largest_gap,same
+with moisture and wind: chances of Phase 6,54376,0.0,True
+neither: chances of Phase 6,54376,0.0,True
+"baselines and tau 1, splits that never trained on the gap date",162960,0.0,True
+"baselines and tau 1, other splits, with the gap date put back",163296,1.4432899320127035e-15,True
+tau 1 with and without the 550 mm value (identical before 2011),54376,0.0,True
+LightGBM settings of Phase 5,8,0.0,True
+scores of Phase 6,480,4.981151042991738e-07,True
+1-week and 2-week intervals,90,4.998622545014653e-07,True
+alert_levels of Phase 7,768,4.994349332571035e-07,True
+alert_scores of Phase 7,19800,5.000000005139782e-07,True
+alert_differences of Phase 7,7524,5.000000000005e-07,True

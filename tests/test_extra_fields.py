@@ -74,10 +74,13 @@ def test_only_the_requested_message_is_accepted():
         ex.decode_extra(instant(PWAT | {"value": 900}), INIT, "p02", "pwat_mm")
 
 
-def test_locked_years_are_never_fetched():
-    with pytest.raises(PermissionError):
-        ex.fetch_extra(date(2010, 6, 1))
-    from get_extra import WANTED
+def test_only_the_approved_fields_and_years_are_fetched():
+    for init in (date(1999, 6, 1), date(2020, 6, 1)):
+        with pytest.raises(PermissionError):
+            ex.fetch_extra(init)
+    assert {f.file for f in ex.FIELDS.values()} == {"pwat_eatm", "cape_sfc", "ugrd_pres"} and ex.HOUR == 39
+    from get_extra import WANTED, WANTED_TEST
+    assert {d.year for d in WANTED_TEST} == set(range(2010, 2020)) and len(WANTED_TEST) == len(set(WANTED_TEST)) == 1220
     assert {d.year for d in WANTED} == set(range(2000, 2010)) and len(WANTED) == len(set(WANTED)) == 1219
     assert date(2006, 9, 15) not in WANTED
 
@@ -119,10 +122,8 @@ def test_out_of_range_file_is_not_good(tmp_path):
 def test_log_never_calls_an_unfetched_date_ok(tmp_path, monkeypatch):
     import get_extra
     days = [date(2005, 7, d) for d in (1, 2, 3)]
-    monkeypatch.setattr(get_extra, "WANTED", days)
-    monkeypatch.setattr(get_extra, "LOG", tmp_path / "log.csv")
     monkeypatch.setattr(get_extra, "download_extra", lambda inits: pd.DataFrame([{"init_date": inits[0], "status": "ok", "reason": ""}]))
-    get_extra.run(days[1:], limit=1)
+    get_extra.run(days, days[1:], tmp_path / "log.csv", limit=1)
     log = pd.read_csv(tmp_path / "log.csv")
     assert log["status"].tolist() == ["ok", "ok", "not reached"] and log["reason"][0] == "kept"
 

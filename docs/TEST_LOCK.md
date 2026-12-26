@@ -1,13 +1,13 @@
 # Lock file for the final test (2010-2019)
 
-**State: DRAFT, for the owner to read. The test has not been run. No model result for 2010-2019 exists.**
+**State: DRAFT. The owner's decisions are in; the 2010-2019 extra fields are not downloaded yet. The test has not been run. No model result for 2010-2019 exists.**
 
-Everything below was chosen on 2006-2009. After the owner commits this file, nothing in it may change.
+Everything below was chosen on 2006-2009. Once the state line says LOCKED, only the table below and the result may be filled in.
 
 | Item to fill in before unlocking | Value |
 |---|---|
 | Commit ID | *(owner fills in after committing)* |
-| Owner's answers to section 7 | *(pending)* |
+| Owner's decisions | Given on 2026-12-26, see section 7 |
 | Date of the test and result | *(Phase 8)* |
 
 ## 1. What is tested
@@ -28,10 +28,10 @@ LightGBM, Kerala rows only, IMD yes/no labels, plus moisture, CAPE and 850 hPa w
 
 - **Features:** every group in `model_table.FEATURES`, plus `fc2_pwat_mm`, `fc2_cape_jkg` and `fc2_u850_ms` (hour 39, district average, then average of 5 members).
 - **Lead 3 (previous day's forecast):** offered as a group. Each split picks "today" or "today+previous" with its setting.
-- **Setting:** in each split, the lowest held-out Brier score inside the training years among the 12 in `baselines.LGBM_SETTINGS`, chosen without the three extra fields. Other options are fixed in `baselines.lightgbm_options`.
+- **Setting:** in each split, the lowest held-out Brier score inside the training years among the 12 in `baselines.LGBM_SETTINGS`, chosen without the three extra fields, on every date with a rain forecast (as in Phases 5 to 7). Other options are fixed in `baselines.lightgbm_options`.
 - **Calibration:** logistic, on year-by-year held-out predictions inside the training years.
 - **Order:** the 115.6 mm chance is lowered to the 64.5 mm chance where needed, last of all.
-- **Fallback:** climatology if the training years hold fewer than 10 episodes. Report every use.
+- **Fallback:** none is expected. The shortest training period, 2000-2002, already has enough episodes for both limits, and 2010-2019 trains on more years. If it ever happens, the script stops.
 
 ## 3. Alert level
 
@@ -46,23 +46,27 @@ LightGBM, Kerala rows only, IMD yes/no labels, plus moisture, CAPE and 850 hPa w
 
 ## 4. Models that are run
 
-1. Climatology, raw forecast, corrected forecast, simplified CSGD, LightGBM without the extra fields (the five baselines)
-2. The main model
-3. Phase 6 versions of LightGBM without the extra fields, to answer SPEC question 3: "A trust 0.25", "B tau 1", "A+B trust 0.25 tau 0.5" and "all 33 equal". The first three had the lowest Brier score of their kind on 2006-2009 (`reports/borrowing_scores.csv`). The pretest and its fallback stay on; count the fallbacks
+1. **Main model** (section 2)
+2. **"Neither"**: the same LightGBM without the three extra fields. It is also the LightGBM baseline
+3. Climatology, raw forecast, corrected forecast, simplified CSGD
+4. **Borrowing, secondary only:** LightGBM without the extra fields, `tau` 1, once with and once without the 550 mm value (Uttara Kannada, 11 Aug 2007). "Without" also removes that district's rows for the next 9 days, whose observed-rain inputs contain it. The pretest and its fallback stay on; count the fallbacks
+
+Soft labels, soft labels with borrowing, and "all 33 equal" are **not** run. The final test therefore says nothing new about them.
 
 ## 5. Planned comparisons, and no others
 
 | # | Comparison | Role |
 |---|---|---|
 | 1 | Main model against the corrected forecast, and against climatology: Brier score, 64.5 mm | **Main** |
-| 2 | Main model against LightGBM without the extra fields | Did the narrow Phase 6 gain hold? |
-| 3 | Measured miss rate against the 10% target, against IMD and against IMERG | **Main** |
-| 4 | 20% target against 10%: change in misses, false alarm ratio and false alarms | Cost of the target |
-| 5 | Main alert rule against "chance at least 50%", "raw forecast average passes the limit" and "alert every day" | Simple rules |
-| 6 | Recency weights against equal weights, 10% target | Changing climate |
-| 7 | Versions A, B, A+B and equal weighting against LightGBM without the extra fields | Does borrowing help or hurt? |
-| 8 | "B tau 1", "A+B" and "all 33 equal" **with and without the 550 mm value** (Uttara Kannada, 11 Aug 2007) | Required by the owner. The main model never trains on that district, so only borrowing versions can change. The value enters training for evaluated years 2011-2019 |
-| 9 | Does the best method change between IMD and IMERG? | SPEC question 2 |
+| 2 | Measured miss rate against the 10% target, against IMD and against IMERG | **Main** |
+| 3 | Main model against "neither" | Secondary: did the narrow gain from the extra fields hold? |
+| 4 | 20% target against 10% (5% and 30% complete the trade-off) | Secondary: cost of the target |
+| 5 | Borrowing with `tau` 1 against "neither", with and without the 550 mm value, and the two against each other | Secondary: does borrowing help or hurt, and does it depend on that value? |
+| 6 | Main alert rule against "neither" and the corrected forecast at 10%, "chance at least 50%", "raw forecast average passes the limit" and "alert every day" | Secondary: simple rules |
+| 7 | Recency weights against equal weights, 10% target | Secondary: changing climate |
+| 8 | Does the best model change between IMD and IMERG? | SPEC question 2 |
+
+**No secondary result can change the main model, the main target or the alert weights.**
 
 ## 6. Measures and tables
 
@@ -76,14 +80,25 @@ LightGBM, Kerala rows only, IMD yes/no labels, plus moisture, CAPE and 850 hPa w
 
 **Dates left out:** known source gaps are listed in `gefs.KNOWN_GAPS` and `extra_fields.EXTRA_GAPS`. If NOAA lacks another file in 2010-2019, that whole start date leaves every model, and it is recorded before any result is seen.
 
-## 7. Decisions for the owner before the lock
+## 7. The owner's decisions (2026-12-26)
 
-1. **The three extra fields need about 11.5 GB more for 2010-2019** (not downloaded, not approved). They passed the owner's rule by 0.000013 in Brier score. Approve the download, or drop the fields and make LightGBM without them the main model.
-2. **The 10% target means an alert on about 59% of season days** in 2006-2009. Confirm that 10% stays the main target.
-3. **Section 4, item 3:** confirm that the borrowing versions run as secondary comparisons. Without them, comparison 8 has nothing to test.
+1. The three extra fields stay in the main model, as the recorded rule says. "Neither" is a planned secondary comparison.
+2. 10% stays the main miss-rate target. 20% is secondary.
+3. Borrowing is a secondary comparison only: `tau` 1, with and without the 550 mm value. It cannot change the main model.
 
-## 8. Still to do before unlocking
+Known before the test: the extra fields passed their rule by only 0.000013 in Brier score, with no clear gain against IMERG, and the 10% target meant an alert on about 59% of season days in 2006-2009.
 
-- Write `scripts/final_test.py`. The current code refuses 2010-2019 on purpose (`run_split`, `load_development_rows`, `choose_alerts.load_rows`, the extra-field downloader), and the test must unlock through `test_splits(unlocked=True)` only
-- Test that script on development years: it must reproduce the 2006-2009 numbers exactly
-- Tests pass, ruff clean, the latest leakage audits have no FAIL, code committed, commit ID above
+## 8. The script
+
+`scripts/final_test.py` runs all of the above. Without `--unlock` it only rehearses on 2006-2009. The rehearsal of 2026-12-26 gave the saved Phase 5, 6 and 7 numbers again (`reports/final_rehearsal.csv`).
+
+It refuses to open 2010-2019 unless all of these hold: the exact phrase is given, the state line above says LOCKED, a commit ID is filled in, the code is identical to that commit with nothing uncommitted, the 2010-2019 extra fields are built, and the test has not been started before.
+
+It writes `reports/final/started.txt` before the first fit. If the run crashes, record the reason here before that file is removed.
+
+## 9. Still to do before unlocking
+
+1. Download: `python scripts/get_extra.py --test-years` until it says DONE. If NOAA lacks a file, record it in `extra_fields.EXTRA_GAPS` and `docs/DECISIONS.md` before any result is seen
+2. Build: `python scripts/build_extra.py --test-years`
+3. Rehearse again, run the tests, ruff and the leakage audits; none may fail
+4. The owner commits the code, fills in the commit ID, and changes the state line to LOCKED

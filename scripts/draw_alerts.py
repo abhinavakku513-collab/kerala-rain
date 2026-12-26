@@ -4,6 +4,8 @@
 """
 from __future__ import annotations
 
+from pathlib import Path
+
 import matplotlib
 
 matplotlib.use("Agg")
@@ -21,15 +23,14 @@ from choose_alerts import (
 )
 from score_baselines import INK, MUTED, RECORD_STYLE, REPORTS, save, tidy
 
-PERIOD = "Kerala, June-September 2006-2009"
 TOP = {"miss_rate_by_episode": ("Measured miss rate per episode", 0.55), "false_alarm_ratio": ("Share of alerts that were false", 1.0),
        "alerts_per_district_season": ("Alert days per district per season", 122)}
 
 
-def draw_tradeoff(targets: pd.DataFrame, scores: pd.DataFrame) -> None:
+def draw_tradeoff(targets: pd.DataFrame, scores: pd.DataFrame, whole: str = WHOLE, folder: Path = REPORTS) -> None:
     fig, axes = plt.subplots(1, 3, figsize=(13, 5), layout="constrained")
-    here = targets[(targets["threshold_mm"] == MAIN) & (targets["scope"] == WHOLE) & (targets["model"] == MINE) & (targets["weights"] == "equal")]
-    daily = scores[(scores["threshold_mm"] == MAIN) & (scores["scope"] == WHOLE) & (scores["rule"] == EVERY_DAY)].set_index("record")
+    here = targets[(targets["threshold_mm"] == MAIN) & (targets["scope"] == whole) & (targets["model"] == MINE) & (targets["weights"] == "equal")]
+    daily = scores[(scores["threshold_mm"] == MAIN) & (scores["scope"] == whole) & (scores["rule"] == EVERY_DAY)].set_index("record")
     for ax, (name, (label, top)) in zip(axes, TOP.items(), strict=True):
         for shift, side, (record, (color, marker)) in zip((-0.5, 0.5), (-1, 1), RECORD_STYLE.items(), strict=True):
             one = here[here["record"] == record].sort_values("target")
@@ -59,11 +60,11 @@ def draw_tradeoff(targets: pd.DataFrame, scores: pd.DataFrame) -> None:
     axes[2].text(34, daily.loc["IMD", "alerts_per_district_season"] - 2, "alert every day", fontsize=8.5, color=INK, ha="right", va="top")
     handles = {label: h for ax in axes for h, label in zip(*ax.get_legend_handles_labels(), strict=True)}
     fig.legend(handles.values(), handles.keys(), loc="outside lower center", ncols=4, fontsize=9, frameon=False)
-    fig.suptitle(f"What each miss-rate target costs, at least {MAIN} mm (levels set with IMD)\n{PERIOD}. Bars: the wider of the 1-week and 2-week 95% intervals", fontsize=12, color=INK)
-    save(fig, "alert_tradeoff_64.png")
+    fig.suptitle(f"What each miss-rate target costs, at least {MAIN} mm (levels set with IMD)\nKerala, June-September {whole}. Bars: the wider of the 1-week and 2-week 95% intervals", fontsize=12, color=INK)
+    save(fig, "alert_tradeoff_64.png", folder)
 
 
-def draw_value(values: pd.DataFrame) -> None:
+def draw_value(values: pd.DataFrame, period: str = WHOLE, folder: Path = REPORTS) -> None:
     lines = {rule_name(MINE, "equal", 0.1): ("10% target", "#257de0", "-"), rule_name(MINE, "equal", 0.2): ("20% target", "#f47230", "-"),
              half_rule(MINE): ("Chance at least 50%", "#00b894", "--"), RAW_RULE: ("Raw forecast average passes 64.5 mm", "#8e44ad", "-.")}
     fig, axes = plt.subplots(1, 2, figsize=(12, 5.2), sharey=True, layout="constrained")
@@ -79,8 +80,8 @@ def draw_value(values: pd.DataFrame) -> None:
         tidy(ax)
     axes[0].set_ylabel("Relative value (1 = perfect, 0 = no help)", fontsize=9, color=INK)
     fig.legend(loc="outside lower center", ncols=4, fontsize=9, frameon=False)
-    fig.suptitle(f"Who would each alert rule help? At least {MAIN} mm, {PERIOD}\nLines that leave the bottom fall below -1", fontsize=12, color=INK)
-    save(fig, "alert_value_64.png")
+    fig.suptitle(f"Who would each alert rule help? At least {MAIN} mm, Kerala, June-September {period}\nLines that leave the bottom fall below -1", fontsize=12, color=INK)
+    save(fig, "alert_value_64.png", folder)
 
 
 def main() -> None:

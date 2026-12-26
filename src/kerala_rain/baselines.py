@@ -23,7 +23,7 @@ from .episodes import label_episodes
 from .metrics import brier
 from .model_table import FEATURES, TABLE_FILE, TAGS
 from .split_features import PLACE, event_rates, training_rows
-from .splits import DEV_YEARS, Split
+from .splits import DEV_YEARS, Split, refuse_locked
 
 CLIMATOLOGY, RAW, CORRECTED, CSGD, LIGHTGBM = "climatology", "raw forecast", "corrected forecast", "simplified CSGD", "LightGBM"
 MODELS = (CLIMATOLOGY, RAW, CORRECTED, CSGD, LIGHTGBM)
@@ -52,7 +52,13 @@ def load_development_rows(helpers: bool = False) -> tuple[pd.DataFrame, pd.DataF
     Rows without the previous day's forecast are dropped for every model, because some
     LightGBM settings use it and all models must be compared on the same rows.
     """
-    table = pd.read_parquet(TABLE_FILE, filters=[("year", "in", list(DEV_YEARS))])
+    return load_rows(DEV_YEARS, helpers)
+
+
+def load_rows(years: Sequence[int], helpers: bool = False, unlocked: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The same for any years. Test years are refused unless `unlocked`, which only final_test.py passes."""
+    refuse_locked(years, unlocked)
+    table = pd.read_parquet(TABLE_FILE, filters=[("year", "in", list(years))])
     if not helpers:
         table = table[table["state"] == "Kerala"].reset_index(drop=True)
     gone = table.isna().any(axis=1)
@@ -241,10 +247,9 @@ def make_model(name: str, limit_mm: float, extra: Sequence[str] = ()) -> Forecas
 # ---- one split ----
 
 def run_split(table: pd.DataFrame, split: Split, limit_mm: float, name: str,
-              extra: Sequence[str] = ()) -> tuple[pd.DataFrame, dict, pd.DataFrame]:
+              extra: Sequence[str] = (), unlocked: bool = False) -> tuple[pd.DataFrame, dict, pd.DataFrame]:
     """(predictions for calibration and evaluated years, fit log, setting scores) for one model."""
-    if split.evaluate not in DEV_YEARS:
-        raise PermissionError("2010-2019 is locked until Phase 8")
+    refuse_locked([split.evaluate], unlocked)
     train = training_rows(table, split)
     rows = table[table["year"].isin([*split.calibrate, split.evaluate])]
     y = events(train, limit_mm)

@@ -30,7 +30,7 @@ from .baselines import (
 )
 from .metrics import brier
 from .split_features import PLACE, imerg_limits, similarity_weights, training_rows
-from .splits import DEV_YEARS, Split
+from .splits import Split, refuse_locked
 from .truth import soft_label
 
 KINDS = (FULL_LOGISTIC, LIGHTGBM)
@@ -123,10 +123,9 @@ def held_out_chances(table: pd.DataFrame, split: Split, *how, extra: Sequence[st
 # ---- one split, every version that shares a trust ----
 
 def run_trust(table: pd.DataFrame, split: Split, limit_mm: float, kind: str, setting: str, versions: Sequence[Version],
-              extra: Sequence[str] = ()) -> tuple[pd.DataFrame, pd.DataFrame]:
+              extra: Sequence[str] = (), unlocked: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
     """(Kerala predictions for calibration and evaluated years, log with the pretest). `table` holds all 33 districts."""
-    if split.evaluate not in DEV_YEARS:
-        raise PermissionError("2010-2019 is locked until Phase 8")
+    refuse_locked([split.evaluate], unlocked)
     (trust,) = {v.trust for v in versions}
     kerala = table[table["state"] == "Kerala"]
     train = training_rows(kerala, split)

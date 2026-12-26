@@ -25,6 +25,13 @@ def split_for(year: int) -> Split:
     return Split(train, cal, year)
 
 
+def refuse_locked(years, unlocked: bool = False) -> None:
+    """Stop if any year belongs to the locked test. Only scripts/final_test.py may pass `unlocked`."""
+    late = sorted({int(y) for y in years} - set(DEV_YEARS))
+    if late and not unlocked:
+        raise PermissionError(f"2010-2019 is locked until Phase 8: {late}")
+
+
 def development_splits() -> list[Split]:
     return [split_for(y) for y in DEV_YEARS if y >= FIRST_YEAR + CALIBRATION_YEARS + 3]
 

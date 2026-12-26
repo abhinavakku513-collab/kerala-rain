@@ -43,17 +43,22 @@ def largest_gap(made: pd.DataFrame, saved: pd.DataFrame) -> float:
     return float(np.abs(both["chance"] - both["chance_before_order"]).max())
 
 
+def without_550(table: pd.DataFrame) -> pd.DataFrame:
+    """The table without the doubtful value and the helper rows whose observed-rain inputs contain it."""
+    district, day = DOUBTFUL
+    return table[~((table["district"] == district) & table["target_label"].between(day, day + pd.Timedelta(days=LATER_DAYS)))].reset_index(drop=True)
+
+
 def confirm_550(table: pd.DataFrame, saved: pd.DataFrame) -> bool:
     """Take the value out, with the helper rows whose observed-rain inputs contain it, and fit again."""
-    district, day = DOUBTFUL
-    gone = (table["district"] == district) & table["target_label"].between(day, day + pd.Timedelta(days=LATER_DAYS))
-    value = table.loc[gone, "imd_max_mm"].max()
+    kept = without_550(table)
+    value = table.loc[(table["district"] == DOUBTFUL[0]) & (table["target_label"] == DOUBTFUL[1]), "imd_max_mm"].item()
     borrowing = [v for v in VERSIONS if v.tau is not None]
-    made, _ = join(run_jobs(make_jobs(table[~gone].reset_index(drop=True), development_splits(), versions=borrowing), WORKERS))
+    made, _ = join(run_jobs(make_jobs(kept, development_splits(), versions=borrowing), WORKERS))
     gap = largest_gap(made, saved)
-    pd.DataFrame([{"value_mm": value, "rows_removed": int(gone.sum()), "predictions_compared": len(made), "largest_difference": gap,
+    pd.DataFrame([{"value_mm": value, "rows_removed": len(table) - len(kept), "predictions_compared": len(made), "largest_difference": gap,
                    "last_training_year": max(y for s in development_splits() for y in s.train)}]).to_csv(REPORTS / "borrowing_550_check.csv", index=False)
-    print(f"Removed {gone.sum()} rows, largest value {value:.1f} mm; {len(made)} predictions compared, largest difference {gap}")
+    print(f"Removed {len(table) - len(kept)} rows, largest value {value:.1f} mm; {len(made)} predictions compared, largest difference {gap}")
     return verdict("With and without the 550 mm value: identical. No split trains on 2007, so this does NOT show the value is harmless", gap == 0)
 
 
@@ -83,7 +88,7 @@ def leakage(table: pd.DataFrame, saved: pd.DataFrame) -> list[bool]:
     allowed = {"truth.py", "borrowing.py", "audit_borrowing.py", "audit_baselines.py"}
     print(f"  files that mention soft labels: {users}")
     scoring = " ".join(text for p, text in code.items() if p.name in ("scoring.py", "metrics.py", "alerts.py", "score_borrowing.py", "score_baselines.py"))
-    unlock = [p.name for p, text in code.items() if re.search(r"unlocked\s*=\s*True", text) and not p.name.startswith("audit_")]
+    unlock = [p.name for p, text in code.items() if re.search(r"unlocked\s*=\s*True", text) and not p.name.startswith("audit_") and p.name != "final_test.py"]
     fits = pd.read_csv(FITS)
     return [
         verdict("2. Similarity weights are worked out again in each split and differ", all(not np.array_equal(a, firsts[0]) for a in firsts[1:])),

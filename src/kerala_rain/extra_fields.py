@@ -1,6 +1,7 @@
 """The planned extra comparison: moisture, instability and wind at one forecast hour.
 
-Hour 39 is the middle of the lead 2 window (hours 27-51). Development years only.
+Hour 39 is the middle of the lead 2 window (hours 27-51). These are forecast inputs only: no
+observed rain and no model result.
 Fetching, checking and resuming reuse `gefs.py`.
 """
 from __future__ import annotations
@@ -32,7 +33,7 @@ from .gefs import (
 from .gefs_index import MEMBERS, Message, apcp_url
 from .model_table import district_masks
 from .observations import ROOT
-from .splits import DEV_YEARS
+from .splits import DEV_YEARS, TEST_YEARS
 
 EXTRA_DIR = ROOT / "data" / "raw" / "gefs_extra"
 HOUR = 39
@@ -85,8 +86,8 @@ def decode_extra(raw: bytes, init: date, member: str, name: str) -> np.ndarray:
 
 def fetch_extra(init: date) -> xr.Dataset:
     """Three fields, five members, one start date. Raises if anything is absent or wrong."""
-    if init.year not in DEV_YEARS:
-        raise PermissionError("only 2000-2009 was approved")
+    if init.year not in DEV_YEARS + TEST_YEARS:
+        raise PermissionError("only 2000-2019 was approved")
     begun = time.perf_counter()
     values = {n: np.full((len(MEMBERS), len(LATS), len(LONS)), np.nan, "f4") for n in FIELDS}
     size, index = np.zeros((len(FIELDS), len(MEMBERS)), "i4"), np.zeros((len(FIELDS), len(MEMBERS)), "i4")

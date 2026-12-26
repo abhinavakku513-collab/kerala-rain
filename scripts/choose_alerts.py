@@ -32,6 +32,7 @@ from kerala_rain.baselines import (
 from kerala_rain.borrowing import NEITHER
 from kerala_rain.scoring import (
     ROW,
+    Scope,
     add_alerts,
     add_events,
     misses_by_agreement,
@@ -98,10 +99,11 @@ def score_one(job: tuple[pd.DataFrame, str, dict, list[tuple[str, str]]]) -> tup
     return *score_rules(view, column, pairs), keys
 
 
-def score_everything(alerts: pd.DataFrame, levels: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+def score_everything(alerts: pd.DataFrame, levels: pd.DataFrame, scopes: list[Scope] | None = None,
+                     pairs: list[tuple[str, str]] | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Every limit, period and record. A rule without enough evidence in any of the years gets no result, only a note."""
-    jobs = [(view, column, {"threshold_mm": mm, "scope": scope, "record": record}, comparisons()) for mm, by_limit in alerts.groupby("threshold_mm")
-            for scope, pick in SCOPES for record, column, view in record_views(by_limit[pick(by_limit)])]
+    jobs = [(view, column, {"threshold_mm": mm, "scope": scope, "record": record}, pairs or comparisons()) for mm, by_limit in alerts.groupby("threshold_mm")
+            for scope, pick in scopes or SCOPES for record, column, view in record_views(by_limit[pick(by_limit)])]
     with ProcessPoolExecutor(WORKERS) as pool:
         done = list(pool.map(score_one, jobs))
     thin, scores, changes = levels[~levels["enough_evidence"]], [], []

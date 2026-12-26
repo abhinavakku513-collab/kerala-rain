@@ -4,6 +4,8 @@
 """
 from __future__ import annotations
 
+from pathlib import Path
+
 import matplotlib
 
 matplotlib.use("Agg")
@@ -52,11 +54,11 @@ STYLE = {CLIMATOLOGY: ("#666666", ":"), RAW: ("#f2a600", "--"), CORRECTED: ("#25
 RECORD_STYLE = {"IMD": ("#257de0", "o"), "IMERG": ("#f47230", "s")}
 
 
-def counts_204(table: pd.DataFrame) -> pd.DataFrame:
+def counts_204(table: pd.DataFrame, years: tuple[int, ...] = YEARS) -> pd.DataFrame:
     """204.5 mm: events and episodes only, no model."""
     mm = THRESHOLDS_MM[2]
     rows = []
-    for name, part in [*((str(y), table[table["year"] == y]) for y in YEARS), ("2006-2009", table[table["year"].isin(YEARS)])]:
+    for name, part in [*((str(y), table[table["year"] == y]) for y in years), (f"{years[0]}-{years[-1]}", table[table["year"].isin(years)])]:
         dates = part.loc[part["imd_max_mm"] >= mm, "target_label"]
         rows.append({"threshold_mm": mm, "scope": name, "record": "IMD", "district_days": len(part), "events": len(dates),
                      "episodes": label_episodes(dates).nunique()})
@@ -90,12 +92,13 @@ def tidy(ax) -> None:
     ax.tick_params(colors=MUTED, labelsize=8)
 
 
-def save(fig, name: str) -> None:
-    fig.savefig(REPORTS / name, dpi=150, facecolor="white")
+def save(fig, name: str, folder: Path = REPORTS) -> None:
+    fig.savefig(folder / name, dpi=150, facecolor="white")
     plt.close(fig)
 
 
-def draw_reliability(bins: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline") -> None:
+def draw_reliability(bins: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline",
+                     period: str = "2006-2009", folder: Path = REPORTS) -> None:
     fig, axes = plt.subplots(2, len(models), figsize=(3.2 * len(models), 6.4), height_ratios=[3, 1.3], sharex="row", sharey="row", layout="constrained")
     rows = bins[bins["threshold_mm"] == limit]
     for k, model in enumerate(models):
@@ -124,13 +127,13 @@ def draw_reliability(bins: pd.DataFrame, limit: float, models: tuple[str, ...] =
     axes[1, 0].set_ylabel("District-days, IMD (log)", fontsize=9, color=INK)
     fig.legend(loc="outside lower center", ncols=5, fontsize=9, frameon=False)
     line = " " if len(models) > 3 else "\n"  # the title is wider than three panels
-    fig.suptitle(f"Does a forecast chance match how often it happened?{line}At least {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009",
+    fig.suptitle(f"Does a forecast chance match how often it happened?{line}At least {limit} mm ({NOTE[limit]}), Kerala, June-September {period}",
                  fontsize=12, color=INK)
-    save(fig, f"{prefix}_reliability_{int(limit)}.png")
+    save(fig, f"{prefix}_reliability_{int(limit)}.png", folder)
 
 
 def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline",
-                what: str = "Baselines") -> None:
+                what: str = "Baselines", period: str = "2006-2009", folder: Path = REPORTS) -> None:
     fig, axes = plt.subplots(2, 2, figsize=(11, 9), sharey="row", layout="constrained")
     for record, model, p, y in by_view(rows, limit, models):
         k = list(RECORD_STYLE).index(record)
@@ -153,8 +156,8 @@ def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float, models: 
     axes[0, 0].set_ylabel("Share of alerts that were right (precision)", fontsize=9, color=INK)
     axes[1, 0].set_ylabel("Relative value (1 = perfect, 0 = no help)", fontsize=9, color=INK)
     fig.legend(loc="outside lower center", ncols=5, fontsize=9, frameon=False)
-    fig.suptitle(f"{what} at {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009", fontsize=12, color=INK)
-    save(fig, f"{prefix}_curves_{int(limit)}.png")
+    fig.suptitle(f"{what} at {limit} mm ({NOTE[limit]}), Kerala, June-September {period}", fontsize=12, color=INK)
+    save(fig, f"{prefix}_curves_{int(limit)}.png", folder)
 
 
 def show(scores: pd.DataFrame, pairs: pd.DataFrame) -> None:
