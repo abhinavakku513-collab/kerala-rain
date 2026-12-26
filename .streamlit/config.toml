@@ -1,0 +1,13 @@
+[server]
+address = "localhost"   # this computer only
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"          # the chart colours were checked on white
+primaryColor = "#1757ac"
+textColor = "#191919"
+
+[client]
+toolbarMode = "minimal"
