@@ -29,7 +29,7 @@ What did not work:
 - The 10% target was met only once, on 2010-2019 against IMD. On 2021-2025 it was missed against both records, though the intervals still include 10%.
 - There are far too many alerts. In 2010-2019 there was one on 59% of season days, and about 6 in 7 were false.
 - The gain over a simple correction is small, and in 2010-2019 it is not clear against IMERG.
-- My two main ideas gave no clear gain: softer training labels when the records disagree, and borrowing data from similar districts. Borrowing is published work by others, not my idea.
+- Two things I hoped would help gave no clear gain: softer training labels when the records disagree, and borrowing data from similar districts (a published method, not my idea).
 
 After the first test I added a stricter alert, called Strong signal, for a chance of at least 29.8%. On 2021-2025 its false alarm ratio was 36.4% [28.7%, 45.6%] against IMD and 49.7% [40.4%, 60.7%] against IMERG. Both are within its 50% limit, but the IMERG interval goes past it. It also missed 84.3% and 84.8% of heavy rain per episode, so no Strong signal never means safe.
 
