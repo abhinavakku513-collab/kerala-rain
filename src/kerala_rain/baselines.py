@@ -27,6 +27,7 @@ from .splits import DEV_YEARS, Split
 
 CLIMATOLOGY, RAW, CORRECTED, CSGD, LIGHTGBM = "climatology", "raw forecast", "corrected forecast", "simplified CSGD", "LightGBM"
 MODELS = (CLIMATOLOGY, RAW, CORRECTED, CSGD, LIGHTGBM)
+FULL_LOGISTIC = "full logistic"  # added after Phase 5: logistic regression with the inputs LightGBM gets
 ENSEMBLE = ("fc2_mean_mm", "fc2_spread_mm")
 WEAK_PENALTY = 0.001       # logistic regression `alpha`: close to 0 means almost no penalty
 MIN_CHANCE = 1e-4          # keeps the log-odds finite
@@ -91,11 +92,13 @@ class RawForecast:
 
 
 class CorrectedForecast:
+    penalty = WEAK_PENALTY
+
     def __init__(self, limit_mm: float, extra: Sequence[str] = ()):
         self.limit_mm, self.columns = limit_mm, [*ENSEMBLE, *extra]
 
     def fit(self, train: pd.DataFrame) -> CorrectedForecast:
-        self.model = make_pipeline(StandardScaler(), LogisticRegression(alpha=WEAK_PENALTY, max_iter=1000))
+        self.model = make_pipeline(StandardScaler(), LogisticRegression(alpha=self.penalty, max_iter=1000))
         self.model.fit(train[self.columns], events(train, self.limit_mm))
         return self
 
@@ -144,6 +147,18 @@ class LightGBMForecast:
 
     def predict(self, rows: pd.DataFrame) -> np.ndarray:
         return self.model.predict_proba(rows[self.columns])[:, 1]
+
+
+# 8 settings: the same 2 feature sets x 4 penalties, because many of these inputs repeat each other
+LOGISTIC_SETTINGS = {f"{f}, penalty {penalty}": (f, penalty) for f, penalty in product(LGBM_FEATURES, (1, 10, 100, 1000))}
+
+
+class FullLogistic(CorrectedForecast):
+    """Same inputs as LightGBM, but each one can only push the log-odds up or down in a straight line."""
+
+    def __init__(self, limit_mm: float, setting: str, extra: Sequence[str] = ()):
+        features, self.penalty = LOGISTIC_SETTINGS[setting]
+        self.limit_mm, self.columns = limit_mm, [*LGBM_FEATURES[features], *extra]
 
 
 # ---- calibration inside the training years ----
@@ -198,7 +213,7 @@ def make_model(name: str, limit_mm: float, extra: Sequence[str] = ()) -> Forecas
 
     `extra` adds feature columns. Only the canary test uses it.
     """
-    if extra and name not in (CORRECTED, LIGHTGBM):
+    if extra and name not in (CORRECTED, LIGHTGBM, FULL_LOGISTIC):
         raise ValueError(f"{name} takes no extra features")
     if name == CLIMATOLOGY:
         return Climatology(limit_mm)
@@ -208,6 +223,7 @@ def make_model(name: str, limit_mm: float, extra: Sequence[str] = ()) -> Forecas
         CORRECTED: {"mean and spread": lambda: CorrectedForecast(limit_mm, extra)},
         CSGD: {"mean and spread": lambda: CSGDForecast(limit_mm)},
         LIGHTGBM: {s: (lambda s=s: LightGBMForecast(limit_mm, s, extra)) for s in LGBM_SETTINGS},
+        FULL_LOGISTIC: {s: (lambda s=s: FullLogistic(limit_mm, s, extra)) for s in LOGISTIC_SETTINGS},
     }
     return Calibrated(limit_mm, candidates[name])
 

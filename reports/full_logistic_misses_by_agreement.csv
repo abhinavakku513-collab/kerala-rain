@@ -1,0 +1,25 @@
+threshold_mm,model,events,missed,episodes,event_seen_by,miss_rate,evidence
+64.500000,LightGBM,350,6,44,both records,0.017143,main
+64.500000,climatology,350,3,44,both records,0.008571,main
+64.500000,corrected forecast,350,3,44,both records,0.008571,main
+64.500000,full logistic,350,5,44,both records,0.014286,main
+115.600000,LightGBM,69,0,16,both records,0.000000,limited evidence
+115.600000,climatology,69,0,16,both records,0.000000,limited evidence
+115.600000,corrected forecast,69,0,16,both records,0.000000,limited evidence
+115.600000,full logistic,69,0,16,both records,0.000000,limited evidence
+64.500000,LightGBM,392,14,50,IMD only,0.035714,main
+64.500000,climatology,392,0,50,IMD only,0.000000,main
+64.500000,corrected forecast,392,17,50,IMD only,0.043367,main
+64.500000,full logistic,392,13,50,IMD only,0.033163,main
+115.600000,LightGBM,87,3,21,IMD only,0.034483,limited evidence
+115.600000,climatology,87,0,21,IMD only,0.000000,limited evidence
+115.600000,corrected forecast,87,3,21,IMD only,0.034483,limited evidence
+115.600000,full logistic,87,4,21,IMD only,0.045977,limited evidence
+64.500000,LightGBM,271,32,53,IMERG only,0.118081,main
+64.500000,climatology,271,4,53,IMERG only,0.014760,main
+64.500000,corrected forecast,271,35,53,IMERG only,0.129151,main
+64.500000,full logistic,271,26,53,IMERG only,0.095941,main
+115.600000,LightGBM,96,9,30,IMERG only,0.093750,limited evidence
+115.600000,climatology,96,0,30,IMERG only,0.000000,limited evidence
+115.600000,corrected forecast,96,14,30,IMERG only,0.145833,limited evidence
+115.600000,full logistic,96,18,30,IMERG only,0.187500,limited evidence

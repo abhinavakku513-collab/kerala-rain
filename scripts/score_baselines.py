@@ -17,6 +17,7 @@ from kerala_rain.baselines import (
     CLIMATOLOGY,
     CORRECTED,
     CSGD,
+    FULL_LOGISTIC,
     LIGHTGBM,
     MODELS,
     RAW,
@@ -46,7 +47,8 @@ COST_LOSS = (0.01, 0.02, 0.03, 0.05, 0.075, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5)
 WEAK_BIN = 20
 EDGES = [0, .02, .05, .1, .2, .3, .5, .7]  # lower edges of the bins in metrics.reliability
 INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
-STYLE = {CLIMATOLOGY: ("#666666", ":"), RAW: ("#f2a600", "--"), CORRECTED: ("#257de0", "-"), CSGD: ("#f47230", "-."), LIGHTGBM: ("#00b894", "-")}
+STYLE = {CLIMATOLOGY: ("#666666", ":"), RAW: ("#f2a600", "--"), CORRECTED: ("#257de0", "-"), CSGD: ("#f47230", "-."), LIGHTGBM: ("#00b894", "-"),
+         FULL_LOGISTIC: ("#8e44ad", "--")}
 RECORD_STYLE = {"IMD": ("#257de0", "o"), "IMERG": ("#f47230", "s")}
 
 
@@ -61,24 +63,24 @@ def counts_204(table: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def by_view(rows: pd.DataFrame, limit: float):
+def by_view(rows: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS):
     for name, column, view in record_views(rows[rows["threshold_mm"] == limit]):
         if name in RECORD_STYLE:
-            for model in MODELS:
+            for model in models:
                 one = view[view["model"] == model]
                 yield name, model, one["chance"].to_numpy(), one[column].to_numpy()
 
 
-def reliability_table(rows: pd.DataFrame) -> pd.DataFrame:
+def reliability_table(rows: pd.DataFrame, models: tuple[str, ...] = MODELS) -> pd.DataFrame:
     out = pd.DataFrame([{"threshold_mm": mm, "record": record, "model": model, **bin_} for mm in NOTE
-                        for record, model, p, y in by_view(rows, mm) for bin_ in reliability(p, y)])
+                        for record, model, p, y in by_view(rows, mm, models) for bin_ in reliability(p, y)])
     return out.assign(weak_evidence=out["count"] < WEAK_BIN)
 
 
-def value_table(rows: pd.DataFrame) -> pd.DataFrame:
+def value_table(rows: pd.DataFrame, models: tuple[str, ...] = MODELS) -> pd.DataFrame:
     """Someone with cost-loss ratio C acts when the chance is at least C, which is best if chances are honest."""
     return pd.DataFrame([{"threshold_mm": mm, "record": record, "model": model, "cost_loss": c, "relative_value": relative_value(p >= c, y, c)}
-                         for mm in NOTE for record, model, p, y in by_view(rows, mm) for c in COST_LOSS])
+                         for mm in NOTE for record, model, p, y in by_view(rows, mm, models) for c in COST_LOSS])
 
 
 def tidy(ax) -> None:
@@ -93,10 +95,10 @@ def save(fig, name: str) -> None:
     plt.close(fig)
 
 
-def draw_reliability(bins: pd.DataFrame, limit: float) -> None:
-    fig, axes = plt.subplots(2, 5, figsize=(16, 6.4), height_ratios=[3, 1.3], sharex="row", sharey="row", layout="constrained")
+def draw_reliability(bins: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline") -> None:
+    fig, axes = plt.subplots(2, len(models), figsize=(3.2 * len(models), 6.4), height_ratios=[3, 1.3], sharex="row", sharey="row", layout="constrained")
     rows = bins[bins["threshold_mm"] == limit]
-    for k, model in enumerate(MODELS):
+    for k, model in enumerate(models):
         top, low = axes[0, k], axes[1, k]
         top.plot([0, 1], [0, 1], color=MUTED, lw=1, ls=":", label="Perfect" if k == 0 else None)
         for record, (color, marker) in RECORD_STYLE.items():
@@ -123,19 +125,19 @@ def draw_reliability(bins: pd.DataFrame, limit: float) -> None:
     fig.legend(loc="outside lower center", ncols=5, fontsize=9, frameon=False)
     fig.suptitle(f"Does a forecast chance match how often it happened? At least {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009",
                  fontsize=12, color=INK)
-    save(fig, f"baseline_reliability_{int(limit)}.png")
+    save(fig, f"{prefix}_reliability_{int(limit)}.png")
 
 
-def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float) -> None:
+def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline") -> None:
     fig, axes = plt.subplots(2, 2, figsize=(11, 9), sharey="row", layout="constrained")
-    for record, model, p, y in by_view(rows, limit):
+    for record, model, p, y in by_view(rows, limit, models):
         k = list(RECORD_STYLE).index(record)
         color, dash = STYLE[model]
         precision, recall, _ = precision_recall_curve(y, p)
         axes[0, k].plot(recall[:-1], precision[:-1], color=color, ls=dash, lw=2, drawstyle="steps-post", label=model if k == 0 else None)
         one = values[(values["threshold_mm"] == limit) & (values["record"] == record) & (values["model"] == model)]
         axes[1, k].plot(one["cost_loss"], one["relative_value"], color=color, ls=dash, lw=2)
-        if model == MODELS[0]:
+        if model == models[0]:
             axes[0, k].axhline(y.mean(), color=INK, lw=0.8)
             axes[0, k].set_title(f"Against {record}: {int(y.sum())} events, event rate {y.mean():.3f} (black line)", fontsize=10, color=INK)
     for k in range(2):
@@ -150,7 +152,7 @@ def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float) -> None:
     axes[1, 0].set_ylabel("Relative value (1 = perfect, 0 = no help)", fontsize=9, color=INK)
     fig.legend(loc="outside lower center", ncols=5, fontsize=9, frameon=False)
     fig.suptitle(f"Baselines at {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009", fontsize=12, color=INK)
-    save(fig, f"baseline_curves_{int(limit)}.png")
+    save(fig, f"{prefix}_curves_{int(limit)}.png")
 
 
 def show(scores: pd.DataFrame, pairs: pd.DataFrame) -> None:

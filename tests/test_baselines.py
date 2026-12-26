@@ -37,13 +37,13 @@ def spoil(table: pd.DataFrame, years) -> pd.DataFrame:
 # ---- models ----
 
 def test_all_five_share_one_interface_and_the_same_rows(table):
-    rows = [bl.run_split(table, SPLIT, 64.5, name)[0] for name in bl.MODELS]
+    rows = [bl.run_split(table, SPLIT, 64.5, name)[0] for name in (*bl.MODELS, bl.FULL_LOGISTIC)]
     for r in rows:
         assert r["chance"].between(0, 1).all() and r[["target_label", "district"]].equals(rows[0][["target_label", "district"]])
         assert set(r.loc[r["role"] == "evaluate", "year"]) == {2006} and set(r.loc[r["role"] == "calibrate", "year"]) == {2003, 2004, 2005}
 
 
-@pytest.mark.parametrize("name", bl.MODELS)
+@pytest.mark.parametrize("name", (*bl.MODELS, bl.FULL_LOGISTIC))
 def test_later_years_never_change_a_prediction_but_training_years_do(table, name):
     before = bl.run_split(table, SPLIT, 64.5, name)[0]["chance"]
     pd.testing.assert_series_equal(before, bl.run_split(spoil(table, range(2003, 2007)), SPLIT, 64.5, name)[0]["chance"])
@@ -104,6 +104,23 @@ def test_no_model_uses_a_target_and_there_are_at_most_12_settings():
     used = {*bl.ENSEMBLE, *(c for columns in bl.LGBM_FEATURES.values() for c in columns)}
     assert not used & set(TARGETS) and not [c for c in used if c.startswith(("imd", "imerg"))]
     assert len(bl.LGBM_SETTINGS) <= 12
+
+
+def test_full_logistic_gets_exactly_the_inputs_of_lightgbm():
+    assert {tuple(bl.FullLogistic(64.5, s).columns) for s in bl.LOGISTIC_SETTINGS} == set(bl.LGBM_FEATURES.values())
+    assert {bl.FullLogistic(64.5, s).penalty for s in bl.LOGISTIC_SETTINGS} == {1, 10, 100, 1000}
+    assert bl.CorrectedForecast(64.5).penalty == bl.WEAK_PENALTY and len(bl.LOGISTIC_SETTINGS) <= 12
+
+
+def test_a_stronger_penalty_shrinks_the_full_logistic(table):
+    train = table[table["year"] <= 2002]
+    sizes = [np.abs(bl.FullLogistic(64.5, f"today, penalty {p}").fit(train).model[-1].coef_).sum() for p in (1, 1000)]
+    assert sizes[1] < sizes[0]
+
+
+def test_only_models_with_a_feature_list_accept_the_canary():
+    with pytest.raises(ValueError, match="no extra features"):
+        bl.make_model(bl.CSGD, 64.5, ("canary",))
 
 
 # ---- CSGD ----

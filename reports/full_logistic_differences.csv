@@ -1,0 +1,181 @@
+threshold_mm,scope,record,model_a,model_b,brier_a_minus_b,brier_low,brier_high,brier_verdict,ap_a_minus_b,ap_low,ap_high,ap_verdict,evidence
+64.500000,2006-2009,IMD,LightGBM,climatology,-0.019164,-0.028801,-0.010888,clear,0.260286,0.175426,0.339502,clear,main
+64.500000,2006-2009,IMD,LightGBM,corrected forecast,-0.004520,-0.007352,-0.001811,clear,0.038985,-0.000739,0.070450,no clear difference,main
+64.500000,2006-2009,IMD,LightGBM,full logistic,-0.003451,-0.005805,-0.001149,clear,0.043622,0.013979,0.068057,clear,main
+64.500000,2006-2009,IMD,climatology,corrected forecast,0.014644,0.007020,0.023962,clear,-0.221301,-0.299375,-0.141001,clear,main
+64.500000,2006-2009,IMD,climatology,full logistic,0.015713,0.007483,0.025596,clear,-0.216664,-0.298089,-0.135532,clear,main
+64.500000,2006-2009,IMD,corrected forecast,full logistic,0.001069,-0.001290,0.003280,no clear difference,0.004637,-0.021640,0.034349,no clear difference,main
+64.500000,2006-2009,IMERG,LightGBM,climatology,-0.012168,-0.021034,-0.004262,clear,0.211790,0.122819,0.299236,clear,main
+64.500000,2006-2009,IMERG,LightGBM,corrected forecast,-0.003256,-0.006506,-0.000237,clear,0.029518,-0.020303,0.071816,no clear difference,main
+64.500000,2006-2009,IMERG,LightGBM,full logistic,-0.004048,-0.006923,-0.001577,clear,0.052098,0.012519,0.091774,clear,main
+64.500000,2006-2009,IMERG,climatology,corrected forecast,0.008912,0.001004,0.017370,clear,-0.182272,-0.264747,-0.096303,clear,main
+64.500000,2006-2009,IMERG,climatology,full logistic,0.008120,0.000261,0.017111,clear,-0.159692,-0.239943,-0.080649,clear,main
+64.500000,2006-2009,IMERG,corrected forecast,full logistic,-0.000792,-0.003815,0.001843,no clear difference,0.022580,-0.011251,0.056844,no clear difference,main
+115.600000,2006-2009,IMD,LightGBM,climatology,-0.003177,-0.006809,-0.000492,clear,0.218889,0.089208,0.333530,clear,limited evidence
+115.600000,2006-2009,IMD,LightGBM,corrected forecast,-0.002559,-0.005298,-0.000251,clear,0.081252,-0.003114,0.152124,no clear difference,limited evidence
+115.600000,2006-2009,IMD,LightGBM,full logistic,-0.002063,-0.004005,-0.000463,clear,0.083969,0.003827,0.144961,clear,limited evidence
+115.600000,2006-2009,IMD,climatology,corrected forecast,0.000617,-0.001906,0.002921,no clear difference,-0.137637,-0.216980,-0.053748,clear,limited evidence
+115.600000,2006-2009,IMD,climatology,full logistic,0.001114,-0.001284,0.003946,no clear difference,-0.134920,-0.226269,-0.058638,clear,limited evidence
+115.600000,2006-2009,IMD,corrected forecast,full logistic,0.000497,-0.000551,0.001756,no clear difference,0.002717,-0.034324,0.034522,no clear difference,limited evidence
+115.600000,2006-2009,"IMD, same rows as IMERG",LightGBM,climatology,-0.003560,-0.007625,-0.000584,clear,0.223947,0.091650,0.340049,clear,limited evidence
+115.600000,2006-2009,"IMD, same rows as IMERG",LightGBM,corrected forecast,-0.002822,-0.005863,-0.000293,clear,0.081586,-0.003976,0.153336,no clear difference,limited evidence
+115.600000,2006-2009,"IMD, same rows as IMERG",LightGBM,full logistic,-0.002278,-0.004432,-0.000497,clear,0.085357,0.002828,0.145047,clear,limited evidence
+115.600000,2006-2009,"IMD, same rows as IMERG",climatology,corrected forecast,0.000738,-0.002103,0.003349,no clear difference,-0.142361,-0.228408,-0.054676,clear,limited evidence
+115.600000,2006-2009,"IMD, same rows as IMERG",climatology,full logistic,0.001282,-0.001436,0.004562,no clear difference,-0.138590,-0.235223,-0.059456,clear,limited evidence
+115.600000,2006-2009,"IMD, same rows as IMERG",corrected forecast,full logistic,0.000544,-0.000616,0.001925,no clear difference,0.003770,-0.034316,0.034950,no clear difference,limited evidence
+115.600000,2006-2009,IMERG,LightGBM,climatology,-0.002536,-0.005680,-0.000223,clear,0.155366,0.063007,0.236690,clear,limited evidence
+115.600000,2006-2009,IMERG,LightGBM,corrected forecast,-0.003528,-0.007557,-0.000329,clear,0.080351,0.001603,0.142510,clear,limited evidence
+115.600000,2006-2009,IMERG,LightGBM,full logistic,-0.002295,-0.004892,-0.000285,clear,0.073470,0.001246,0.129552,clear,limited evidence
+115.600000,2006-2009,IMERG,climatology,corrected forecast,-0.000991,-0.004563,0.001587,no clear difference,-0.075015,-0.133705,-0.023712,clear,limited evidence
+115.600000,2006-2009,IMERG,climatology,full logistic,0.000242,-0.002563,0.003000,no clear difference,-0.081896,-0.155277,-0.030556,clear,limited evidence
+115.600000,2006-2009,IMERG,corrected forecast,full logistic,0.001233,-0.000429,0.003346,no clear difference,-0.006881,-0.037042,0.020842,no clear difference,limited evidence
+64.500000,2006,IMD,LightGBM,climatology,-0.017648,-0.033164,-0.003039,clear,0.198827,0.033229,0.369627,clear,main
+64.500000,2006,IMD,LightGBM,corrected forecast,-0.005017,-0.012479,0.002137,no clear difference,0.037007,-0.038507,0.135986,no clear difference,main
+64.500000,2006,IMD,LightGBM,full logistic,-0.003157,-0.008461,0.001846,no clear difference,0.028050,-0.029905,0.092790,no clear difference,main
+64.500000,2006,IMD,climatology,corrected forecast,0.012632,0.002305,0.024093,clear,-0.161820,-0.302708,0.005119,no clear difference,main
+64.500000,2006,IMD,climatology,full logistic,0.014492,0.003555,0.025197,clear,-0.170777,-0.302543,-0.024657,clear,main
+64.500000,2006,IMD,corrected forecast,full logistic,0.001860,-0.002167,0.006221,no clear difference,-0.008956,-0.077251,0.040459,no clear difference,main
+64.500000,2006,IMERG,LightGBM,climatology,-0.013843,-0.036905,0.005592,no clear difference,0.168434,0.037166,0.397995,clear,main
+64.500000,2006,IMERG,LightGBM,corrected forecast,0.001102,-0.005106,0.007811,no clear difference,-0.063846,-0.132239,0.048479,no clear difference,main
+64.500000,2006,IMERG,LightGBM,full logistic,-0.001788,-0.007251,0.003638,no clear difference,-0.012210,-0.055520,0.091228,no clear difference,main
+64.500000,2006,IMERG,climatology,corrected forecast,0.014944,-0.002962,0.037132,no clear difference,-0.232280,-0.410289,-0.033031,clear,main
+64.500000,2006,IMERG,climatology,full logistic,0.012054,-0.004884,0.032363,no clear difference,-0.180644,-0.343948,-0.033733,clear,main
+64.500000,2006,IMERG,corrected forecast,full logistic,-0.002890,-0.010850,0.003281,no clear difference,0.051636,-0.030840,0.120520,no clear difference,main
+115.600000,2006,IMD,LightGBM,climatology,-0.000011,-0.002017,0.002179,no clear difference,0.012546,-0.075197,0.154414,no clear difference,limited evidence
+115.600000,2006,IMD,LightGBM,corrected forecast,0.000576,-0.001744,0.002621,no clear difference,-0.044225,-0.270495,0.042465,no clear difference,limited evidence
+115.600000,2006,IMD,LightGBM,full logistic,0.000200,-0.001953,0.002064,no clear difference,-0.057038,-0.193030,0.030595,no clear difference,limited evidence
+115.600000,2006,IMD,climatology,corrected forecast,0.000587,-0.001226,0.002605,no clear difference,-0.056770,-0.322944,0.027037,no clear difference,limited evidence
+115.600000,2006,IMD,climatology,full logistic,0.000211,-0.001355,0.001625,no clear difference,-0.069583,-0.245072,0.034049,no clear difference,limited evidence
+115.600000,2006,IMD,corrected forecast,full logistic,-0.000376,-0.001324,0.000242,no clear difference,-0.012813,-0.061584,0.177295,no clear difference,limited evidence
+115.600000,2006,"IMD, same rows as IMERG",LightGBM,climatology,-0.000126,-0.002391,0.002374,no clear difference,0.014961,-0.071657,0.163296,no clear difference,limited evidence
+115.600000,2006,"IMD, same rows as IMERG",LightGBM,corrected forecast,0.000560,-0.002205,0.002929,no clear difference,-0.045350,-0.274900,0.044050,no clear difference,limited evidence
+115.600000,2006,"IMD, same rows as IMERG",LightGBM,full logistic,0.000071,-0.002570,0.002260,no clear difference,-0.055929,-0.191833,0.031182,no clear difference,limited evidence
+115.600000,2006,"IMD, same rows as IMERG",climatology,corrected forecast,0.000686,-0.001567,0.003101,no clear difference,-0.060311,-0.338405,0.024426,no clear difference,limited evidence
+115.600000,2006,"IMD, same rows as IMERG",climatology,full logistic,0.000197,-0.001868,0.001949,no clear difference,-0.070890,-0.255024,0.029629,no clear difference,limited evidence
+115.600000,2006,"IMD, same rows as IMERG",corrected forecast,full logistic,-0.000489,-0.001559,0.000205,no clear difference,-0.010579,-0.058800,0.175135,no clear difference,limited evidence
+115.600000,2006,IMERG,LightGBM,climatology,-0.001162,-0.004433,0.002104,no clear difference,0.095681,0.002175,0.267007,clear,limited evidence
+115.600000,2006,IMERG,LightGBM,corrected forecast,0.000129,-0.001598,0.002150,no clear difference,0.003544,-0.065825,0.115984,no clear difference,limited evidence
+115.600000,2006,IMERG,LightGBM,full logistic,-0.000113,-0.002202,0.002008,no clear difference,-0.014960,-0.106143,0.106515,no clear difference,limited evidence
+115.600000,2006,IMERG,climatology,corrected forecast,0.001292,-0.000259,0.003162,no clear difference,-0.092137,-0.185481,-0.012418,clear,limited evidence
+115.600000,2006,IMERG,climatology,full logistic,0.001050,-0.000099,0.002362,no clear difference,-0.110641,-0.191301,-0.012198,clear,limited evidence
+115.600000,2006,IMERG,corrected forecast,full logistic,-0.000242,-0.001013,0.000450,no clear difference,-0.018504,-0.059817,0.036306,no clear difference,limited evidence
+64.500000,2007,IMD,LightGBM,climatology,-0.025861,-0.042008,-0.011222,clear,0.256669,0.161800,0.362204,clear,main
+64.500000,2007,IMD,LightGBM,corrected forecast,-0.008580,-0.015806,-0.002621,clear,0.044120,-0.011672,0.084030,no clear difference,main
+64.500000,2007,IMD,LightGBM,full logistic,-0.004898,-0.009654,-0.000136,clear,0.048316,0.013796,0.075206,clear,main
+64.500000,2007,IMD,climatology,corrected forecast,0.017281,0.002489,0.033068,clear,-0.212549,-0.337230,-0.108654,clear,main
+64.500000,2007,IMD,climatology,full logistic,0.020964,0.005339,0.037145,clear,-0.208353,-0.331834,-0.110031,clear,main
+64.500000,2007,IMD,corrected forecast,full logistic,0.003683,-0.000618,0.008146,no clear difference,0.004196,-0.034407,0.058084,no clear difference,main
+64.500000,2007,IMERG,LightGBM,climatology,-0.011895,-0.031382,0.003933,no clear difference,0.183125,0.036661,0.303095,clear,main
+64.500000,2007,IMERG,LightGBM,corrected forecast,-0.005105,-0.011711,0.000433,no clear difference,0.026668,-0.015668,0.050653,no clear difference,main
+64.500000,2007,IMERG,LightGBM,full logistic,-0.006559,-0.011662,-0.001939,clear,0.071113,0.021404,0.102882,clear,main
+64.500000,2007,IMERG,climatology,corrected forecast,0.006790,-0.011635,0.026462,no clear difference,-0.156457,-0.284894,-0.007764,clear,main
+64.500000,2007,IMERG,climatology,full logistic,0.005336,-0.010925,0.023563,no clear difference,-0.112011,-0.223325,-0.009724,clear,main
+64.500000,2007,IMERG,corrected forecast,full logistic,-0.001454,-0.006127,0.003220,no clear difference,0.044446,-0.007578,0.086741,no clear difference,main
+115.600000,2007,IMD,LightGBM,climatology,-0.006040,-0.013055,-0.000402,clear,0.238692,0.076332,0.341261,clear,limited evidence
+115.600000,2007,IMD,LightGBM,corrected forecast,-0.004713,-0.010195,-0.000405,clear,0.065119,-0.001410,0.100160,no clear difference,limited evidence
+115.600000,2007,IMD,LightGBM,full logistic,-0.003540,-0.007705,-0.000321,clear,0.091781,0.000975,0.145018,clear,limited evidence
+115.600000,2007,IMD,climatology,corrected forecast,0.001327,-0.001744,0.004570,no clear difference,-0.173573,-0.279728,-0.049294,clear,limited evidence
+115.600000,2007,IMD,climatology,full logistic,0.002500,-0.001301,0.006990,no clear difference,-0.146911,-0.251572,-0.058941,clear,limited evidence
+115.600000,2007,IMD,corrected forecast,full logistic,0.001172,-0.000741,0.004153,no clear difference,0.026663,-0.017075,0.078081,no clear difference,limited evidence
+115.600000,2007,"IMD, same rows as IMERG",LightGBM,climatology,-0.006937,-0.015078,-0.000392,clear,0.244848,0.075396,0.350769,clear,limited evidence
+115.600000,2007,"IMD, same rows as IMERG",LightGBM,corrected forecast,-0.005211,-0.011152,-0.000436,clear,0.063661,-0.005854,0.104249,no clear difference,limited evidence
+115.600000,2007,"IMD, same rows as IMERG",LightGBM,full logistic,-0.003842,-0.008460,-0.000336,clear,0.088473,-0.002085,0.142526,no clear difference,limited evidence
+115.600000,2007,"IMD, same rows as IMERG",climatology,corrected forecast,0.001727,-0.001924,0.005614,no clear difference,-0.181187,-0.298425,-0.046646,clear,limited evidence
+115.600000,2007,"IMD, same rows as IMERG",climatology,full logistic,0.003095,-0.001487,0.008798,no clear difference,-0.156375,-0.282025,-0.056809,clear,limited evidence
+115.600000,2007,"IMD, same rows as IMERG",corrected forecast,full logistic,0.001369,-0.000762,0.004720,no clear difference,0.024812,-0.021819,0.072090,no clear difference,limited evidence
+115.600000,2007,IMERG,LightGBM,climatology,-0.004324,-0.010628,0.000515,no clear difference,0.158161,-0.007789,0.252088,no clear difference,limited evidence
+115.600000,2007,IMERG,LightGBM,corrected forecast,-0.006098,-0.014198,0.000026,no clear difference,0.057887,-0.052732,0.109425,no clear difference,limited evidence
+115.600000,2007,IMERG,LightGBM,full logistic,-0.003442,-0.008400,0.000102,no clear difference,0.080143,-0.035431,0.153358,no clear difference,limited evidence
+115.600000,2007,IMERG,climatology,corrected forecast,-0.001774,-0.006697,0.002347,no clear difference,-0.100274,-0.195892,-0.001879,clear,limited evidence
+115.600000,2007,IMERG,climatology,full logistic,0.000881,-0.002316,0.004134,no clear difference,-0.078018,-0.163624,0.010122,no clear difference,limited evidence
+115.600000,2007,IMERG,corrected forecast,full logistic,0.002656,-0.000999,0.009062,no clear difference,0.022256,-0.016849,0.077458,no clear difference,limited evidence
+64.500000,2008,IMD,LightGBM,climatology,-0.011256,-0.026639,-0.001955,clear,0.202767,-0.006705,0.406369,no clear difference,main
+64.500000,2008,IMD,LightGBM,corrected forecast,-0.002194,-0.005654,0.001104,no clear difference,0.006984,-0.043547,0.084007,no clear difference,main
+64.500000,2008,IMD,LightGBM,full logistic,-0.002738,-0.005586,0.000170,no clear difference,0.029963,-0.015916,0.094786,no clear difference,main
+64.500000,2008,IMD,climatology,corrected forecast,0.009062,-0.001821,0.026396,no clear difference,-0.195783,-0.416310,0.055616,no clear difference,main
+64.500000,2008,IMD,climatology,full logistic,0.008518,-0.002206,0.025387,no clear difference,-0.172804,-0.388813,0.064930,no clear difference,main
+64.500000,2008,IMD,corrected forecast,full logistic,-0.000544,-0.001949,0.000695,no clear difference,0.022979,-0.009203,0.050362,no clear difference,main
+64.500000,2008,IMERG,LightGBM,climatology,-0.008159,-0.013068,-0.003538,clear,0.162174,0.081104,0.263643,clear,main
+64.500000,2008,IMERG,LightGBM,corrected forecast,-0.003884,-0.007343,-0.000743,clear,0.039603,-0.024561,0.104919,no clear difference,main
+64.500000,2008,IMERG,LightGBM,full logistic,-0.002381,-0.004449,-0.000488,clear,0.033532,-0.019244,0.085717,no clear difference,main
+64.500000,2008,IMERG,climatology,corrected forecast,0.004275,0.000338,0.007942,clear,-0.122571,-0.221365,-0.027267,clear,main
+64.500000,2008,IMERG,climatology,full logistic,0.005778,0.001004,0.010353,clear,-0.128642,-0.226075,-0.026196,clear,main
+64.500000,2008,IMERG,corrected forecast,full logistic,0.001503,-0.000598,0.003820,no clear difference,-0.006071,-0.040197,0.033316,no clear difference,main
+115.600000,2008,IMD,LightGBM,climatology,-0.001485,-0.004397,0.000265,no clear difference,0.183921,0.019427,0.386352,clear,limited evidence
+115.600000,2008,IMD,LightGBM,corrected forecast,-0.000113,-0.000583,0.000380,no clear difference,0.011458,-0.089760,0.075886,no clear difference,limited evidence
+115.600000,2008,IMD,LightGBM,full logistic,-0.000286,-0.000748,0.000121,no clear difference,0.030997,-0.028064,0.071441,no clear difference,limited evidence
+115.600000,2008,IMD,climatology,corrected forecast,0.001372,-0.000472,0.004332,no clear difference,-0.172463,-0.329472,-0.011624,clear,limited evidence
+115.600000,2008,IMD,climatology,full logistic,0.001200,-0.000345,0.003833,no clear difference,-0.152924,-0.358734,-0.017103,clear,limited evidence
+115.600000,2008,IMD,corrected forecast,full logistic,-0.000172,-0.000612,0.000249,no clear difference,0.019539,-0.042823,0.080329,no clear difference,limited evidence
+115.600000,2008,"IMD, same rows as IMERG",LightGBM,climatology,-0.001605,-0.004739,0.000281,no clear difference,0.184565,0.019626,0.386690,clear,limited evidence
+115.600000,2008,"IMD, same rows as IMERG",LightGBM,corrected forecast,-0.000123,-0.000629,0.000409,no clear difference,0.011378,-0.089390,0.075490,no clear difference,limited evidence
+115.600000,2008,"IMD, same rows as IMERG",LightGBM,full logistic,-0.000308,-0.000806,0.000129,no clear difference,0.030990,-0.028685,0.071515,no clear difference,limited evidence
+115.600000,2008,"IMD, same rows as IMERG",climatology,corrected forecast,0.001482,-0.000507,0.004672,no clear difference,-0.173187,-0.329922,-0.012053,clear,limited evidence
+115.600000,2008,"IMD, same rows as IMERG",climatology,full logistic,0.001297,-0.000364,0.004135,no clear difference,-0.153576,-0.359048,-0.017411,clear,limited evidence
+115.600000,2008,"IMD, same rows as IMERG",corrected forecast,full logistic,-0.000185,-0.000661,0.000268,no clear difference,0.019611,-0.042753,0.077922,no clear difference,limited evidence
+115.600000,2008,IMERG,LightGBM,climatology,0.000010,-0.001099,0.001026,no clear difference,0.027596,0.004511,0.100342,clear,limited evidence
+115.600000,2008,IMERG,LightGBM,corrected forecast,-0.000998,-0.002265,-0.000024,clear,0.014128,-0.002216,0.057386,no clear difference,limited evidence
+115.600000,2008,IMERG,LightGBM,full logistic,-0.000425,-0.001207,0.000140,no clear difference,0.008766,-0.007219,0.050642,no clear difference,limited evidence
+115.600000,2008,IMERG,climatology,corrected forecast,-0.001008,-0.002947,0.000263,no clear difference,-0.013468,-0.040781,-0.004049,clear,limited evidence
+115.600000,2008,IMERG,climatology,full logistic,-0.000435,-0.001502,0.000370,no clear difference,-0.018830,-0.053063,-0.005216,clear,limited evidence
+115.600000,2008,IMERG,corrected forecast,full logistic,0.000573,-0.000055,0.001499,no clear difference,-0.005362,-0.019984,0.003227,no clear difference,limited evidence
+64.500000,2009,IMD,LightGBM,climatology,-0.021867,-0.049314,-0.002250,clear,0.332505,0.087056,0.482806,clear,main
+64.500000,2009,IMD,LightGBM,corrected forecast,-0.002298,-0.005351,0.000299,no clear difference,0.032641,-0.018491,0.065823,no clear difference,main
+64.500000,2009,IMD,LightGBM,full logistic,-0.003007,-0.007217,0.000856,no clear difference,0.054032,0.012384,0.098970,clear,main
+64.500000,2009,IMD,climatology,corrected forecast,0.019569,0.001360,0.046155,clear,-0.299864,-0.434027,-0.066860,clear,main
+64.500000,2009,IMD,climatology,full logistic,0.018860,-0.002127,0.048278,no clear difference,-0.278473,-0.438973,-0.017994,clear,main
+64.500000,2009,IMD,corrected forecast,full logistic,-0.000709,-0.006728,0.005302,no clear difference,0.021391,-0.037537,0.098123,no clear difference,main
+64.500000,2009,IMERG,LightGBM,climatology,-0.014805,-0.033187,-0.000897,clear,0.318202,0.094723,0.453981,clear,main
+64.500000,2009,IMERG,LightGBM,corrected forecast,-0.005067,-0.014910,0.000846,no clear difference,0.098424,-0.025992,0.171287,no clear difference,main
+64.500000,2009,IMERG,LightGBM,full logistic,-0.005428,-0.014208,0.000614,no clear difference,0.114084,-0.008679,0.202139,no clear difference,main
+64.500000,2009,IMERG,climatology,corrected forecast,0.009737,-0.003355,0.025669,no clear difference,-0.219778,-0.382027,-0.065275,clear,main
+64.500000,2009,IMERG,climatology,full logistic,0.009377,-0.005767,0.029492,no clear difference,-0.204118,-0.400112,-0.023149,clear,main
+64.500000,2009,IMERG,corrected forecast,full logistic,-0.000361,-0.005965,0.005299,no clear difference,0.015660,-0.051687,0.094585,no clear difference,main
+115.600000,2009,IMD,LightGBM,climatology,-0.005118,-0.015474,0.000726,no clear difference,0.403387,0.020710,0.670265,clear,limited evidence
+115.600000,2009,IMD,LightGBM,corrected forecast,-0.005936,-0.015528,0.000409,no clear difference,0.270495,-0.088513,0.693745,no clear difference,limited evidence
+115.600000,2009,IMD,LightGBM,full logistic,-0.004587,-0.010429,-0.000355,clear,0.253270,0.000985,0.608124,clear,limited evidence
+115.600000,2009,IMD,climatology,corrected forecast,-0.000818,-0.009600,0.007302,no clear difference,-0.132892,-0.334431,0.090005,no clear difference,limited evidence
+115.600000,2009,IMD,climatology,full logistic,0.000531,-0.006903,0.009990,no clear difference,-0.150117,-0.396520,0.058877,no clear difference,limited evidence
+115.600000,2009,IMD,corrected forecast,full logistic,0.001349,-0.001879,0.005269,no clear difference,-0.017225,-0.116099,0.081769,no clear difference,limited evidence
+115.600000,2009,"IMD, same rows as IMERG",LightGBM,climatology,-0.005515,-0.016669,0.000781,no clear difference,0.403297,0.020710,0.670265,clear,limited evidence
+115.600000,2009,"IMD, same rows as IMERG",LightGBM,corrected forecast,-0.006386,-0.016709,0.000442,no clear difference,0.269909,-0.088513,0.693745,no clear difference,limited evidence
+115.600000,2009,"IMD, same rows as IMERG",LightGBM,full logistic,-0.004938,-0.011228,-0.000382,clear,0.253077,0.000985,0.608124,clear,limited evidence
+115.600000,2009,"IMD, same rows as IMERG",climatology,corrected forecast,-0.000871,-0.010323,0.007875,no clear difference,-0.133388,-0.335537,0.090005,no clear difference,limited evidence
+115.600000,2009,"IMD, same rows as IMERG",climatology,full logistic,0.000578,-0.007422,0.010761,no clear difference,-0.150220,-0.396307,0.058877,no clear difference,limited evidence
+115.600000,2009,"IMD, same rows as IMERG",corrected forecast,full logistic,0.001449,-0.002025,0.005667,no clear difference,-0.016832,-0.114871,0.082290,no clear difference,limited evidence
+115.600000,2009,IMERG,LightGBM,climatology,-0.004681,-0.013244,0.000158,no clear difference,0.244314,0.058122,0.425275,clear,limited evidence
+115.600000,2009,IMERG,LightGBM,corrected forecast,-0.007006,-0.020383,0.001354,no clear difference,0.153150,-0.087530,0.413461,no clear difference,limited evidence
+115.600000,2009,IMERG,LightGBM,full logistic,-0.005086,-0.013400,0.000181,no clear difference,0.137060,0.000392,0.384623,clear,limited evidence
+115.600000,2009,IMERG,climatology,corrected forecast,-0.002325,-0.014505,0.005961,no clear difference,-0.091164,-0.246899,0.006970,no clear difference,limited evidence
+115.600000,2009,IMERG,climatology,full logistic,-0.000405,-0.009851,0.008799,no clear difference,-0.107255,-0.270242,-0.007287,clear,limited evidence
+115.600000,2009,IMERG,corrected forecast,full logistic,0.001920,-0.002002,0.007118,no clear difference,-0.016090,-0.069984,0.116437,no clear difference,limited evidence
+64.500000,without 2007,IMD,LightGBM,climatology,-0.016920,-0.028303,-0.007522,clear,0.256294,0.135889,0.366115,clear,main
+64.500000,without 2007,IMD,LightGBM,corrected forecast,-0.003159,-0.005979,-0.000390,clear,0.027598,-0.015564,0.071934,no clear difference,main
+64.500000,without 2007,IMD,LightGBM,full logistic,-0.002966,-0.005564,-0.000592,clear,0.039384,0.003361,0.074740,clear,main
+64.500000,without 2007,IMD,climatology,corrected forecast,0.013760,0.005161,0.024720,clear,-0.228697,-0.332337,-0.115254,clear,main
+64.500000,without 2007,IMD,climatology,full logistic,0.013954,0.004894,0.025844,clear,-0.216911,-0.328771,-0.101960,clear,main
+64.500000,without 2007,IMD,corrected forecast,full logistic,0.000193,-0.002358,0.002695,no clear difference,0.011786,-0.026177,0.048395,no clear difference,main
+64.500000,without 2007,IMERG,LightGBM,climatology,-0.012260,-0.021279,-0.004459,clear,0.220595,0.119807,0.323975,clear,main
+64.500000,without 2007,IMERG,LightGBM,corrected forecast,-0.002637,-0.006530,0.000813,no clear difference,0.025207,-0.045446,0.083672,no clear difference,main
+64.500000,without 2007,IMERG,LightGBM,full logistic,-0.003207,-0.006702,-0.000237,clear,0.041442,-0.011735,0.093808,no clear difference,main
+64.500000,without 2007,IMERG,climatology,corrected forecast,0.009623,0.001972,0.018408,clear,-0.195388,-0.291765,-0.106671,clear,main
+64.500000,without 2007,IMERG,climatology,full logistic,0.009053,0.001087,0.017964,clear,-0.179153,-0.279292,-0.087281,clear,main
+64.500000,without 2007,IMERG,corrected forecast,full logistic,-0.000570,-0.003954,0.002242,no clear difference,0.016235,-0.018814,0.062950,no clear difference,main
+115.600000,without 2007,IMD,LightGBM,climatology,-0.002217,-0.006017,0.000339,no clear difference,0.206176,0.050851,0.361278,clear,limited evidence
+115.600000,without 2007,IMD,LightGBM,corrected forecast,-0.001838,-0.004944,0.000488,no clear difference,0.090367,-0.037930,0.189345,no clear difference,limited evidence
+115.600000,without 2007,IMD,LightGBM,full logistic,-0.001567,-0.003684,0.000048,no clear difference,0.080058,-0.025184,0.160597,no clear difference,limited evidence
+115.600000,without 2007,IMD,climatology,corrected forecast,0.000379,-0.002789,0.003092,no clear difference,-0.115809,-0.223824,-0.014366,clear,limited evidence
+115.600000,without 2007,IMD,climatology,full logistic,0.000650,-0.002172,0.003890,no clear difference,-0.126118,-0.253918,-0.019884,clear,limited evidence
+115.600000,without 2007,IMD,corrected forecast,full logistic,0.000270,-0.000843,0.001581,no clear difference,-0.010308,-0.056969,0.035283,no clear difference,limited evidence
+115.600000,without 2007,"IMD, same rows as IMERG",LightGBM,climatology,-0.002488,-0.006670,0.000330,no clear difference,0.210011,0.053279,0.365157,clear,limited evidence
+115.600000,without 2007,"IMD, same rows as IMERG",LightGBM,corrected forecast,-0.002064,-0.005488,0.000508,no clear difference,0.092201,-0.037609,0.190222,no clear difference,limited evidence
+115.600000,without 2007,"IMD, same rows as IMERG",LightGBM,full logistic,-0.001782,-0.004143,0.000005,no clear difference,0.083372,-0.022406,0.164136,no clear difference,limited evidence
+115.600000,without 2007,"IMD, same rows as IMERG",climatology,corrected forecast,0.000424,-0.003099,0.003445,no clear difference,-0.117810,-0.226622,-0.014077,clear,limited evidence
+115.600000,without 2007,"IMD, same rows as IMERG",climatology,full logistic,0.000706,-0.002415,0.004285,no clear difference,-0.126639,-0.257326,-0.020258,clear,limited evidence
+115.600000,without 2007,"IMD, same rows as IMERG",corrected forecast,full logistic,0.000282,-0.000956,0.001727,no clear difference,-0.008829,-0.056562,0.036796,no clear difference,limited evidence
+115.600000,without 2007,IMERG,LightGBM,climatology,-0.001969,-0.005388,0.000224,no clear difference,0.157258,0.056549,0.262552,clear,limited evidence
+115.600000,without 2007,IMERG,LightGBM,corrected forecast,-0.002712,-0.007064,0.000273,no clear difference,0.092334,-0.009224,0.179498,no clear difference,limited evidence
+115.600000,without 2007,IMERG,LightGBM,full logistic,-0.001930,-0.004823,0.000081,no clear difference,0.070736,-0.009543,0.148689,no clear difference,limited evidence
+115.600000,without 2007,IMERG,climatology,corrected forecast,-0.000743,-0.004937,0.002064,no clear difference,-0.064925,-0.138565,-0.016224,clear,limited evidence
+115.600000,without 2007,IMERG,climatology,full logistic,0.000039,-0.003214,0.003014,no clear difference,-0.086523,-0.172952,-0.025642,clear,limited evidence
+115.600000,without 2007,IMERG,corrected forecast,full logistic,0.000782,-0.000630,0.002467,no clear difference,-0.021598,-0.058150,0.018086,no clear difference,limited evidence

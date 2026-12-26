@@ -1,0 +1,177 @@
+threshold_mm,record,model,cost_loss,relative_value,evidence
+64.500000,IMD,climatology,0.010000,-0.247938,main
+64.500000,IMD,climatology,0.020000,-0.162158,main
+64.500000,IMD,climatology,0.030000,-0.078192,main
+64.500000,IMD,climatology,0.050000,-0.107390,main
+64.500000,IMD,climatology,0.075000,0.068239,main
+64.500000,IMD,climatology,0.100000,0.190531,main
+64.500000,IMD,climatology,0.150000,0.168781,main
+64.500000,IMD,climatology,0.200000,0.109501,main
+64.500000,IMD,climatology,0.300000,-0.011744,main
+64.500000,IMD,climatology,0.400000,0.000000,main
+64.500000,IMD,climatology,0.500000,0.000000,main
+64.500000,IMD,corrected forecast,0.010000,0.030683,main
+64.500000,IMD,corrected forecast,0.020000,0.169581,main
+64.500000,IMD,corrected forecast,0.030000,0.139723,main
+64.500000,IMD,corrected forecast,0.050000,0.265424,main
+64.500000,IMD,corrected forecast,0.075000,0.413285,main
+64.500000,IMD,corrected forecast,0.100000,0.484494,main
+64.500000,IMD,corrected forecast,0.150000,0.420089,main
+64.500000,IMD,corrected forecast,0.200000,0.340970,main
+64.500000,IMD,corrected forecast,0.300000,0.230266,main
+64.500000,IMD,corrected forecast,0.400000,0.126235,main
+64.500000,IMD,corrected forecast,0.500000,0.057951,main
+64.500000,IMD,full logistic,0.010000,0.180304,main
+64.500000,IMD,full logistic,0.020000,0.114649,main
+64.500000,IMD,full logistic,0.030000,0.215001,main
+64.500000,IMD,full logistic,0.050000,0.355658,main
+64.500000,IMD,full logistic,0.075000,0.452711,main
+64.500000,IMD,full logistic,0.100000,0.522105,main
+64.500000,IMD,full logistic,0.150000,0.455605,main
+64.500000,IMD,full logistic,0.200000,0.357143,main
+64.500000,IMD,full logistic,0.300000,0.228533,main
+64.500000,IMD,full logistic,0.400000,0.128931,main
+64.500000,IMD,full logistic,0.500000,0.044474,main
+64.500000,IMD,LightGBM,0.010000,0.154240,main
+64.500000,IMD,LightGBM,0.020000,0.194985,main
+64.500000,IMD,LightGBM,0.030000,0.222149,main
+64.500000,IMD,LightGBM,0.050000,0.388156,main
+64.500000,IMD,LightGBM,0.075000,0.493676,main
+64.500000,IMD,LightGBM,0.100000,0.551138,main
+64.500000,IMD,LightGBM,0.150000,0.502140,main
+64.500000,IMD,LightGBM,0.200000,0.400606,main
+64.500000,IMD,LightGBM,0.300000,0.258568,main
+64.500000,IMD,LightGBM,0.400000,0.159928,main
+64.500000,IMD,LightGBM,0.500000,0.070081,main
+64.500000,IMERG,climatology,0.010000,-0.323953,main
+64.500000,IMERG,climatology,0.020000,-0.231765,main
+64.500000,IMERG,climatology,0.030000,-0.130573,main
+64.500000,IMERG,climatology,0.050000,-0.105289,main
+64.500000,IMERG,climatology,0.075000,0.097094,main
+64.500000,IMERG,climatology,0.100000,0.157631,main
+64.500000,IMERG,climatology,0.150000,0.108838,main
+64.500000,IMERG,climatology,0.200000,0.050322,main
+64.500000,IMERG,climatology,0.300000,-0.025535,main
+64.500000,IMERG,climatology,0.400000,0.000000,main
+64.500000,IMERG,climatology,0.500000,0.000000,main
+64.500000,IMERG,corrected forecast,0.010000,0.013909,main
+64.500000,IMERG,corrected forecast,0.020000,0.004529,main
+64.500000,IMERG,corrected forecast,0.030000,0.007601,main
+64.500000,IMERG,corrected forecast,0.050000,0.172893,main
+64.500000,IMERG,corrected forecast,0.075000,0.357755,main
+64.500000,IMERG,corrected forecast,0.100000,0.408481,main
+64.500000,IMERG,corrected forecast,0.150000,0.306811,main
+64.500000,IMERG,corrected forecast,0.200000,0.246377,main
+64.500000,IMERG,corrected forecast,0.300000,0.155510,main
+64.500000,IMERG,corrected forecast,0.400000,0.075684,main
+64.500000,IMERG,corrected forecast,0.500000,0.020934,main
+64.500000,IMERG,full logistic,0.010000,0.015041,main
+64.500000,IMERG,full logistic,0.020000,-0.105936,main
+64.500000,IMERG,full logistic,0.030000,-0.064154,main
+64.500000,IMERG,full logistic,0.050000,0.193434,main
+64.500000,IMERG,full logistic,0.075000,0.387784,main
+64.500000,IMERG,full logistic,0.100000,0.438540,main
+64.500000,IMERG,full logistic,0.150000,0.326513,main
+64.500000,IMERG,full logistic,0.200000,0.247585,main
+64.500000,IMERG,full logistic,0.300000,0.123533,main
+64.500000,IMERG,full logistic,0.400000,0.054750,main
+64.500000,IMERG,full logistic,0.500000,-0.014493,main
+64.500000,IMERG,LightGBM,0.010000,-0.075206,main
+64.500000,IMERG,LightGBM,0.020000,-0.027171,main
+64.500000,IMERG,LightGBM,0.030000,0.039894,main
+64.500000,IMERG,LightGBM,0.050000,0.247938,main
+64.500000,IMERG,LightGBM,0.075000,0.412852,main
+64.500000,IMERG,LightGBM,0.100000,0.461084,main
+64.500000,IMERG,LightGBM,0.150000,0.374538,main
+64.500000,IMERG,LightGBM,0.200000,0.305556,main
+64.500000,IMERG,LightGBM,0.300000,0.161721,main
+64.500000,IMERG,LightGBM,0.400000,0.070317,main
+64.500000,IMERG,LightGBM,0.500000,0.025765,main
+115.600000,IMD,climatology,0.010000,0.017309,limited evidence
+115.600000,IMD,climatology,0.020000,0.110175,limited evidence
+115.600000,IMD,climatology,0.030000,0.153802,limited evidence
+115.600000,IMD,climatology,0.050000,0.047697,limited evidence
+115.600000,IMD,climatology,0.075000,0.040034,limited evidence
+115.600000,IMD,climatology,0.100000,-0.003472,limited evidence
+115.600000,IMD,climatology,0.150000,0.000000,limited evidence
+115.600000,IMD,climatology,0.200000,0.000000,limited evidence
+115.600000,IMD,climatology,0.300000,0.000000,limited evidence
+115.600000,IMD,climatology,0.400000,0.000000,limited evidence
+115.600000,IMD,climatology,0.500000,0.000000,limited evidence
+115.600000,IMD,corrected forecast,0.010000,0.588501,limited evidence
+115.600000,IMD,corrected forecast,0.020000,0.614088,limited evidence
+115.600000,IMD,corrected forecast,0.030000,0.590271,limited evidence
+115.600000,IMD,corrected forecast,0.050000,0.475329,limited evidence
+115.600000,IMD,corrected forecast,0.075000,0.326351,limited evidence
+115.600000,IMD,corrected forecast,0.100000,0.212500,limited evidence
+115.600000,IMD,corrected forecast,0.150000,0.102941,limited evidence
+115.600000,IMD,corrected forecast,0.200000,0.035938,limited evidence
+115.600000,IMD,corrected forecast,0.300000,-0.044643,limited evidence
+115.600000,IMD,corrected forecast,0.400000,-0.075000,limited evidence
+115.600000,IMD,corrected forecast,0.500000,-0.081250,limited evidence
+115.600000,IMD,full logistic,0.010000,0.592565,limited evidence
+115.600000,IMD,full logistic,0.020000,0.712222,limited evidence
+115.600000,IMD,full logistic,0.030000,0.638660,limited evidence
+115.600000,IMD,full logistic,0.050000,0.516447,limited evidence
+115.600000,IMD,full logistic,0.075000,0.390034,limited evidence
+115.600000,IMD,full logistic,0.100000,0.263194,limited evidence
+115.600000,IMD,full logistic,0.150000,0.088603,limited evidence
+115.600000,IMD,full logistic,0.200000,0.034375,limited evidence
+115.600000,IMD,full logistic,0.300000,-0.061607,limited evidence
+115.600000,IMD,full logistic,0.400000,-0.093750,limited evidence
+115.600000,IMD,full logistic,0.500000,-0.112500,limited evidence
+115.600000,IMD,LightGBM,0.010000,0.641481,limited evidence
+115.600000,IMD,LightGBM,0.020000,0.713576,limited evidence
+115.600000,IMD,LightGBM,0.030000,0.649098,limited evidence
+115.600000,IMD,LightGBM,0.050000,0.528618,limited evidence
+115.600000,IMD,LightGBM,0.075000,0.427703,limited evidence
+115.600000,IMD,LightGBM,0.100000,0.317361,limited evidence
+115.600000,IMD,LightGBM,0.150000,0.174632,limited evidence
+115.600000,IMD,LightGBM,0.200000,0.115625,limited evidence
+115.600000,IMD,LightGBM,0.300000,0.076786,limited evidence
+115.600000,IMD,LightGBM,0.400000,0.045833,limited evidence
+115.600000,IMD,LightGBM,0.500000,0.012500,limited evidence
+115.600000,IMERG,climatology,0.010000,-0.188293,limited evidence
+115.600000,IMERG,climatology,0.020000,0.034512,limited evidence
+115.600000,IMERG,climatology,0.030000,0.211621,limited evidence
+115.600000,IMERG,climatology,0.050000,0.065391,limited evidence
+115.600000,IMERG,climatology,0.075000,0.025717,limited evidence
+115.600000,IMERG,climatology,0.100000,0.003367,limited evidence
+115.600000,IMERG,climatology,0.150000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.200000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.300000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.400000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.500000,0.000000,limited evidence
+115.600000,IMERG,corrected forecast,0.010000,0.085603,limited evidence
+115.600000,IMERG,corrected forecast,0.020000,0.332769,limited evidence
+115.600000,IMERG,corrected forecast,0.030000,0.455858,limited evidence
+115.600000,IMERG,corrected forecast,0.050000,0.327592,limited evidence
+115.600000,IMERG,corrected forecast,0.075000,0.197871,limited evidence
+115.600000,IMERG,corrected forecast,0.100000,0.125253,limited evidence
+115.600000,IMERG,corrected forecast,0.150000,0.012478,limited evidence
+115.600000,IMERG,corrected forecast,0.200000,-0.042424,limited evidence
+115.600000,IMERG,corrected forecast,0.300000,-0.090043,limited evidence
+115.600000,IMERG,corrected forecast,0.400000,-0.098990,limited evidence
+115.600000,IMERG,corrected forecast,0.500000,-0.096970,limited evidence
+115.600000,IMERG,full logistic,0.010000,0.163762,limited evidence
+115.600000,IMERG,full logistic,0.020000,0.392827,limited evidence
+115.600000,IMERG,full logistic,0.030000,0.489909,limited evidence
+115.600000,IMERG,full logistic,0.050000,0.348006,limited evidence
+115.600000,IMERG,full logistic,0.075000,0.254545,limited evidence
+115.600000,IMERG,full logistic,0.100000,0.169024,limited evidence
+115.600000,IMERG,full logistic,0.150000,0.060963,limited evidence
+115.600000,IMERG,full logistic,0.200000,0.012121,limited evidence
+115.600000,IMERG,full logistic,0.300000,-0.074459,limited evidence
+115.600000,IMERG,full logistic,0.400000,-0.096970,limited evidence
+115.600000,IMERG,full logistic,0.500000,-0.103030,limited evidence
+115.600000,IMERG,LightGBM,0.010000,0.088141,limited evidence
+115.600000,IMERG,LightGBM,0.020000,0.409575,limited evidence
+115.600000,IMERG,LightGBM,0.030000,0.506467,limited evidence
+115.600000,IMERG,LightGBM,0.050000,0.418501,limited evidence
+115.600000,IMERG,LightGBM,0.075000,0.304668,limited evidence
+115.600000,IMERG,LightGBM,0.100000,0.239057,limited evidence
+115.600000,IMERG,LightGBM,0.150000,0.146168,limited evidence
+115.600000,IMERG,LightGBM,0.200000,0.084848,limited evidence
+115.600000,IMERG,LightGBM,0.300000,0.065801,limited evidence
+115.600000,IMERG,LightGBM,0.400000,0.034343,limited evidence
+115.600000,IMERG,LightGBM,0.500000,0.000000,limited evidence

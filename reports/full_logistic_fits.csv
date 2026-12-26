@@ -1,0 +1,9 @@
+evaluate,threshold_mm,model,train_years,train_events,train_episodes,fallback,setting,calibration_intercept,calibration_slope,evidence
+2006,64.500000,full logistic,2000-2002,397,32,,"today, penalty 100",0.125174,1.071712,main
+2007,64.500000,full logistic,2000-2003,483,43,,"today, penalty 100",0.096007,1.057084,main
+2008,64.500000,full logistic,2000-2004,601,55,,"today, penalty 100",0.064611,1.035430,main
+2009,64.500000,full logistic,2000-2005,717,62,,"today, penalty 10",-0.056718,0.965802,main
+2006,115.600000,full logistic,2000-2002,88,13,,"today, penalty 1000",1.370594,1.348502,limited evidence
+2007,115.600000,full logistic,2000-2003,102,16,,"today, penalty 100",0.151664,1.037144,limited evidence
+2008,115.600000,full logistic,2000-2004,131,20,,"today, penalty 100",0.175518,1.051345,limited evidence
+2009,115.600000,full logistic,2000-2005,164,25,,"today, penalty 100",0.241973,1.072969,limited evidence
