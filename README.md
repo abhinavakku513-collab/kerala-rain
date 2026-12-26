@@ -101,13 +101,19 @@ The last command repeats the saved test in a new folder and changes no saved res
 
 | Data | Source | Terms |
 |---|---|---|
-| Daily gridded rainfall | [India Meteorological Department](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html), Pai and others (2014), through [IMDLIB](https://github.com/iamsaswata/imdlib) | Not shared here; the script downloads it |
+| Daily gridded rainfall | [India Meteorological Department](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html), Pai and others (2014), through [IMDLIB](https://github.com/iamsaswata/imdlib) | Non-commercial use, with credit. The full data are not here; the script downloads them. Short extracts are included, see below |
 | IMERG V07 Final | [NASA GPM, through Google Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07) | Free to use |
 | GEFSv12 reforecast | [NOAA, through AWS Open Data](https://registry.opendata.aws/noaa-gefs-reforecast/) | Open, with attribution |
 | District borders | [DataMeet, Census 2011](https://github.com/datameet/maps/tree/master/Districts) | CC BY 2.5 India |
 | Terrain | [NOAA ETOPO 2022](https://doi.org/10.25921/fd45-gt74) | CC0 1.0 |
 
+**IMD extracts.** A few tables in `reports/` hold short extracts of IMD rainfall, included for non-commercial research with credit to IMD. [DATA_NOTICE.md](DATA_NOTICE.md) lists them and the terms.
+
 The idea of borrowing data from similar places is published work by others. See the related work in the [report](reports/REPORT.md).
+
+## Licence
+
+My code is under the [MIT licence](LICENSE). The licence does **not** cover the IMD extracts or other third-party data, which stay under their owners' terms. See [DATA_NOTICE.md](DATA_NOTICE.md).
 
 ## Where things are
 
