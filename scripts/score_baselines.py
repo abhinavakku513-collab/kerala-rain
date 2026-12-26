@@ -123,7 +123,8 @@ def draw_reliability(bins: pd.DataFrame, limit: float, models: tuple[str, ...] =
     axes[0, 0].set_ylabel("How often it happened", fontsize=9, color=INK)
     axes[1, 0].set_ylabel("District-days, IMD (log)", fontsize=9, color=INK)
     fig.legend(loc="outside lower center", ncols=5, fontsize=9, frameon=False)
-    fig.suptitle(f"Does a forecast chance match how often it happened? At least {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009",
+    line = " " if len(models) > 3 else "\n"  # the title is wider than three panels
+    fig.suptitle(f"Does a forecast chance match how often it happened?{line}At least {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009",
                  fontsize=12, color=INK)
     save(fig, f"{prefix}_reliability_{int(limit)}.png")
 

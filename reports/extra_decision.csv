@@ -1,0 +1,3 @@
+record,threshold_mm,scope,model_a,model_b,brier_a_minus_b,brier_low,brier_high,brier_verdict,ap_a_minus_b,ap_low,ap_high,ap_verdict,add_features
+IMD,64.500000,2006-2009,with moisture and wind,neither,-0.001333,-0.002875,-0.000010,clear,0.036180,0.009500,0.063202,clear,True
+IMERG,64.500000,2006-2009,with moisture and wind,neither,-0.000381,-0.002386,0.001501,no clear difference,0.021445,-0.014667,0.056660,no clear difference,True

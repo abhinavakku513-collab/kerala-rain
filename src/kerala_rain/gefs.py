@@ -98,10 +98,9 @@ def get_bytes(session, url: str, message: Message | None = None) -> bytes:
 
 # ---- decoding ----
 
-def _expected(init: date, member: str, bucket: Bucket) -> dict[str, object]:
-    """What the message itself must say."""
+def expected_keys(init: date, member: str, bucket: Bucket) -> dict[str, object]:
+    """What any message for this start, member and hours must say about itself, whatever the field."""
     return {
-        "shortName": "tp", "units": "kg m**-2", "stepType": "accum", "typeOfLevel": "surface",
         "dataDate": int(f"{init:%Y%m%d}"), "dataTime": 0, "number": int(member[1:]),
         "stepUnits": 1, "startStep": bucket[0], "endStep": bucket[1],
         "gridType": "regular_ll", "Ni": 1440, "Nj": 721,
@@ -120,8 +119,19 @@ def crop(values: np.ndarray) -> np.ndarray:
     return values[np.ix_(rows, cols)]
 
 
+RAIN_KEYS = {"shortName": "tp", "units": "kg m**-2", "stepType": "accum", "typeOfLevel": "surface"}
+
+
 def decode(raw: bytes, init: date, member: str, bucket: Bucket) -> tuple[np.ndarray, float]:
-    """(rain in mm on our box, storage step in mm). Refuses a message we did not ask for.
+    """(rain in mm on our box, storage step in mm)."""
+    rain, step = decode_field(raw, RAIN_KEYS | expected_keys(init, member, bucket))
+    if rain.min() < 0:
+        raise BadDownload("negative rain")
+    return rain, step
+
+
+def decode_field(raw: bytes, expected: dict[str, object]) -> tuple[np.ndarray, float]:
+    """(values on our box, storage step). Refuses a message we did not ask for.
 
     Call from one thread at a time: ecCodes crashed here when two threads decoded together.
     """
@@ -129,17 +139,17 @@ def decode(raw: bytes, init: date, member: str, bucket: Bucket) -> tuple[np.ndar
         raise BadDownload("not one complete GRIB message")
     handle = ec.codes_new_from_message(raw)
     try:
-        for key, want in _expected(init, member, bucket).items():
+        for key, want in expected.items():
             got = ec.codes_get(handle, key)
             if got != want:
                 raise BadDownload(f"{key} is {got}, expected {want}")
         step = 2.0 ** ec.codes_get(handle, "binaryScaleFactor") / 10.0 ** ec.codes_get(handle, "decimalScaleFactor")
-        rain = crop(ec.codes_get_values(handle).reshape(721, 1440))
+        values = crop(ec.codes_get_values(handle).reshape(721, 1440))
     finally:
         ec.codes_release(handle)
-    if not np.isfinite(rain).all() or rain.min() < 0:
-        raise BadDownload("negative or non-finite rain")
-    return rain, step
+    if not np.isfinite(values).all():
+        raise BadDownload("a value is missing or not finite")
+    return values, step
 
 
 # ---- one start date ----
@@ -192,12 +202,12 @@ def date_path(init: date, folder: Path = GEFS_DIR) -> Path:
     return folder / f"gefs_{init:%Y%m%d}.nc"
 
 
-def save(data: xr.Dataset, path: Path) -> None:
+def save(data: xr.Dataset, path: Path, packed: tuple[str, ...] = ("rain_mm",)) -> None:
     """Write beside the target, then rename, so a half-written file never looks finished."""
     path.parent.mkdir(parents=True, exist_ok=True)
     part = path.with_name(path.name + ".part")
     packing = {"zlib": True, "complevel": 4, "fletcher32": True}  # fletcher32 = checksum, checked on reading
-    data.to_netcdf(part, encoding={"rain_mm": packing})
+    data.to_netcdf(part, encoding=dict.fromkeys(packed, packing))
     part.replace(path)
 
 
@@ -231,10 +241,14 @@ def load_date(init: date, leads: tuple[int, ...], folder: Path = GEFS_DIR) -> xr
 
 def problem_with(init: date, leads: tuple[int, ...], folder: Path = GEFS_DIR) -> str | None:
     """None if the saved file is good, otherwise why not."""
-    if not date_path(init, folder).is_file():
+    return problem_in(date_path(init, folder), lambda: load_date(init, leads, folder))
+
+
+def problem_in(path: Path, load: Callable[[], xr.Dataset]) -> str | None:
+    if not path.is_file():
         return "absent"
     try:
-        load_date(init, leads, folder)
+        load()
     except (OSError, RuntimeError, ValueError, KeyError) as err:
         return f"damaged: {err}"
     return None
@@ -246,22 +260,29 @@ def download(inits: Iterable[date], leads: tuple[int, ...], folder: Path = GEFS_
 
     Stop it at any time and run it again: only unfinished or damaged dates are fetched.
     """
+    return download_each(inits, lambda i: date_path(i, folder), lambda i: load_date(i, leads, folder), lambda i: fetch(i, leads), save)
+
+
+def download_each(inits: Iterable[date], path_of: Callable[[date], Path], load: Callable[[date], xr.Dataset],
+                  fetch: Callable[[date], xr.Dataset], write: Callable[[xr.Dataset, Path], None],
+                  gaps: dict[date, str] = KNOWN_GAPS) -> pd.DataFrame:
+    """The resumable loop behind `download`, for any kind of file with one per start date."""
     rows = []
     for init in inits:
-        before = problem_with(init, leads, folder)
+        before = problem_in(path_of(init), lambda init=init: load(init))
         status, reason = "ok", ""
-        if before is not None and init in KNOWN_GAPS:
-            status, reason = "source gap", KNOWN_GAPS[init]
+        if before is not None and init in gaps:
+            status, reason = "source gap", gaps[init]
         elif before is not None:
             try:
-                save(fetch(init, leads), date_path(init, folder))
+                write(fetch(init), path_of(init))
             except MissingFile as err:
                 status, reason = "missing", str(err)
             except (requests.RequestException, BadDownload, KeyError, ValueError) as err:
                 status, reason = "failed", f"{type(err).__name__}: {err}"
         row = {"init_date": init, "status": status, "reason": reason, "megabytes": np.nan, "seconds": np.nan}
         if status == "ok":
-            data = load_date(init, leads, folder)
+            data = load(init)
             row["megabytes"] = (int(data["message_bytes"].sum()) + int(data["index_bytes"].sum())) / 1e6
             row["seconds"] = data.attrs["seconds"]
         rows.append(row)

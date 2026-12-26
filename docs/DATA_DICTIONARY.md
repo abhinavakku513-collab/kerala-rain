@@ -68,6 +68,16 @@ The same ten values for the same rain day, from the forecast that started on day
 | `coast_km` | Distance to the nearest open sea on either coast, averaged over land points | km | ETOPO 2022 | Always |
 | `season_day` | Day of the season: 1 June is 1, 30 September is 122 | day | `target_label` | At start |
 
+## Extra features, in `data/interim/extra_features.parquet`
+
+Kerala districts, starts of 2000-2009 only. Each is the average over the district's cells, then over the 5 members, at forecast hour 39. Start 2004-09-26 is a source gap and has no row.
+
+| Name | Meaning | Unit | Source | When known |
+|---|---|---|---|---|
+| `fc2_pwat_mm` | Precipitable water: all the moisture in the air column | mm | GEFSv12 `pwat_eatm` | At start |
+| `fc2_cape_jkg` | CAPE: energy available for storms | J/kg | GEFSv12 `cape_sfc` | At start |
+| `fc2_u850_ms` | West-to-east wind at 850 hPa. Above 0 blows from the west | m/s | GEFSv12 `ugrd_pres` | At start |
+
 ## Not stored here, on purpose
 
 These are learned from training years. `src/kerala_rain/split_features.py` works them out again inside every split, from the training years only.

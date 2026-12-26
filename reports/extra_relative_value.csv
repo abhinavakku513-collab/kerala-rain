@@ -1,0 +1,133 @@
+threshold_mm,record,model,cost_loss,relative_value,evidence
+64.500000,IMD,climatology,0.010000,-0.247938,main
+64.500000,IMD,climatology,0.020000,-0.162158,main
+64.500000,IMD,climatology,0.030000,-0.078192,main
+64.500000,IMD,climatology,0.050000,-0.107390,main
+64.500000,IMD,climatology,0.075000,0.068239,main
+64.500000,IMD,climatology,0.100000,0.190531,main
+64.500000,IMD,climatology,0.150000,0.168781,main
+64.500000,IMD,climatology,0.200000,0.109501,main
+64.500000,IMD,climatology,0.300000,-0.011744,main
+64.500000,IMD,climatology,0.400000,0.000000,main
+64.500000,IMD,climatology,0.500000,0.000000,main
+64.500000,IMD,neither,0.010000,0.206697,main
+64.500000,IMD,neither,0.020000,0.199604,main
+64.500000,IMD,neither,0.030000,0.224623,main
+64.500000,IMD,neither,0.050000,0.395579,main
+64.500000,IMD,neither,0.075000,0.486088,main
+64.500000,IMD,neither,0.100000,0.555262,main
+64.500000,IMD,neither,0.150000,0.503092,main
+64.500000,IMD,neither,0.200000,0.399259,main
+64.500000,IMD,neither,0.300000,0.255680,main
+64.500000,IMD,neither,0.400000,0.150494,main
+64.500000,IMD,neither,0.500000,0.071429,main
+64.500000,IMD,with moisture and wind,0.010000,0.196800,main
+64.500000,IMD,with moisture and wind,0.020000,0.174695,main
+64.500000,IMD,with moisture and wind,0.030000,0.241394,main
+64.500000,IMD,with moisture and wind,0.050000,0.378753,main
+64.500000,IMD,with moisture and wind,0.075000,0.499120,main
+64.500000,IMD,with moisture and wind,0.100000,0.556417,main
+64.500000,IMD,with moisture and wind,0.150000,0.493499,main
+64.500000,IMD,with moisture and wind,0.200000,0.392857,main
+64.500000,IMD,with moisture and wind,0.300000,0.263573,main
+64.500000,IMD,with moisture and wind,0.400000,0.189578,main
+64.500000,IMD,with moisture and wind,0.500000,0.119946,main
+64.500000,IMERG,climatology,0.010000,-0.323953,main
+64.500000,IMERG,climatology,0.020000,-0.231765,main
+64.500000,IMERG,climatology,0.030000,-0.130573,main
+64.500000,IMERG,climatology,0.050000,-0.105289,main
+64.500000,IMERG,climatology,0.075000,0.097094,main
+64.500000,IMERG,climatology,0.100000,0.157631,main
+64.500000,IMERG,climatology,0.150000,0.108838,main
+64.500000,IMERG,climatology,0.200000,0.050322,main
+64.500000,IMERG,climatology,0.300000,-0.025535,main
+64.500000,IMERG,climatology,0.400000,0.000000,main
+64.500000,IMERG,climatology,0.500000,0.000000,main
+64.500000,IMERG,neither,0.010000,-0.088468,main
+64.500000,IMERG,neither,0.020000,-0.030729,main
+64.500000,IMERG,neither,0.030000,0.047711,main
+64.500000,IMERG,neither,0.050000,0.251981,main
+64.500000,IMERG,neither,0.075000,0.414038,main
+64.500000,IMERG,neither,0.100000,0.467347,main
+64.500000,IMERG,neither,0.150000,0.377569,main
+64.500000,IMERG,neither,0.200000,0.297907,main
+64.500000,IMERG,neither,0.300000,0.162871,main
+64.500000,IMERG,neither,0.400000,0.072464,main
+64.500000,IMERG,neither,0.500000,0.033816,main
+64.500000,IMERG,with moisture and wind,0.010000,-0.049652,main
+64.500000,IMERG,with moisture and wind,0.020000,-0.006631,main
+64.500000,IMERG,with moisture and wind,0.030000,0.047981,main
+64.500000,IMERG,with moisture and wind,0.050000,0.238719,main
+64.500000,IMERG,with moisture and wind,0.075000,0.413877,main
+64.500000,IMERG,with moisture and wind,0.100000,0.463231,main
+64.500000,IMERG,with moisture and wind,0.150000,0.364213,main
+64.500000,IMERG,with moisture and wind,0.200000,0.276167,main
+64.500000,IMERG,with moisture and wind,0.300000,0.158500,main
+64.500000,IMERG,with moisture and wind,0.400000,0.068170,main
+64.500000,IMERG,with moisture and wind,0.500000,0.059581,main
+115.600000,IMD,climatology,0.010000,0.017309,limited evidence
+115.600000,IMD,climatology,0.020000,0.110175,limited evidence
+115.600000,IMD,climatology,0.030000,0.153802,limited evidence
+115.600000,IMD,climatology,0.050000,0.047697,limited evidence
+115.600000,IMD,climatology,0.075000,0.040034,limited evidence
+115.600000,IMD,climatology,0.100000,-0.003472,limited evidence
+115.600000,IMD,climatology,0.150000,0.000000,limited evidence
+115.600000,IMD,climatology,0.200000,0.000000,limited evidence
+115.600000,IMD,climatology,0.300000,0.000000,limited evidence
+115.600000,IMD,climatology,0.400000,0.000000,limited evidence
+115.600000,IMD,climatology,0.500000,0.000000,limited evidence
+115.600000,IMD,neither,0.010000,0.642083,limited evidence
+115.600000,IMD,neither,0.020000,0.714028,limited evidence
+115.600000,IMD,neither,0.030000,0.647745,limited evidence
+115.600000,IMD,neither,0.050000,0.529934,limited evidence
+115.600000,IMD,neither,0.075000,0.436149,limited evidence
+115.600000,IMD,neither,0.100000,0.318056,limited evidence
+115.600000,IMD,neither,0.150000,0.175368,limited evidence
+115.600000,IMD,neither,0.200000,0.123438,limited evidence
+115.600000,IMD,neither,0.300000,0.080357,limited evidence
+115.600000,IMD,neither,0.400000,0.041667,limited evidence
+115.600000,IMD,neither,0.500000,0.018750,limited evidence
+115.600000,IMD,with moisture and wind,0.010000,0.543498,limited evidence
+115.600000,IMD,with moisture and wind,0.020000,0.642836,limited evidence
+115.600000,IMD,with moisture and wind,0.030000,0.618879,limited evidence
+115.600000,IMD,with moisture and wind,0.050000,0.511842,limited evidence
+115.600000,IMD,with moisture and wind,0.075000,0.410642,limited evidence
+115.600000,IMD,with moisture and wind,0.100000,0.353472,limited evidence
+115.600000,IMD,with moisture and wind,0.150000,0.216912,limited evidence
+115.600000,IMD,with moisture and wind,0.200000,0.168750,limited evidence
+115.600000,IMD,with moisture and wind,0.300000,0.080357,limited evidence
+115.600000,IMD,with moisture and wind,0.400000,0.039583,limited evidence
+115.600000,IMD,with moisture and wind,0.500000,0.043750,limited evidence
+115.600000,IMERG,climatology,0.010000,-0.188293,limited evidence
+115.600000,IMERG,climatology,0.020000,0.034512,limited evidence
+115.600000,IMERG,climatology,0.030000,0.211621,limited evidence
+115.600000,IMERG,climatology,0.050000,0.065391,limited evidence
+115.600000,IMERG,climatology,0.075000,0.025717,limited evidence
+115.600000,IMERG,climatology,0.100000,0.003367,limited evidence
+115.600000,IMERG,climatology,0.150000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.200000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.300000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.400000,0.000000,limited evidence
+115.600000,IMERG,climatology,0.500000,0.000000,limited evidence
+115.600000,IMERG,neither,0.010000,0.088648,limited evidence
+115.600000,IMERG,neither,0.020000,0.410421,limited evidence
+115.600000,IMERG,neither,0.030000,0.511590,limited evidence
+115.600000,IMERG,neither,0.050000,0.420096,limited evidence
+115.600000,IMERG,neither,0.075000,0.306306,limited evidence
+115.600000,IMERG,neither,0.100000,0.239731,limited evidence
+115.600000,IMERG,neither,0.150000,0.139750,limited evidence
+115.600000,IMERG,neither,0.200000,0.100000,limited evidence
+115.600000,IMERG,neither,0.300000,0.069264,limited evidence
+115.600000,IMERG,neither,0.400000,0.030303,limited evidence
+115.600000,IMERG,neither,0.500000,0.006061,limited evidence
+115.600000,IMERG,with moisture and wind,0.010000,-0.022162,limited evidence
+115.600000,IMERG,with moisture and wind,0.020000,0.355608,limited evidence
+115.600000,IMERG,with moisture and wind,0.030000,0.470915,limited evidence
+115.600000,IMERG,with moisture and wind,0.050000,0.378947,limited evidence
+115.600000,IMERG,with moisture and wind,0.075000,0.256839,limited evidence
+115.600000,IMERG,with moisture and wind,0.100000,0.191919,limited evidence
+115.600000,IMERG,with moisture and wind,0.150000,0.105882,limited evidence
+115.600000,IMERG,with moisture and wind,0.200000,0.057576,limited evidence
+115.600000,IMERG,with moisture and wind,0.300000,0.007792,limited evidence
+115.600000,IMERG,with moisture and wind,0.400000,-0.002020,limited evidence
+115.600000,IMERG,with moisture and wind,0.500000,0.006061,limited evidence

@@ -1,0 +1,9 @@
+evaluate,threshold_mm,kind,model,setting,held_out_brier,held_out_brier_kerala_alone,borrowed,calibration_intercept,calibration_slope,imd_label_only,evidence
+2006,64.500000,LightGBM,with moisture and wind,"today, 4 leaves, 200 trees",0.052697,0.052697,False,-0.056657,0.961387,,main
+2007,64.500000,LightGBM,with moisture and wind,"today, 4 leaves, 200 trees",0.046843,0.046843,False,0.031849,1.013847,,main
+2008,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.048134,0.048134,False,0.019132,1.007371,,main
+2009,64.500000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.047968,0.047968,False,0.042006,1.020429,,main
+2006,115.600000,LightGBM,with moisture and wind,"today, 4 leaves, 100 trees",0.015425,0.015425,False,0.986338,1.226134,,limited evidence
+2007,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.012908,0.012908,False,0.083930,0.954374,,limited evidence
+2008,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 100 trees",0.013485,0.013485,False,0.662737,1.174751,,limited evidence
+2009,115.600000,LightGBM,with moisture and wind,"today+previous, 4 leaves, 200 trees",0.013460,0.013460,False,0.243910,1.029361,,limited evidence
