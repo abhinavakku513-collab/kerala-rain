@@ -38,7 +38,7 @@ def development_splits() -> list[Split]:
 
 def test_splits(unlocked: bool = False) -> list[Split]:
     if not unlocked:
-        raise PermissionError("Test years are locked. See the run-final-test skill.")
+        raise PermissionError("Test years are locked. See docs/TEST_LOCK.md.")
     return [split_for(y) for y in TEST_YEARS]
 
 

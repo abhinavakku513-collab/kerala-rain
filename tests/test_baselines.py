@@ -1,4 +1,4 @@
-"""Phase 5 tests. All rain here is synthetic."""
+"""All rain here is synthetic."""
 import numpy as np
 import pandas as pd
 import pytest
@@ -33,8 +33,6 @@ def spoil(table: pd.DataFrame, years) -> pd.DataFrame:
         out[f"imd_event_{tag}"] = (out["imd_max_mm"] >= limit).astype("int8")
     return out
 
-
-# ---- models ----
 
 def test_all_five_share_one_interface_and_the_same_rows(table):
     rows = [bl.run_split(table, SPLIT, 64.5, name)[0] for name in (*bl.MODELS, bl.FULL_LOGISTIC)]
@@ -123,8 +121,6 @@ def test_only_models_with_a_feature_list_accept_the_canary():
         bl.make_model(bl.CSGD, 64.5, ("canary",))
 
 
-# ---- CSGD ----
-
 def test_csgd_likelihood_equals_scipy():
     rng = np.random.default_rng(0)
     rain, k, th = rng.gamma(0.5, 20, 300), rng.uniform(0.2, 9, 300), rng.uniform(1, 30, 300)
@@ -139,8 +135,6 @@ def test_csgd_gives_a_chance_when_every_member_forecasts_zero():
     model.q = np.array([0.4, 0.2, -466.0, 1.4, -0.4])  # base spread shrunk to nothing, as one real split did
     assert model.chance([0.0], [0.0], 64.5)[0] == 0
 
-
-# ---- scoring ----
 
 def make_rows(seed=0, days=120, models=("a", "b")) -> pd.DataFrame:
     rng, parts = np.random.default_rng(seed), []

@@ -1,4 +1,4 @@
-"""Phase 1B tests. All rain here is synthetic and lives only in this folder."""
+"""All rain here is synthetic."""
 from datetime import UTC, date, datetime
 
 import numpy as np

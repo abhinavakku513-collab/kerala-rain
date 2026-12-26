@@ -1,4 +1,4 @@
-"""Phase 7: alert levels for 2006-2009, from saved predictions. Fits no weather model and never reads 2010-2019.
+"""Alert levels for 2006-2009, from saved predictions. Fits no weather model and never reads 2010-2019.
 
     python scripts/choose_alerts.py      (needs run_baselines.py and run_extra.py first)
 

@@ -1,4 +1,4 @@
-"""Owner's rule before Phase 7: do the moisture, CAPE and wind features survive 2-week blocks? Fits nothing.
+"""Do the moisture, CAPE and wind features survive 2-week blocks? Fits nothing.
 
     python scripts/recheck_extra.py      (needs the predictions saved by run_extra.py)
 
@@ -29,7 +29,7 @@ BLOCKS = (("1 week", 1, 0, False), ("2 weeks", 2, 0, True), ("2 weeks, paired fr
 
 
 def keep(high: float) -> bool:
-    """The owner's rule: the whole interval must be below zero."""
+    """The rule in docs/DECISIONS.md: the whole interval must be below zero."""
     return high < 0
 
 

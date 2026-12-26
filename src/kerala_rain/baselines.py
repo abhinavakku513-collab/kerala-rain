@@ -27,7 +27,7 @@ from .splits import DEV_YEARS, Split, refuse_locked
 
 CLIMATOLOGY, RAW, CORRECTED, CSGD, LIGHTGBM = "climatology", "raw forecast", "corrected forecast", "simplified CSGD", "LightGBM"
 MODELS = (CLIMATOLOGY, RAW, CORRECTED, CSGD, LIGHTGBM)
-FULL_LOGISTIC = "full logistic"  # added after Phase 5: logistic regression with the inputs LightGBM gets
+FULL_LOGISTIC = "full logistic"  # added after the first comparison: logistic regression with the inputs LightGBM gets
 ENSEMBLE = ("fc2_mean_mm", "fc2_spread_mm")
 WEAK_PENALTY = 0.001       # logistic regression `alpha`: close to 0 means almost no penalty
 MIN_CHANCE = 1e-4          # keeps the log-odds finite

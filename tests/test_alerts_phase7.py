@@ -1,4 +1,4 @@
-"""Phase 7 tests. All rain here is synthetic."""
+"""All rain here is synthetic."""
 import choose_alerts
 import numpy as np
 import pandas as pd
@@ -21,8 +21,6 @@ def calibration(episodes=(12, 12, 12), chance=(0.5, 0.5, 0.5)) -> pd.DataFrame:
     return pd.concat([*parts, now], ignore_index=True).assign(threshold_mm=64.5, model="a", evaluate=2006, state="Kerala", district="A")
 
 
-# ---- blocks ----
-
 def test_two_week_blocks_pair_weeks_inside_each_year():
     days = pd.Series(pd.to_datetime(["2006-06-01", "2006-06-05", "2006-06-12", "2006-06-19", "2006-06-26", "2007-06-01", "2007-06-04"]))
     assert sc.block_numbers(days, 2).tolist() == [0, 0, 1, 1, 2, 3, 3]
@@ -43,8 +41,6 @@ def test_the_wider_interval_decides():
     assert out["brier_verdict_wider"] == "no clear difference" and out["brier_changes"]
     assert out["ap_verdict_wider"] == "no clear difference" and not out["ap_changes"]
 
-
-# ---- alert levels ----
 
 def test_recency_weights_fall_by_the_factor_each_year():
     level = sc.add_alerts(calibration(), 0.1, 0.8)[1].iloc[0]
@@ -72,8 +68,6 @@ def test_the_evaluated_year_never_moves_the_level(factor):
     changed.loc[changed["role"] == "evaluate", ["chance", "imd"]] = [0.0, 0.0]
     pd.testing.assert_frame_equal(sc.add_alerts(rows, 0.2, factor)[1], sc.add_alerts(changed, 0.2, factor)[1])
 
-
-# ---- scoring rules ----
 
 def test_rule_scores_match_simple_sums():
     rows = make_rows().rename(columns={"model": "rule"})

@@ -54,7 +54,7 @@ def jobs_for(table: pd.DataFrame, splits: Sequence[Split], limits: Sequence[floa
 
 
 def decide(imd_high: float, imerg_low: float) -> bool:
-    """The owner's rule. Intervals are for (with the features) minus (without); below 0 is better."""
+    """The rule in docs/DECISIONS.md. Intervals are for (with the features) minus (without); below 0 is better."""
     return imd_high < 0 and not imerg_low > 0
 
 
@@ -97,7 +97,7 @@ def audit(table: pd.DataFrame, real: pd.DataFrame, base: pd.DataFrame, made: dic
 def main() -> None:
     if DECISION.exists():
         raise SystemExit(f"STOP: this comparison has already been run once: {DECISION}")
-    observed, _ = load_development_rows()  # every day: events and IMERG limits stay as in Phase 6
+    observed, _ = load_development_rows()  # every day: events and IMERG limits stay as in the borrowing runs
     table, dropped = join_features(observed, pd.read_parquet(FEATURES_FILE))
     print(f"Rows {len(table)} for both models; dropped {len(dropped)}, start dates {sorted(set(dropped['init_date'].dt.strftime('%Y-%m-%d')))}")
     splits, base = development_splits(), pd.read_parquet(BASELINES)

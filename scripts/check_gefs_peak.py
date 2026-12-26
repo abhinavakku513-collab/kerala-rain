@@ -2,7 +2,7 @@
 
 Forecast files only. No observed rain is read, so this is allowed for the locked years.
 
-    python scripts/check_gefs_peak.py            the 2011 value found in Phase 3 (927.3 mm)
+    python scripts/check_gefs_peak.py            the 2011 value of 927.3 mm
 """
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Check Phase 6 headline numbers by hand from the saved predictions. Uses none of the project's own code.
+"""Check the borrowing headline numbers by hand from the saved predictions. Uses none of the project's own code.
 
     python scripts/recompute_borrowing.py      (run score_borrowing.py first)
 """

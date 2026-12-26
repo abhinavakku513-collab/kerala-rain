@@ -2,7 +2,7 @@
 
 docs/TEST_LOCK_2021_2025.md fixes every choice here. Nothing is fitted on any year after 2015.
 Functions that put a forecast beside observed rain refuse 2020 and later unless `opened` is given.
-Only scripts/final_test_2021_2025.py may give it, after the owner's unlock.
+Only scripts/final_test_2021_2025.py may give it, after the unlock phrase.
 """
 from __future__ import annotations
 

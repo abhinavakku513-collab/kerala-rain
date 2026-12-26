@@ -18,7 +18,7 @@ from gefs_pilot import SIZES, TIMING, season_starts
 from kerala_rain.gefs import KNOWN_GAPS, download, problem_with
 from kerala_rain.observations import ROOT
 
-LEADS = (2, 3)  # approved by the owner on 2026-12-25
+LEADS = (2, 3)  # lead 3 gives the previous day's forecast for the same rain day
 STARTS = season_starts(LEADS)  # 40 starts at the season's edges supply only one lead
 LOG = ROOT / "reports" / "gefs_download_log.csv"
 NOTE_EVERY = 25

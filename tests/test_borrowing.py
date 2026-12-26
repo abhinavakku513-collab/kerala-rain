@@ -1,4 +1,4 @@
-"""Phase 6 tests. All rain here is synthetic."""
+"""All rain here is synthetic."""
 from dataclasses import replace
 
 import numpy as np
@@ -29,8 +29,6 @@ def run(table, kind=bl.FULL_LOGISTIC, trust=0.0, versions=None):
     versions = versions or [v for v in bo.VERSIONS if v.trust == trust]
     return bo.run_trust(table, SPLIT, 64.5, kind, SETTING[kind], versions)
 
-
-# ---- labels ----
 
 def test_labels_are_soft_only_when_the_records_disagree(table):
     label, _ = bo.training_labels(table, SPLIT, 64.5, 0.25)
@@ -71,8 +69,6 @@ def test_two_copies_fit_reaches_the_minimum_of_the_soft_loss():
     assert abs(gap.sum()) < 1e-4 and abs((gap * x["a"]).sum()) < 1e-4  # slope of the soft loss is zero there
 
 
-# ---- weights ----
-
 def test_kerala_weighs_1_a_twin_weighs_1_and_a_stranger_almost_0(table):
     twin = table[table["district"] == "A"].assign(state="Goa", district="Twin")
     far = table[table["district"] == "A"].assign(state="Goa", district="Far", elev_mean_m=9000.0, relief_m=9000.0, coast_km=900.0)
@@ -95,8 +91,6 @@ def test_weights_and_labels_ignore_later_years(table):
     np.testing.assert_array_equal(bo.training_labels(table, SPLIT, 64.5, 0.5)[0], bo.training_labels(later, SPLIT, 64.5, 0.5)[0])
     assert not np.array_equal(bo.training_weights(table, SPLIT, 1), bo.training_weights(spoil(table, [2000]), SPLIT, 1))
 
-
-# ---- whole versions ----
 
 @pytest.mark.parametrize("kind", bo.KINDS)
 def test_neither_gives_back_the_phase_5_model(table, kind):

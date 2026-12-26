@@ -1,4 +1,4 @@
-"""Scores for rare-event forecasts. Plain accuracy is banned: see the spec."""
+"""Scores for rare-event forecasts. No plain accuracy: always saying "no heavy rain" would score very well."""
 from __future__ import annotations
 
 import numpy as np

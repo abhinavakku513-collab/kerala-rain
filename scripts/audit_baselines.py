@@ -1,5 +1,5 @@
-"""Leakage audit of the baselines: items 2-8 and 10-12 of the leakage-audit skill.
-Items 1 and 9 are about the table itself: run scripts/audit_table.py for them.
+"""Leakage audit of the baselines: items 2-8 and 10-12 of the checklist.
+Items 1 and 9 are about the table itself, in scripts/audit_table.py.
 
     python scripts/audit_baselines.py      (run score_baselines.py first)
 """

@@ -311,6 +311,58 @@ I repeated the search on 26 December 2026, with the terms listed in `docs/SOURCE
 
 Every result number here is listed with its source in `reports/report_numbers.csv`. Most come from `reports/final/`. A separate script that shares no code with the project gives the same scores (`reports/final_recheck.csv`), and a second full run gave all 1,093,120 predictions exactly. The numbers in section 5 come from `reports/final_2021_2025/`. Separate code gives the same scores, intervals and verdicts (`reports/extra_test_recheck.csv`).
 
+## 11. How to run everything
+
+The install steps are in the [README](../README.md). The exact versions in `requirements-lock.txt` were installed on Windows with Python 3.14. On Linux, use `python3 -m venv .venv && source .venv/bin/activate`, then `pip install -e ".[dev]"`. If PowerShell blocks activation, run `Set-ExecutionPolicy -Scope Process RemoteSigned` first. `pytest` skips one test, because the dashboard has its own environment.
+
+### 11.1 A small data sample
+
+```powershell
+python scripts/get_boundaries.py
+python scripts/get_etopo.py
+python scripts/get_gefs.py --limit 3
+```
+
+This fetches the district borders, the terrain and 3 forecast dates, about 55 MB in all. The last command should end with `ok 3` and `not reached 2457`: it stopped early, as asked. It also rewrites `reports/gefs_download_log.csv`. Undo that with `git checkout -- reports/gefs_download_log.csv`.
+
+### 11.2 Repeating the 2010-2019 test
+
+This downloads about 41 GB of forecast rain and about 22 GB of moisture and wind fields, and keeps only the cropped region. IMERG needs a free Google Earth Engine account and `pip install -e ".[truth]"`.
+
+The last command works only from the version that was tested. So first run `git checkout final-test-2010-2019` and the one `git replace` command in [docs/COMMIT_MAP.md](../docs/COMMIT_MAP.md). Then run, in this order:
+
+```powershell
+python scripts/get_imd.py
+python scripts/get_boundaries.py
+python scripts/check_imd.py
+python scripts/get_etopo.py
+python scripts/get_imerg.py
+python scripts/add_imerg.py
+python scripts/get_gefs.py
+python scripts/check_gefs.py
+python scripts/build_table.py
+python scripts/get_extra.py
+python scripts/build_extra.py
+python scripts/get_extra.py --test-years
+python scripts/build_extra.py --test-years
+python scripts/final_test.py --unlock "unlock the test" --into reports/rerun
+```
+
+The saved results are not changed: the rerun goes into a new folder. On a fresh copy it ends with a missing-file message for `raw_predictions.parquet`, after the tables are saved. Compare `reports/rerun` with `reports/final`. On the original computer every prediction matched. I have not tried the full download from zero on a second computer.
+
+The 2021-2025 test is not part of these steps, because its script runs only once. `python scripts/recompute_final_2021_2025.py` checks its scores with separate code, but needs the saved predictions, which are not in this repository.
+
+### 11.3 Dashboard
+
+The dashboard needs `reports/final/predictions.parquet`, which is not in this repository. On a fresh copy, do 11.2 first and copy `predictions.parquet` from `reports/rerun` into `reports/final`.
+
+```powershell
+py -m venv .venv-app
+.venv-app\Scripts\python -m pip install -r requirements-app.txt
+.venv-app\Scripts\python -m pip install -e . --no-deps
+.venv-app\Scripts\python -m streamlit run app/dashboard.py
+```
+
 ## References
 
 Checked on 26 December 2026. "Record" means the publisher's page blocked my check, so title, authors and year were confirmed from the publisher's DOI record at Crossref. I read abstracts and project pages, not every full paper.

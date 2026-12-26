@@ -65,8 +65,6 @@ def pretend_run(models, history, folder, **world):
     return ft.run_test(models, history, seasons, features, daily, HOME, LAND, folder / "results", folder / "private", world.get("gaps", ()))
 
 
-# ---- the lock ----
-
 def test_everything_ready_is_the_only_way_in():
     assert ft.reasons_to_refuse(**READY) == []
 
@@ -132,8 +130,6 @@ def test_script_and_lock_file_hold_the_same_frozen_values():
     assert ft.frozen_values_match(lock) and not ft.frozen_values_match(lock.replace("0.298479", "0.3"))
 
 
-# ---- the frozen models ----
-
 def test_frozen_models_refuse_other_training_years(history):
     for rows in (history[history["year"] < 2015], pd.concat([history, history[history["year"] == 2015].assign(year=2016)])):
         with pytest.raises(ValueError, match="2000-2015 only"):
@@ -158,8 +154,6 @@ def test_new_rain_changes_scores_but_never_predictions_or_limits(models, history
     pd.testing.assert_series_equal(*limits)
 
 
-# ---- dates and gaps ----
-
 def test_date_check_passes_only_when_the_days_line_up(models, history, tmp_path, monkeypatch):
     assert pretend_run(models, history, tmp_path / "good")["verdicts"].shape[0] == 8
     monkeypatch.setattr(fr, "score_everything", lambda *a: pytest.fail("scored although the dates are wrong"))
@@ -180,8 +174,6 @@ def test_a_recorded_gap_leaves_every_model_and_an_unrecorded_one_stops(models, h
     with pytest.raises(ValueError, match="without a recorded gap"):
         pretend_run(models, history, tmp_path / "b", missing=holes)
 
-
-# ---- verdicts ----
 
 @pytest.mark.parametrize(("measured", "low", "episodes", "want"), [
     (0.10, 0.05, 10, "met"), (0.1001, 0.10, 10, "above target, not clearly"), (0.2, 0.1001, 10, "clearly missed"), (0.0, 0.0, 9, "not enough evidence"), (np.nan, np.nan, 0, "not enough evidence")])
@@ -207,8 +199,6 @@ def test_difference_is_always_main_minus_reference():
     assert fr.against_reference(pair | {"model_a": fr.MAIN_MODEL, "model_b": "climatology"}) == {"reference": "climatology", "brier_difference": 1.0, "low": 0.5, "high": 2.0}
     assert fr.against_reference(pair | {"model_a": "climatology", "model_b": fr.MAIN_MODEL}) == {"reference": "climatology", "brier_difference": -1.0, "low": -2.0, "high": -0.5}
 
-
-# ---- a whole pretend run ----
 
 def test_pretend_run_gives_every_planned_table_and_hand_counted_numbers(models, history, tmp_path):
     tables = pretend_run(models, history, tmp_path)
@@ -240,8 +230,6 @@ def test_case_study_shows_the_days_around_30_july_2024():
     assert (out["target_label"].min(), out["target_label"].max(), len(out)) == (pd.Timestamp("2024-07-27"), pd.Timestamp("2024-08-02"), 7)
     assert (out[fr.STRONG] <= out[fr.SIGNAL]).all()
 
-
-# ---- input shift ----
 
 def test_forecast_only_features_equal_those_of_the_table():
     seasons, features, daily = new_world()

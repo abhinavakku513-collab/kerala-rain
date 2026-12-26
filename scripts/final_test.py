@@ -1,7 +1,7 @@
 """The one final test, 2010-2019, exactly as docs/TEST_LOCK.md plans it. By default it only rehearses on 2006-2009.
 
     python scripts/final_test.py                                      rehearsal on 2006-2009; must give the saved results again
-    python scripts/final_test.py --unlock "unlock the test"           the real test, once (Phase 8, started by the owner)
+    python scripts/final_test.py --unlock "unlock the test"           the real test, once
     python scripts/final_test.py --unlock "unlock the test" --into D  reproducibility check: same run into folder D, compared with the first
 
 This is the only script allowed to unlock 2010-2019.
@@ -167,8 +167,8 @@ def fit_version(job: tuple) -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def choose_settings(kerala: pd.DataFrame, splits: Sequence[Split], unlocked: bool) -> tuple[dict[tuple[int, float], str], pd.DataFrame]:
-    """The LightGBM setting of each split and limit, by the Phase 5 rule: Kerala alone, no extra fields, and every date
-    with a rain forecast, also a date that only lacks an extra field. Phases 6 and 7 chose it this way too."""
+    """The LightGBM setting of each split and limit, by the rule used in development: Kerala alone, no extra fields, and every date
+    with a rain forecast, also a date that only lacks an extra field."""
     done = in_parallel(fit_baseline, [(kerala, s, mm, LIGHTGBM, unlocked) for s in sorted(splits, key=lambda s: -s.evaluate) for mm in LIMITS])
     chosen = {(log["evaluate"], log["threshold_mm"]): log["setting"] for _, log, _ in done}
     if not all(chosen.values()):
@@ -325,7 +325,7 @@ def rehearse_checks(predictions: pd.DataFrame, tables: dict[str, pd.DataFrame], 
     clear = predictions[~predictions["evaluate"].isin([s.evaluate for s in touched]) & predictions["model"].isin(old["model"].unique())]
     add("baselines and tau 1, splits that never trained on the gap date", clear, old)
     picked = tables["settings"].query("chosen").set_index(["evaluate", "threshold_mm"])["setting"].sort_index()
-    again, _ = fit_all(observed, None, picked.to_dict(), touched, False)  # the date put back, as in Phases 5 and 6
+    again, _ = fit_all(observed, None, picked.to_dict(), touched, False)  # the date put back, as in the saved development results
     add("baselines and tau 1, other splits, with the gap date put back", again[again["model"].isin(old["model"].unique())], old)
     one = predictions[predictions["model"] == BORROW_550].assign(model=BORROW)
     add("tau 1 with and without the 550 mm value (identical before 2011)", one, predictions[predictions["model"] == BORROW])

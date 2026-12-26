@@ -1,4 +1,4 @@
-"""Phase 6: agreement-aware labels (switch A) and safe borrowing (switch B). SPEC section 6.
+"""Agreement-aware labels (switch A) and safe borrowing (switch B). SPEC section 6.
 
 Every version shares the same rows, inputs and settings. Only the training labels and the
 training weights differ. Borrowing by similarity is published work (Hamill and others;

@@ -1,9 +1,9 @@
-"""Added after seeing the Phase 5 results: is LightGBM's lead from the model or from its extra inputs?
+"""Added after seeing the baseline results: is LightGBM's lead from the model or from its extra inputs?
 
     python scripts/check_full_logistic.py      (run run_baselines.py and score_baselines.py first)
 
 Fits logistic regression with LightGBM's inputs on the 2006-2009 splits, then scores it beside the
-saved climatology, corrected forecast and LightGBM predictions. The Phase 5 files are not changed.
+saved climatology, corrected forecast and LightGBM predictions. Those files are not changed.
 corrected -> full logistic changes only the inputs; full logistic -> LightGBM changes only the model.
 """
 from __future__ import annotations

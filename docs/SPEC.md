@@ -1,4 +1,4 @@
-# Project specification (version 2)
+# Project specification
 
 ## 1. Problem statement
 
@@ -19,7 +19,7 @@
 
 | Data | Role | Details |
 |---|---|---|
-| IMD gridded rainfall | Correct answers | 0.25 degree, daily, 1901 onwards. We use 2000-2019 |
+| IMD gridded rainfall | Correct answers | 0.25 degree, daily, 1901 onwards. I use 2000-2019 |
 | NASA GPM IMERG V07 Final | Second, mostly satellite-based record | Half-hourly, 0.1 degree. Summed to IMD's 08:30 IST day, then averaged to the 0.25 degree cells |
 | NOAA GEFSv12 reforecast | Input forecasts | 2000-2019, one start a day at 00 UTC, 0.25 degree to day 10. Use 5 members: c00, p01-p04 |
 | DataMeet Census 2011 districts | Boundaries | Shapefile in EPSG:4326, 641 districts |
@@ -29,13 +29,13 @@ Links, licences and what was checked are in `SOURCES.md`.
 
 **Known source gap.** NOAA has no 1-10 day rain file for start 2006-09-15, member p01. That whole start date is dropped, because every ensemble feature and the raw forecast are defined on 5 members. Rain day 17 Sep 2006 has no lead 2 forecast, so it is left out of modelling and scoring. Rain day 18 Sep 2006 has lead 2 but no lead 3, so it is left out of every comparison that uses lead 3, for all methods alike. Observed rain is kept for both days. Every results table must state these exclusions.
 
-**Estimated forecast download:** about 25 GB of traffic for the main task. Basis: 2,440 start dates for June-September rain days x 5 members x 6 messages x about 0.34 MB (a 27 MB file holding about 80 messages). Only the cropped region is kept, so the stored result should be far smaller. Adding the previous day's forecast (lead 3) roughly doubles it, so Phase 2 decides whether that is worthwhile.
+**Estimated forecast download:** about 25 GB of traffic for the main task. Basis: 2,440 start dates for June-September rain days x 5 members x 6 messages x about 0.34 MB (a 27 MB file holding about 80 messages). Only the cropped region is kept, so the stored result should be far smaller. Adding the previous day's forecast (lead 3) roughly doubles it, so the pilot download decides whether that is worthwhile.
 
 ## 4. Exact definitions
 
 **Rain day.** The IMD value for date D covers 08:30 IST on D-1 to 08:30 IST on D. In UTC that is 03:00 to 03:00.
 
-**Main task (lead 2).** The forecast starts at 00 UTC (05:30 IST) on day I. We predict rain from 08:30 IST on I+1 to 08:30 IST on I+2. This is forecast hours 27 to 51 and IMD label I+2.
+**Main task (lead 2).** The forecast starts at 00 UTC (05:30 IST) on day I. The forecast is for rain from 08:30 IST on I+1 to 08:30 IST on I+2. This is forecast hours 27 to 51 and IMD label I+2.
 
 | Forecast start (00 UTC) | Forecast hours | Rain window (IST) | IMD label |
 |---|---|---|---|
@@ -70,7 +70,7 @@ No fair IMERG limit exists if IMD has no training event, if the limit would be 0
 
 For each threshold, count Kerala episodes in every 3-year calibration window used later (2003-2005 up to 2016-2018).
 
-- A 10% miss-rate target needs at least 9 episodes in a calibration window by the maths. We require **10**, to match our rule that fewer than 10 is never called reliable.
+- A 10% miss-rate target needs at least 9 episodes in a calibration window by the maths. I require **10**, to match my rule that fewer than 10 is never called reliable.
 - **Main threshold:** the highest one with at least 10 episodes in every window.
 - Other targets need more: 19 episodes for 5%. Where a window has fewer, show "not enough evidence" instead of a result.
 - Other thresholds are still reported, marked as limited evidence.
@@ -79,7 +79,7 @@ For each threshold, count Kerala episodes in every 3-year calibration window use
 
 **Outcome (approved 2026-12-25): PASS.** Main threshold 64.5 mm, episode gap 2 days, with at least 29 episodes in every window (`reports/gate_a.csv`).
 
-**What may be read from the test years.** Before Phase 8, observed rainfall from 2010-2019 may be used only for data checks, date checks and this Gate A count, because none of these involve a model.
+**What may be read from the test years.** Before the final test, observed rainfall from 2010-2019 may be used only for data checks, date checks and this Gate A count, because none of these involve a model.
 
 ## 6. Method
 
@@ -88,20 +88,20 @@ For each threshold, count Kerala episodes in every 3-year calibration window use
 | Stage | Years evaluated | Use |
 |---|---|---|
 | Development | 2006-2009 | Choose features, models and settings |
-| Final test | 2010-2019 | Run once, in Phase 8 |
+| Final test | 2010-2019 | Run once |
 
 The alert levels for 2010-2012 are set using some of 2007-2009, years that also guided model choices. That is not test leakage, but it could make those alert levels optimistic. So the final report also shows alert results for 2013-2019 alone.
 
 Example: for 2018, train on 2000-2014, calibrate on 2015-2017, test on 2018.
 
-**Baselines (build these first)**
+**Baselines**
 1. **Climatology:** each district's usual event rate for that time of year, from training years.
 2. **Raw forecast:** share of the 5 members at or above the threshold.
 3. **Corrected forecast:** logistic regression on the ensemble mean and spread, Kerala only.
 4. **Weather-science standard:** simplified censored shifted gamma regression (`csgd.py`), Kerala only.
 5. **Standard ML:** LightGBM, Kerala only.
 
-**Your method: agreement-aware learning with safe borrowing**
+**My method: agreement-aware learning with safe borrowing**
 
 It has two switches, tested separately and together.
 
@@ -117,7 +117,7 @@ It has two switches, tested separately and together.
 7. Correct the probabilities with logistic calibration fitted on **year-by-year held-out predictions within the training years**. Never use the three alert-calibration years for this.
 8. **Last of all**, put the calibrated probabilities in order: chance of 115.6 mm <= chance of 64.5 mm. Doing this before calibration could undo it.
 
-**The comparison that proves it:** neither switch, A only, B only, and both. Also compare borrowing with all districts weighted equally. Same rows, model type, features and settings.
+**The main comparison:** neither switch, A only, B only, and both. Also compare borrowing with all districts weighted equally. Same rows, model type, features and settings.
 
 If `trust = 0` or no borrowing wins on development years, use that. A simpler winner is a valid result.
 
@@ -125,7 +125,7 @@ If `trust = 0` or no borrowing wins on development years, use that. A simpler wi
 - Forecast rain in the district: mean, maximum, minimum and spread across members, and members at or above each threshold
 - Forecast rain in a box just west of the district (upwind in the south-west monsoon)
 - Neighbourhood: highest forecast rain within about 0.5 degrees of the district, since storms are often forecast slightly out of place
-- Previous day's forecast for the same rain day, as a separate group, if Phase 2 supports it
+- Previous day's forecast for the same rain day, as a separate group, if the pilot supports it
 - Terrain descriptions and time of year
 - Observed rain over the previous 3 and 7 days, ending at label I-1
 - One planned extra comparison: precipitable water (`pwat_eatm`), CAPE (`cape_sfc`) and low-level wind (`ugrd_pres`)
@@ -143,9 +143,9 @@ If `trust = 0` or no borrowing wins on development years, use that. A simpler wi
 | Would acting on it help? | Relative value for cost-loss ratios from 0.01 to 0.5, with no invented Kerala costs |
 | Is the difference real? | 95% intervals from resampling whole weeks across all districts together, and again with 2-week blocks |
 
-**Limit of weekly resampling.** An episode can cross a week boundary or last longer than a week, so weekly resampling can split one episode and make intervals too narrow. Phase 7 must therefore also show intervals from 2-week blocks.
+**Limit of weekly resampling.** An episode can cross a week boundary or last longer than a week, so weekly resampling can split one episode and make intervals too narrow. The alert results therefore also show intervals from 2-week blocks.
 
-**Success** means finishing with an honest answer to all four questions. It does not require your method to win.
+**Success** means finishing with an honest answer to all four questions. It does not require my method to win.
 
 Never report accuracy. Never report a score without the number of events and episodes behind it.
 
@@ -166,15 +166,13 @@ Never report accuracy. Never report a score without the number of events and epi
 - Verification of heavy-rain forecasts over India that also tests how far the conclusions depend on the choice of record (arXiv:2612.10419, 2026)
 - The choice of record can change model rankings, shown for climate models (Kotlarski and others, 2017)
 
-**Your contribution, in safe wording**
+**What this project adds**
 
 > A multi-season test of whether heavy-rain probabilities and alerts for Kerala's districts still hold when the rainfall records disagree, with a method that trains more cautiously on disputed days and borrows from similar districts only when that helps.
 
 **One line:** "I tested whether heavy-rain alerts can be trusted when even the rainfall records disagree."
 
-Say "I did not find an existing project combining these" only if you have repeated the search yourself. Do not say "first" or "never done before".
-
-**Search repeated on 26 December 2026.** No project combining these was found. The first two added items come close, so always name them when asked "Is this new?".
+**Search repeated on 26 December 2026.** I did not find an existing project combining these. The first two added items come close, so I do not call this work new or the first of its kind.
 
 ## 9. Known limits
 
@@ -184,7 +182,7 @@ Say "I did not find an existing project combining these" only if you have repeat
 - Five ensemble members give a coarse picture of uncertainty.
 - A cell can belong to two districts, so neighbouring districts share data.
 - Census 2011 boundaries are used throughout.
-- Reforecasts end in 2019. The 2024 Wayanad disaster is **not** in the main data. Phase 11 covers it as an optional extra.
+- Reforecasts end in 2019. The 2024 Wayanad disaster is **not** in the main data. The extra test on 2021-2025 covers it as one case.
 
 ## 10. Final deliverables
 
@@ -192,4 +190,3 @@ Say "I did not find an existing project combining these" only if you have repeat
 2. Results table and charts for the locked test
 3. Dashboard replaying August 2018 and August 2019, showing forecast chance, alert and what happened
 4. README and a short technical report, including failures
-5. Resume lines filled in from real results only

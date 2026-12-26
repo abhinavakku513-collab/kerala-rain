@@ -2,7 +2,7 @@
 
     python scripts/final_test_2021_2025.py                    rehearsal: the saved results must come back. Reads nothing after 2019
     python scripts/final_test_2021_2025.py --input-shift      after the download: operational forecasts beside the reforecast. No observed rain
-    python scripts/final_test_2021_2025.py --unlock "PHRASE"  the real test, once, started by the owner. The phrase is in the lock file
+    python scripts/final_test_2021_2025.py --unlock "PHRASE"  the real test, once. The phrase is in the lock file
 
 It refuses the real test unless the lock file is final and committed, the code is the locked code, and every input is there.
 """
@@ -317,7 +317,7 @@ def rehearse_strong() -> dict:
 
 
 def rehearse_dates(cells: pd.DataFrame) -> dict:
-    """The date check on 2006-2009 must give the shift test of Phase 3 again."""
+    """The date check on 2006-2009 must give the saved shift test again."""
     years = [y for y in DEV_YEARS if y >= 2006]
     daily = pd.read_parquet(ROOT / "data" / "interim" / "district_daily_both.parquet", filters=[("state", "==", "Kerala")])
     made = fr.date_check([load_year_file(y) for y in years], daily[daily["imd_label"].dt.year.isin(DEV_YEARS)], cells)

@@ -1,4 +1,4 @@
-"""Score the Phase 6 versions for 2006-2009 against IMD and IMERG separately. Fits nothing.
+"""Score the borrowing and soft-label versions for 2006-2009 against IMD and IMERG separately. Fits nothing.
 
     python scripts/score_borrowing.py      (run run_borrowing.py first)
 

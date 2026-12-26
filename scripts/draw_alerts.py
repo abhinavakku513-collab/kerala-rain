@@ -1,4 +1,4 @@
-"""Phase 7 charts from the saved tables. Fits and scores nothing.
+"""Alert charts from the saved tables. Fits and scores nothing.
 
     python scripts/draw_alerts.py      (run choose_alerts.py first)
 """

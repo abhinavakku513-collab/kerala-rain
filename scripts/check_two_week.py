@@ -1,6 +1,6 @@
-"""Phases 5 and 6 again with 1-week and 2-week blocks side by side: does any conclusion change? Fits nothing.
+"""The baseline and borrowing comparisons again with 1-week and 2-week blocks side by side: does any conclusion change? Fits nothing.
 
-    python scripts/check_two_week.py      (needs the saved predictions of Phases 5 and 6)
+    python scripts/check_two_week.py      (needs the saved predictions of both)
 
 If a verdict changes, the wider of the two intervals decides.
 """

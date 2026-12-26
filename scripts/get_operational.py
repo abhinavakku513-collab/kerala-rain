@@ -2,7 +2,7 @@
 
     python scripts/get_operational.py             download; Ctrl+C stops it, the same command resumes it
     python scripts/get_operational.py --progress  how far it is; safe in a second window while it runs
-    python scripts/get_operational.py --sample    only the 3 approved sample dates
+    python scripts/get_operational.py --sample    only the 3 sample dates
 
 Good files are kept, damaged ones are fetched again. If the connection drops, it waits and carries on.
 Dates that failed are tried again at the end, then anything still missing is listed.

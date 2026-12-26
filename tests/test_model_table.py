@@ -1,4 +1,4 @@
-"""Phase 4 tests. All rain and terrain here is synthetic."""
+"""All rain and terrain here is synthetic."""
 from datetime import date
 
 import geopandas as gpd
@@ -56,8 +56,6 @@ def one(table, district, label):
     return table[(table["district"] == district) & (table["target_label"] == label)].iloc[0]
 
 
-# ---- shape, dates and gaps ----
-
 def test_one_row_per_start_and_district_with_the_right_dates():
     table, dropped = build()
     assert len(table) == 122 * 3 and dropped.empty and tuple(table.columns) == mt.COLUMNS
@@ -84,8 +82,6 @@ def test_missing_observed_rain_is_refused():
     with pytest.raises(ValueError, match="out of order"):
         build(whole[whole["imd_label"] != pd.Timestamp("2001-06-20")])
 
-
-# ---- no future information ----
 
 def test_features_ignore_rain_from_the_start_date_onwards():
     """Change every observed value from label init onwards: no feature of that row may move."""
@@ -121,8 +117,6 @@ def test_dictionary_lists_exactly_the_columns():
     assert sorted(listed) == sorted([*mt.COLUMNS, *EXTRA_FEATURES])  # the last three live in extra_features.parquet
 
 
-# ---- forecast features ----
-
 def test_masks_cover_the_right_cells():
     masks = mt.district_masks(CELLS[CELLS["district"] == "A"], LATS, LONS)
     upwind = {(float(LATS[i]), float(LONS[j])) for i, j in np.argwhere(masks["upwind"])}
@@ -152,8 +146,6 @@ def test_forecast_features_by_hand():
         "members_115": 2, "members_204": 1, "upwind_mm": 8, "nearby_mean_mm": (30 + 300 + 115.6 + 64.5 + 204.5) / 5, "nearby_max_mm": 300})
 
 
-# ---- terrain ----
-
 def test_terrain_uses_land_points_only():
     lat, lon = np.arange(0.5, 10), np.arange(0.5, 10)
     height = np.tile([-50.0, -50, 0, 10, 20, 30, 40, 50, 60, 70], (10, 1))
@@ -181,8 +173,6 @@ def test_terrain_reply_is_read_and_a_short_one_refused():
             read_dods(bad)
     assert "%5B5700:1:6659%5D%5B14940:1:15779%5D" in request_url()
 
-
-# ---- values learned inside a split ----
 
 SPLIT = Split((2000, 2001, 2002), (2003, 2004, 2005), 2006)
 

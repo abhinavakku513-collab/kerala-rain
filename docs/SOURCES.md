@@ -23,7 +23,7 @@ Checked on 25 December 2026. "Read" means the page or file itself was opened. "E
 
 Do not upload raw IMD data to GitHub. Share the download script instead.
 
-## Added in version 2
+## Second record and method
 
 | Source | How it is used | Check |
 |---|---|---|
@@ -54,18 +54,18 @@ Do not upload raw IMD data to GitHub. Share the download script instead.
 | [GEFSv12 monsoon skill, 2022](https://journals.ametsoc.org/view/journals/wefo/37/7/WAF-D-21-0184.1.xml) | Same reforecast data, evaluated over India | Excerpt |
 | [WeatherEx Kerala evaluation, arXiv:2608.08563](https://arxiv.org/abs/2608.08563) | Recent Kerala system; one event; no probabilities reported | Read through a page summary |
 
-## Not confirmed: check these yourself
+## Open questions
 
-1. **No real rainfall or forecast file was opened** while planning this project. Phases 1 and 2 do that.
-2. Resolved in Phase 2: the `.idx` text is what `parse_idx` expects, for example `10:4029382:d=2005070100:APCP:surface:24-30 hour acc fcst:ENS=low-res ctl`. Real lines are now in `tests/test_gefs.py`.
+1. **No real rainfall or forecast file was opened** while planning this project. The download checks came later.
+2. Resolved in the pilot download: the `.idx` text is what `parse_idx` expects, for example `10:4029382:d=2005070100:APCP:surface:24-30 hour acc fcst:ENS=low-res ctl`. Real lines are now in `tests/test_gefs.py`.
 3. How long after 00 UTC a GEFS run becomes available. Needed before claiming a real notice time.
-4. Resolved in Phase 2: lead 2 needs about 22 GB, close to the 25 GB estimate; leads 2 and 3 need about 41 GB (`reports/gefs_projection.csv`).
+4. Resolved in the pilot download: lead 2 needs about 22 GB, close to the 25 GB estimate; leads 2 and 3 need about 41 GB (`reports/gefs_projection.csv`).
 5. Whether enough extreme episodes exist (Gate A).
-6. Resolved in Phase 1B: IMERG covers all of 2000. The catalogue page still gives two different start dates.
+6. Resolved when IMERG was added: IMERG covers all of 2000. The catalogue page still gives two different start dates.
 7. Whether CSGD, extra members or moisture inputs help here. They are tests, not promises.
-8. That nobody has published this exact combination. Repeat the search before making any novelty claim.
+8. That nobody has published this exact combination. See the repeat search below.
 
-## Phase 10 checks, 26 December 2026
+## Reference checks, 26 December 2026
 
 **References in `reports/REPORT.md`.** Every link was requested. Title, authors and year come from the page itself, or, where the publisher blocks automated visits, from its DOI record at Crossref (marked "record" in the report). Abstracts and project pages were read, not every full paper.
 

@@ -49,8 +49,6 @@ def dataset(init, value=None) -> xr.Dataset:
                       attrs={"init_date": f"{init:%Y-%m-%d}", "forecast_hour": 39, "seconds": 1.0})
 
 
-# ---- index and messages ----
-
 def test_the_hour_39_line_is_found_with_its_bytes():
     got = ex.find_message(IDX, "pwat_mm")
     assert (got.start, got.end) == (5514833, 5959999)
@@ -84,8 +82,6 @@ def test_only_the_approved_fields_and_years_are_fetched():
     assert {d.year for d in WANTED} == set(range(2000, 2010)) and len(WANTED) == len(set(WANTED)) == 1219
     assert date(2006, 9, 15) not in WANTED
 
-
-# ---- files ----
 
 def test_interrupted_download_resumes_and_damage_is_replaced(tmp_path):
     days, asked = [date(2005, 7, d) for d in (1, 2, 3)], []
@@ -139,8 +135,6 @@ def test_recorded_gap_is_skipped_openly_and_a_new_one_is_not(tmp_path):
     log = ex.download_extra([gap, INIT], tmp_path, fetch)
     assert log["status"].tolist() == ["source gap", "missing"] and "p03" in log["reason"][0] and asked == [INIT]
 
-
-# ---- features and comparison ----
 
 def test_only_a_recorded_gap_may_leave_the_comparison():
     keys = pd.DataFrame({"init_date": pd.to_datetime(["2004-09-25", "2004-09-26"]), "state": "Kerala", "district": "A"})

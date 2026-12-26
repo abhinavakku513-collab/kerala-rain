@@ -1,4 +1,4 @@
-"""Leakage audit of the Phase 6 method, on the 2006-2009 splits at 64.5 mm.
+"""Leakage audit of soft labels and borrowing, on the 2006-2009 splits at 64.5 mm.
 
     python scripts/audit_borrowing.py            leakage checks (run score_borrowing.py first)
     python scripts/audit_borrowing.py --550      confirm the runs with and without the 550 mm value are identical

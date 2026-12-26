@@ -51,8 +51,6 @@ def archive(monkeypatch):
     return asked
 
 
-# ---- addresses, index and wind ----
-
 def test_addresses_are_the_real_ones():
     start = "https://noaa-gefs-pds.s3.amazonaws.com/gefs.20220701/00/atmos/"
     assert op.url_for(INIT, "c00", (48, 54)) == start + "pgrb2sp25/gec00.t00z.pgrb2s.0p25.f054"
@@ -91,8 +89,6 @@ def test_only_the_approved_years_are_fetched():
             op.fetch_operational(date(year, 7, 1))
 
 
-# ---- one start date ----
-
 def test_every_message_lands_in_its_own_place_and_later_steps_can_read_it(archive, tmp_path):
     log = op.download_operational([INIT], tmp_path)
     data = op.load_operational(INIT, tmp_path)
@@ -112,8 +108,6 @@ def test_absent_index_line_fails_the_whole_date_and_leaves_no_file(archive, tmp_
     log = op.download_operational([INIT], tmp_path)
     assert log["status"].tolist() == ["failed"] and "cape_jkg" in log["reason"][0] and not list(tmp_path.iterdir())
 
-
-# ---- resuming, retrying and listing ----
 
 DAYS = [date(2022, 7, d) for d in (1, 2, 3)]
 

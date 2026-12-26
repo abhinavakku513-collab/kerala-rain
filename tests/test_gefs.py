@@ -1,4 +1,4 @@
-"""Phase 2 tests. All rain here is synthetic; only the index lines are real."""
+"""All rain here is synthetic; only the index lines are real."""
 from datetime import date
 
 import eccodes as ec
@@ -35,8 +35,6 @@ def test_real_index_lines_are_read():
     with pytest.raises(ValueError, match="unrecognised"):
         gefs_index.parse_idx(REAL_IDX.replace("0-3 hour acc", "3 hour"))
 
-
-# ---- fetching ----
 
 class Reply:
     def __init__(self, status, body=b"", promised=None):
@@ -98,8 +96,6 @@ def test_wrong_replies_are_refused_at_once(waits, reply, error):
     assert session.calls == 1 and waits == []
 
 
-# ---- decoding ----
-
 def _grib(field, **changes):
     """A message laid out like the real ones."""
     h = ec.codes_grib_new_from_samples("regular_ll_sfc_grib2")
@@ -160,8 +156,6 @@ def test_grid_that_does_not_match_imd_is_refused(monkeypatch):
     with pytest.raises(ValueError, match="do not match"):
         gefs.crop(np.zeros((721, 1440)))
 
-
-# ---- files, resuming and damage ----
 
 def _dataset(init, leads):
     buckets, where = gefs.buckets_for(leads), ("member", "bucket")
@@ -243,8 +237,6 @@ def test_missing_and_failed_dates_are_logged_and_leave_no_file(tmp_path):
     assert [p.name for p in tmp_path.iterdir()] == ["gefs_20050703.nc"]
 
 
-# ---- rain days ----
-
 def test_neighbouring_leads_share_a_bucket():
     assert len(gefs.buckets_for((2,))) == 6 and len(gefs.buckets_for((2, 3))) == 11
 
@@ -271,8 +263,6 @@ def test_daily_rain_allows_one_storage_step_and_no_more():
     with pytest.raises(ValueError, match="smaller than the 3-hour"):
         gefs.daily_rain(data, 2)
 
-
-# ---- Gate B script ----
 
 def _forecast(days, leads=(2, 3)):
     rows = [{"state": "Kerala", "district": "A", "target_label": d, "lead": k, "member": m,
@@ -323,8 +313,6 @@ def test_season_starts_include_late_may_and_share_dates():
     assert len(together) == 2460 and together[0] == (date(2000, 5, 29), (3,))
     assert sum(use == (2, 3) for _, use in together) == 2420
 
-
-# ---- full download and yearly files ----
 
 def _consistent(init):
     """Buckets summed from hourly rain, so each 6-hour bucket contains its 3-hour one."""

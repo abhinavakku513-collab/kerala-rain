@@ -1,6 +1,6 @@
 """Added after the final test: choose how to set "Strong signal", on 2006-2009 only, by the rule in docs/DECISIONS.md.
 
-    python scripts/choose_strong_signal.py      (needs the saved Phase 5 and 6 predictions)
+    python scripts/choose_strong_signal.py      (needs run_baselines.py and run_extra.py first)
 
 Fits no weather model and never reads 2010-2019. These are project signals, not IMD warnings.
 """

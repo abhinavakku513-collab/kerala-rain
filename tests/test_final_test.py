@@ -21,8 +21,6 @@ def table() -> pd.DataFrame:
     return made
 
 
-# ---- the lock ----
-
 def test_everything_ready_is_the_only_way_in():
     assert ft.reasons_to_refuse(**READY) == []
 
@@ -48,8 +46,6 @@ def test_shared_code_refuses_test_years_unless_told():
     refuse_locked([2000, 2009])
     refuse_locked([2010], unlocked=True)
 
-
-# ---- the plan ----
 
 def test_scopes_cover_what_the_lock_file_asks():
     years = pd.DataFrame({"evaluate": range(2010, 2020)})
@@ -90,8 +86,6 @@ def test_later_years_never_change_a_final_prediction(table, monkeypatch):
     pd.testing.assert_series_equal(made[0][1]["chance"], made[1][1]["chance"])
     assert set(made[0][1]["model"]) == {bl.CLIMATOLOGY, bl.RAW, bl.CORRECTED, bl.CSGD, ft.NEITHER, ft.MINE, ft.BORROW, ft.BORROW_550}
 
-
-# ---- the rehearsal notices a difference ----
 
 def test_same_table_notices_a_wrong_number_a_gap_and_a_lost_row():
     saved = pd.DataFrame({"k": [1, 2], "v": [0.5, np.nan]})

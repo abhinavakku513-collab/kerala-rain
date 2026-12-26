@@ -1,8 +1,8 @@
-"""Phase 6: fit every version of the method on the 2006-2009 splits and save the predictions.
+"""Fit every version of soft labels and borrowing on the 2006-2009 splits and save the predictions.
 
     python scripts/run_borrowing.py      (run run_baselines.py and check_full_logistic.py first)
 
-Each split uses the setting Phase 5 chose for Kerala alone. Nothing here reads 2010-2019.
+Each split uses the setting already chosen for Kerala alone. Nothing here reads 2010-2019.
 """
 from __future__ import annotations
 

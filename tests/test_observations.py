@@ -1,4 +1,4 @@
-"""Phase 1 tests. All rain here is synthetic and lives only in this folder."""
+"""All rain here is synthetic."""
 import numpy as np
 import pandas as pd
 import pytest

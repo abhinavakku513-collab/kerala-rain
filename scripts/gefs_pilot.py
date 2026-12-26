@@ -1,4 +1,4 @@
-"""Phase 2 pilot: GEFS starts from 1 July to 31 August, 2005 and 2008, leads 1 to 3.
+"""Pilot download: GEFS starts from 1 July to 31 August, 2005 and 2008, leads 1 to 3.
 
     python scripts/gefs_pilot.py            download; stop with Ctrl+C and rerun to resume
     python scripts/gefs_pilot.py --timing   3 dates, lead 2 alone and leads 2 and 3, not kept
