@@ -14,3 +14,9 @@ data/interim/*
 .env
 reports/final/predictions.parquet
 reports/final/raw_predictions.parquet
+# private notes, kept on my computer only
+CLAUDE.md
+.claude/
+docs/PROMPTS.md
+docs/INTERVIEW.md
+docs/GAPS.md

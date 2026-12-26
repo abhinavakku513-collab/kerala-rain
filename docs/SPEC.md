@@ -1,7 +1,5 @@
 # Project specification (version 2)
 
-Why it changed: see `GAPS.md`.
-
 ## 1. Problem statement
 
 > Rain forecasts can miss how heavy Kerala's wettest days will be, and a single rainfall number does not show how likely a dangerous day is. The rainfall records used to judge forecasts also disagree about which days had heavy rain. Can we build district-level probabilities and alerts for heavy rain (gridded rainfall of at least 64.5 mm in a day) that stay trustworthy when the records disagree?
@@ -81,7 +79,7 @@ For each threshold, count Kerala episodes in every 3-year calibration window use
 
 **Outcome (approved 2026-12-25): PASS.** Main threshold 64.5 mm, episode gap 2 days, with at least 29 episodes in every window (`reports/gate_a.csv`).
 
-**What may be read from the test years.** Before Phase 8, observed rainfall from 2010-2019 may be used only for data checks, date checks and this Gate A count, because none of these involve a model. This matches rule 4 in `CLAUDE.md`.
+**What may be read from the test years.** Before Phase 8, observed rainfall from 2010-2019 may be used only for data checks, date checks and this Gate A count, because none of these involve a model.
 
 ## 6. Method
 

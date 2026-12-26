@@ -1,7 +1,7 @@
 number,meaning,source,source_value,matches,used_in
-"1,453",IMD events,reports/final/scores.csv,1453,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
-116,IMD episodes,reports/final/scores.csv,116,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
-8.5%,IMD event rate,reports/final/scores.csv,0.08507,True,"reports/REPORT.md, docs/INTERVIEW.md"
+"1,453",IMD events,reports/final/scores.csv,1453,True,"README.md, reports/REPORT.md"
+116,IMD episodes,reports/final/scores.csv,116,True,"README.md, reports/REPORT.md"
+8.5%,IMD event rate,reports/final/scores.csv,0.08507,True,reports/REPORT.md
 "24.9% [19.1%, 30.1%]","main model skill over climatology, IMD",reports/final/scores.csv,"(0.248688, 0.190981, 0.300964)",True,"README.md, reports/REPORT.md"
 "4.5% [1.3%, 7.4%]","main model skill over corrected forecast, IMD",reports/final/scores.csv,"(0.045331, 0.012607, 0.073591)",True,"README.md, reports/REPORT.md"
 0.50,"main average precision, IMD",reports/final/scores.csv,0.500332,True,reports/REPORT.md
@@ -18,7 +18,7 @@ number,meaning,source,source_value,matches,used_in
 0.0617,"simplified CSGD Brier, IMD",reports/final/scores.csv,0.06168,True,reports/REPORT.md
 18.4%,"simplified CSGD skill, IMD",reports/final/scores.csv,0.184381,True,reports/REPORT.md
 0.0568,"with moisture and wind Brier, IMD",reports/final/scores.csv,0.056817,True,reports/REPORT.md
-24.9%,"with moisture and wind skill, IMD",reports/final/scores.csv,0.248688,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+24.9%,"with moisture and wind skill, IMD",reports/final/scores.csv,0.248688,True,"README.md, reports/REPORT.md"
 "-0.00270 [-0.00481, -0.00064]","Brier, with moisture and wind minus corrected forecast, IMD, 2010-2019 (wider interval)",reports/final/differences.csv,"(-0.002697859341862653, -0.004807, -0.000644)",True,reports/REPORT.md
 "-0.01881 [-0.02645, -0.01208]","Brier, with moisture and wind minus climatology, IMD, 2010-2019 (wider interval)",reports/final/differences.csv,"(-0.018806660563633698, -0.026453, -0.012081)",True,reports/REPORT.md
 "-0.00200 [-0.00413, 0.00016]","Brier, with moisture and wind minus corrected forecast, IMD, without 2018 and 2019 (wider interval)",reports/final/differences.csv,"(-0.001996, -0.004132, 0.000157)",True,reports/REPORT.md
@@ -26,10 +26,10 @@ number,meaning,source,source_value,matches,used_in
 "-0.00073 [-0.00136, -0.00013]","Brier, with moisture and wind minus neither, IMD, 2010-2019 (wider interval)",reports/final/differences.csv,"(-0.0007250823259780034, -0.00136, -0.000128)",True,reports/REPORT.md
 "9.6% [4.7%, 15.4%]","miss rate per episode, 10% target, IMD",reports/final/alert_targets.csv,"(0.096233, 0.04745, 0.15443)",True,"README.md, reports/REPORT.md"
 3.6%,"share of events missed, IMD",reports/final/alert_targets.csv,0.035788,True,reports/REPORT.md
-86.2%,"false alarm ratio, IMD",reports/final/alert_targets.csv,0.861821,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+86.2%,"false alarm ratio, IMD",reports/final/alert_targets.csv,0.861821,True,"README.md, reports/REPORT.md"
 62.4,"false alarms per season, IMD",reports/final/alert_targets.csv,62.414286,True,reports/REPORT.md
 2.7%,"miss rate, target 5%, IMD",reports/final/alert_targets.csv,0.026752,True,"README.md, reports/REPORT.md"
-9.6%,"miss rate, target 10%, IMD",reports/final/alert_targets.csv,0.096233,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+9.6%,"miss rate, target 10%, IMD",reports/final/alert_targets.csv,0.096233,True,"README.md, reports/REPORT.md"
 18.0%,"miss rate, target 20%, IMD",reports/final/alert_targets.csv,0.180351,True,reports/REPORT.md
 28.6%,"miss rate, target 30%, IMD",reports/final/alert_targets.csv,0.28559,True,reports/REPORT.md
 11.3%,"miss rate 2013-2019, IMD",reports/final/alert_targets.csv,0.113201,True,reports/REPORT.md
@@ -52,7 +52,7 @@ number,meaning,source,source_value,matches,used_in
 0.0682,"simplified CSGD Brier, IMERG",reports/final/scores.csv,0.068233,True,reports/REPORT.md
 10.9%,"simplified CSGD skill, IMERG",reports/final/scores.csv,0.108563,True,reports/REPORT.md
 0.0660,"with moisture and wind Brier, IMERG",reports/final/scores.csv,0.066004,True,reports/REPORT.md
-13.8%,"with moisture and wind skill, IMERG",reports/final/scores.csv,0.137674,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+13.8%,"with moisture and wind skill, IMERG",reports/final/scores.csv,0.137674,True,"README.md, reports/REPORT.md"
 "-0.00182 [-0.00386, 0.00020]","Brier, with moisture and wind minus corrected forecast, IMERG, 2010-2019 (wider interval)",reports/final/differences.csv,"(-0.0018220628060487132, -0.00386, 0.000196)",True,reports/REPORT.md
 "-0.01054 [-0.01610, -0.00558]","Brier, with moisture and wind minus climatology, IMERG, 2010-2019 (wider interval)",reports/final/differences.csv,"(-0.010537921395199643, -0.016096, -0.00558)",True,reports/REPORT.md
 "-0.00250 [-0.00476, -0.00030]","Brier, with moisture and wind minus corrected forecast, IMERG, without 2018 and 2019 (wider interval)",reports/final/differences.csv,"(-0.002505, -0.004761, -0.000297)",True,reports/REPORT.md
@@ -61,20 +61,20 @@ number,meaning,source,source_value,matches,used_in
 5.5%,"share of events missed, IMERG",reports/final/alert_targets.csv,0.055087,True,"README.md, reports/REPORT.md"
 85.6%,"false alarm ratio, IMERG",reports/final/alert_targets.csv,0.856199,True,"README.md, reports/REPORT.md"
 62.0,"false alarms per season, IMERG",reports/final/alert_targets.csv,62.007143,True,reports/REPORT.md
-3.8%,"miss rate, target 5%, IMERG",reports/final/alert_targets.csv,0.038205,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
-10.1%,"miss rate, target 10%, IMERG",reports/final/alert_targets.csv,0.10088,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+3.8%,"miss rate, target 5%, IMERG",reports/final/alert_targets.csv,0.038205,True,"README.md, reports/REPORT.md"
+10.1%,"miss rate, target 10%, IMERG",reports/final/alert_targets.csv,0.10088,True,"README.md, reports/REPORT.md"
 18.5%,"miss rate, target 20%, IMERG",reports/final/alert_targets.csv,0.185396,True,reports/REPORT.md
 29.7%,"miss rate, target 30%, IMERG",reports/final/alert_targets.csv,0.296573,True,reports/REPORT.md
 9.4%,"miss rate 2013-2019, IMERG",reports/final/alert_targets.csv,0.09448,True,reports/REPORT.md
 88.6%,"false alarm ratio, target 5%, IMD",reports/final/alert_targets.csv,0.886139,True,reports/REPORT.md
 90.3,"alert days, target 5%",reports/final/alert_targets.csv,90.335714,True,reports/REPORT.md
-86.2%,"false alarm ratio, target 10%, IMD",reports/final/alert_targets.csv,0.861821,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+86.2%,"false alarm ratio, target 10%, IMD",reports/final/alert_targets.csv,0.861821,True,"README.md, reports/REPORT.md"
 72.4,"alert days, target 10%",reports/final/alert_targets.csv,72.421429,True,reports/REPORT.md
 82.9%,"false alarm ratio, target 20%, IMD",reports/final/alert_targets.csv,0.829284,True,reports/REPORT.md
 56.4,"alert days, target 20%",reports/final/alert_targets.csv,56.442857,True,reports/REPORT.md
 78.5%,"false alarm ratio, target 30%, IMD",reports/final/alert_targets.csv,0.785324,True,reports/REPORT.md
 41.9,"alert days, target 30%",reports/final/alert_targets.csv,41.857143,True,reports/REPORT.md
-59%,share of season days with an alert,reports/final/alert_targets.csv,0.5936182704918033,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+59%,share of season days with an alert,reports/final/alert_targets.csv,0.5936182704918033,True,"README.md, reports/REPORT.md"
 "34.1% [4.9%, 66.7%]","miss rate 2015, IMD",reports/final/alert_targets.csv,"(0.340814, 0.048707, 0.66671)",True,reports/REPORT.md
 11 episodes,"episodes 2015, IMD",reports/final/alert_targets.csv,11,True,"README.md, reports/REPORT.md"
 "it was 0%, from 10","miss rate and episodes 2012, IMD",reports/final/alert_targets.csv,"(np.float64(0.0), 10)",True,reports/REPORT.md
@@ -82,7 +82,7 @@ number,meaning,source,source_value,matches,used_in
 77.4,corrected forecast alert days,reports/final/alert_targets.csv,77.442857,True,reports/REPORT.md
 5.0 fewer alert days,"main minus corrected, alert days",reports/final/alert_differences.csv,-5.021429,True,reports/REPORT.md
 0.9 more alert days,recency minus equal weights,reports/final/alert_differences.csv,0.864286,True,reports/REPORT.md
-0.5% to 2.2%,lowest and highest alert level,reports/final/alert_levels.csv,"(0.005122, 0.022355)",True,"reports/REPORT.md, docs/INTERVIEW.md"
+0.5% to 2.2%,lowest and highest alert level,reports/final/alert_levels.csv,"(0.005122, 0.022355)",True,reports/REPORT.md
 1.7%,alert level 2015,reports/final/alert_levels.csv,0.016624,True,reports/REPORT.md
 two test years the calibration years held only 8 episodes,115.6 mm years without enough evidence,reports/final/alert_levels.csv,"(2, [8])",True,reports/REPORT.md
 | Both records | 760 | 12 | 1.6% |,"events, missed and share, both records",reports/final/alert_misses_by_agreement.csv,"(760, 12, 0.015789)",True,reports/REPORT.md
@@ -99,9 +99,8 @@ at least 29,fewest episodes in a 3-year window,reports/gate_a.csv,29,True,report
 742,seen by both 2000-2009,reports/record_agreement.csv,742,True,reports/REPORT.md
 (0.81),"IMERG with IMD correlation, no shift",reports/imerg_shift_test.csv,0.8149,True,reports/REPORT.md
 (0.72),"forecast with IMD correlation, no shift",reports/gefs_shift_test_2006_2009.csv,0.72091,True,reports/REPORT.md
-"0.72, against 0.61",best and next best shift,reports/gefs_shift_test_2006_2009.csv,"(0.72091, 0.60741)",True,docs/INTERVIEW.md
 190 mm in Alappuzha. The five members averaged 9 mm there and the model gave 1.1%,"worst miss, 1 June 2015",reports/final_worst_cases.csv,"(np.float64(190.0), np.float64(9.168), np.float64(0.0108))",True,reports/REPORT.md
-all five of the worst misses,worst misses with no member at 64.5 mm and no IMERG event,reports/final_worst_cases.csv,5,True,"reports/REPORT.md, docs/INTERVIEW.md"
+all five of the worst misses,worst misses with no member at 64.5 mm and no IMERG event,reports/final_worst_cases.csv,5,True,reports/REPORT.md
 84% chance. IMD recorded 57.9 mm,"worst false alarm, 18 July 2018",reports/final_worst_cases.csv,"(np.float64(0.8425), np.float64(57.8981), 9)",True,reports/REPORT.md
 "all 14 districts, and both records had heavy rain in all 14",15 August 2018,reports/final/predictions.parquet,"(14, 14, 14)",True,reports/REPORT.md
 242 of 434,alerts in August 2018,reports/final/predictions.parquet,"(242, 434)",True,reports/REPORT.md
@@ -109,35 +108,32 @@ all five of the worst misses,worst misses with no member at 64.5 mm and no IMERG
 "1,093,120",saved predictions,reports/final/predictions.parquet,1093120,True,reports/REPORT.md
 22 GB,moisture and wind: log for 2010-2019 plus mean sampled size for 2000-2009,"reports/extra_download_log_2010_2019.csv, reports/extra_fields_size.csv",22.04,True,README.md
 about 86%,"false alarm ratio, both records",reports/final/alert_targets.csv,0.8618,True,"README.md, reports/REPORT.md"
-6 in 7,"false alarm ratio, both records",reports/final/alert_targets.csv,0.8562,True,"README.md, docs/INTERVIEW.md"
+6 in 7,"false alarm ratio, both records",reports/final/alert_targets.csv,0.8562,True,README.md
 about half of the heavy-rain events in one record are not in the other,"share seen by one record only, IMD (IMERG 0.507)",reports/final/alert_misses_by_agreement.csv,0.477,True,README.md
-"760 events were in both, 693 only in IMD and 783 only in IMERG",events by record,reports/final/alert_misses_by_agreement.csv,"(760, 693, 783)",True,docs/INTERVIEW.md
-4.5% better,"skill over corrected forecast, IMD",reports/final/scores.csv,0.045331,True,"reports/REPORT.md, docs/INTERVIEW.md"
-24.9% better,"skill over climatology, IMD",reports/final/scores.csv,0.248688,True,docs/INTERVIEW.md
-34.1%,"miss rate 2015, IMD",reports/final/alert_targets.csv,0.340814,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
-91.5%,"share of district-days without heavy rain, IMD",reports/final/scores.csv,0.91493,True,docs/INTERVIEW.md
+4.5% better,"skill over corrected forecast, IMD",reports/final/scores.csv,0.045331,True,reports/REPORT.md
+34.1%,"miss rate 2015, IMD",reports/final/alert_targets.csv,0.340814,True,"README.md, reports/REPORT.md"
 "-0.00133 [-0.00295, -0.00001]","moisture and wind, 2006-2009, IMD",reports/extra_two_week_check.csv,"(np.float64(-0.0013326), np.float64(-0.0029543), np.float64(-1.34e-05))",True,reports/REPORT.md
 Pairing the weeks differently would have failed the rule,upper end with the other pairing,reports/extra_two_week_check.csv,6.4e-05,True,reports/REPORT.md
 7 to 18 episodes,episodes in single years,reports/final/alert_targets.csv,"(7, 18)",True,reports/REPORT.md
 Three of the five worst false alarms were close to the limit,IMD at 57 mm or more,reports/final_worst_cases.csv,3,True,reports/REPORT.md
 41 GB,forecast rain download,reports/gefs_projection.csv,40.576,True,README.md
-"15.1% [8.6%, 22.4%]","A. Signal, miss rate per episode, IMD: above target, not clearly, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.150714, 0.085681, 0.224482)",True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
-15.1%,"A. Signal, miss rate per episode, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.150714,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+"15.1% [8.6%, 22.4%]","A. Signal, miss rate per episode, IMD: above target, not clearly, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.150714, 0.085681, 0.224482)",True,"README.md, reports/REPORT.md"
+15.1%,"A. Signal, miss rate per episode, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.150714,True,"README.md, reports/REPORT.md"
 "36.4% [28.7%, 45.6%]","B. Strong signal, false alarm ratio, IMD: met, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.364008, 0.286723, 0.455891)",True,"README.md, reports/REPORT.md"
-36.4%,"B. Strong signal, false alarm ratio, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.364008,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+36.4%,"B. Strong signal, false alarm ratio, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.364008,True,"README.md, reports/REPORT.md"
 "22.9% [16.7%, 28.8%]","C. Brier skill against climatology, IMD: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.229225, 0.166765, 0.287686)",True,"README.md, reports/REPORT.md"
-22.9%,"C. Brier skill against climatology, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.229225,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+22.9%,"C. Brier skill against climatology, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.229225,True,"README.md, reports/REPORT.md"
 "9.4% [5.2%, 13.1%]","C. Brier skill against corrected forecast, IMD: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.094073, 0.051786, 0.131092)",True,"README.md, reports/REPORT.md"
-9.4%,"C. Brier skill against corrected forecast, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.094073,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+9.4%,"C. Brier skill against corrected forecast, IMD, 2021-2025",reports/final_2021_2025/verdicts.csv,0.094073,True,"README.md, reports/REPORT.md"
 "13.9% [7.6%, 20.8%]","A. Signal, miss rate per episode, IMERG: above target, not clearly, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.138685, 0.075577, 0.208113)",True,"README.md, reports/REPORT.md"
-13.9%,"A. Signal, miss rate per episode, IMERG, 2021-2025",reports/final_2021_2025/verdicts.csv,0.138685,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+13.9%,"A. Signal, miss rate per episode, IMERG, 2021-2025",reports/final_2021_2025/verdicts.csv,0.138685,True,"README.md, reports/REPORT.md"
 "49.7% [40.4%, 60.7%]","B. Strong signal, false alarm ratio, IMERG: met, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.496933, 0.404202, 0.607148)",True,"README.md, reports/REPORT.md"
-49.7%,"B. Strong signal, false alarm ratio, IMERG, 2021-2025",reports/final_2021_2025/verdicts.csv,0.496933,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+49.7%,"B. Strong signal, false alarm ratio, IMERG, 2021-2025",reports/final_2021_2025/verdicts.csv,0.496933,True,"README.md, reports/REPORT.md"
 "12.2% [5.9%, 19.2%]","C. Brier skill against climatology, IMERG: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.122406, 0.05918, 0.191669)",True,"README.md, reports/REPORT.md"
 "5.8% [2.9%, 8.6%]","C. Brier skill against corrected forecast, IMERG: clearly better, 2021-2025",reports/final_2021_2025/verdicts.csv,"(0.057975, 0.028801, 0.086008)",True,"README.md, reports/REPORT.md"
 783 events in 56 episodes,"events and episodes, IMD, 2021-2025",reports/final_2021_2025/signals.csv,"(783.0, 56.0)",True,"README.md, reports/REPORT.md"
-83.5%,"Signal false alarm ratio, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.83517,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
-84.3%,"Strong signal miss rate per episode, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.843357,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+83.5%,"Signal false alarm ratio, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.83517,True,"README.md, reports/REPORT.md"
+84.3%,"Strong signal miss rate per episode, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.843357,True,"README.md, reports/REPORT.md"
 6.4%,"Signal, share of events missed, IMD, 2021-2025",reports/final_2021_2025/signals.csv,0.063857,True,reports/REPORT.md
 53.1,"Signal, false alarms per season, IMD, 2021-2025",reports/final_2021_2025/signals.csv,53.057143,True,reports/REPORT.md
 63.5 of 122,"Signal, alert days per season, 2021-2025",reports/final_2021_2025/signals.csv,63.528571,True,reports/REPORT.md
@@ -163,10 +159,10 @@ about 84%,"Signal false alarm ratio, both records, 2021-2025",reports/final_2021
 1.7% to 26.4%,"Signal miss rate, lowest and highest year, IMD, 2021-2025",reports/final_2021_2025/signals.csv,"(0.01722, 0.26369)",True,reports/REPORT.md
 "about 39%, heavy rain happened 55%","reliability, 30-50% bin, IMD, 2021-2025",reports/final_2021_2025/reliability.csv,"(0.390364, 0.545455)",True,reports/REPORT.md
 it said 0.6% on average and heavy rain happened 1.4%,"reliability, below 2%, IMD, 2021-2025",reports/final_2021_2025/reliability.csv,"(0.00616, 0.01447)",True,reports/REPORT.md
-60.9%,"Wayanad, 30 July 2024, chance",reports/final_2021_2025/wayanad_2024.csv,0.608533,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+60.9%,"Wayanad, 30 July 2024, chance",reports/final_2021_2025/wayanad_2024.csv,0.608533,True,"README.md, reports/REPORT.md"
 40.7%,"Wayanad, 29 July 2024, chance (false alarm)",reports/final_2021_2025/wayanad_2024.csv,0.406753,True,reports/REPORT.md
 209.6 mm and IMERG 141.8 mm,"Wayanad, 30 July 2024, rain by both records",reports/final_2021_2025/wayanad_2024.csv,"(209.56839, 141.787045)",True,reports/REPORT.md
-29.8%,"Strong signal level, chosen on 2006-2009",reports/strong_signal_choice.csv,0.298479,True,"README.md, reports/REPORT.md, docs/INTERVIEW.md"
+29.8%,"Strong signal level, chosen on 2006-2009",reports/strong_signal_choice.csv,0.298479,True,"README.md, reports/REPORT.md"
 "48.2% false [39.8%, 58.4%]","Strong signal false alarm ratio, IMD, 2006-2009",reports/strong_signal_scores.csv,"(0.48199, 0.39773, 0.584281)",True,reports/REPORT.md
 58.0%,"Strong signal false alarm ratio, IMERG, 2006-2009",reports/strong_signal_scores.csv,0.57976,True,reports/REPORT.md
 "14.99 mm, against 18.25 mm","forecast rain, wettest cell, 2021-2025 against 2000-2019",reports/extra_test_input_shift.csv,"(14.9948, 18.251)",True,reports/REPORT.md

@@ -108,7 +108,7 @@ python scripts/build_extra.py --test-years
 python scripts/final_test.py --unlock "unlock the test" --into reports/rerun
 ```
 
-The last command works only from the version that was tested, so run `git checkout final-test-2010-2019` before these steps. It repeats the saved test in a new folder and changes no saved result. On a fresh copy it ends with a missing-file message for `raw_predictions.parquet`, after the tables are saved. Compare `reports/rerun` with `reports/final`, and copy its `predictions.parquet` into `reports/final` for the dashboard. The rerun was checked on the original computer, where every prediction matched. The full download from zero on a second computer has not been tried.
+The last command works only from the version that was tested, so run `git checkout final-test-2010-2019` and the one `git replace` command in [docs/COMMIT_MAP.md](docs/COMMIT_MAP.md) before these steps. It repeats the saved test in a new folder and changes no saved result. On a fresh copy it ends with a missing-file message for `raw_predictions.parquet`, after the tables are saved. Compare `reports/rerun` with `reports/final`, and copy its `predictions.parquet` into `reports/final` for the dashboard. The rerun was checked on the original computer, where every prediction matched. The full download from zero on a second computer has not been tried.
 
 The 2021-2025 test is not part of these steps. Its script runs once only, by design. `python scripts/recompute_final_2021_2025.py` checks its scores with separate code, but needs the saved predictions, which are not in this repository.
 
@@ -147,9 +147,11 @@ My code is under the [MIT licence](LICENSE). The licence does **not** cover the 
 | [reports/REPORT.md](reports/REPORT.md) | Technical report |
 | `reports/final/` | Saved results of the 2010-2019 test |
 | `reports/final_2021_2025/` | Saved results of the 2021-2025 test |
-| `reports/report_numbers.csv` | Each result number in this page, the report and the interview notes, with its source file |
+| `reports/report_numbers.csv` | Each result number in this page and the report, with its source file |
 | [docs/SPEC.md](docs/SPEC.md) | Definitions and method |
 | [docs/TEST_LOCK.md](docs/TEST_LOCK.md), [docs/TEST_LOCK_2021_2025.md](docs/TEST_LOCK_2021_2025.md) | The two test plans, each fixed before its test, and their results |
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Every choice, with the reason |
-| [docs/INTERVIEW.md](docs/INTERVIEW.md) | Likely questions with short answers |
+| [docs/COMMIT_MAP.md](docs/COMMIT_MAP.md) | Old and new commit IDs, for the IDs named in the test plans |
+| [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) | Every column of the model table |
+| [docs/SOURCES.md](docs/SOURCES.md) | Sources and how each was checked |
 | `src/kerala_rain/`, `scripts/`, `tests/`, `app/` | Code, tests and dashboard |
