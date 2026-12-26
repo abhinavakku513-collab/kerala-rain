@@ -104,7 +104,7 @@ def main() -> None:
 
     checks.append(verdict("4. Reversing the rain of the calibration and evaluated years changes no prediction (all 5 models, 2006 split)", same_as_saved("spoiled")))
     code = {p: p.read_text(encoding="utf-8") for folder in ("src", "scripts") for p in (ROOT / folder).rglob("*.py")}
-    unlock = [p.name for p, text in code.items() if re.search(r"unlocked\s*=\s*True", text) and p.name not in ("audit_baselines.py", "final_test.py")]  # final_test.py is the one approved place
+    unlock = [p.name for p, text in code.items() if re.search(r"unlocked\s*=\s*True", text) and p.name not in ("audit_baselines.py", "final_test.py", "final_test_2021_2025.py")]  # the approved places: the final test, and the extra test that rebuilds its 2019 model
     late = [p.name for p in (ROOT / "reports").glob("baseline_*.csv") if "evaluate" in (t := pd.read_csv(p)) and t["evaluate"].max() > 2009]
     print(f"  years in saved predictions: {saved['year'].min()}-{saved['year'].max()}; code that unlocks the test: {unlock}; reports past 2009: {late}")
     checks.append(verdict("5. No model result on 2010-2019", saved["year"].isin(DEV_YEARS).all() and not unlock and not late))

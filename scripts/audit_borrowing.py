@@ -88,7 +88,7 @@ def leakage(table: pd.DataFrame, saved: pd.DataFrame) -> list[bool]:
     allowed = {"truth.py", "borrowing.py", "audit_borrowing.py", "audit_baselines.py"}
     print(f"  files that mention soft labels: {users}")
     scoring = " ".join(text for p, text in code.items() if p.name in ("scoring.py", "metrics.py", "alerts.py", "score_borrowing.py", "score_baselines.py"))
-    unlock = [p.name for p, text in code.items() if re.search(r"unlocked\s*=\s*True", text) and not p.name.startswith("audit_") and p.name != "final_test.py"]
+    unlock = [p.name for p, text in code.items() if re.search(r"unlocked\s*=\s*True", text) and not p.name.startswith("audit_") and p.name not in ("final_test.py", "final_test_2021_2025.py")]
     fits = pd.read_csv(FITS)
     return [
         verdict("2. Similarity weights are worked out again in each split and differ", all(not np.array_equal(a, firsts[0]) for a in firsts[1:])),

@@ -1,0 +1,13 @@
+check,compared,largest_gap,same
+with moisture and wind: saved 2019 chances,3416,1.4112036020308416e-07,True
+climatology: saved 2019 chances,3416,0.0,True
+corrected forecast: saved 2019 chances,3416,1.5019137178384767e-07,True
+saved 2019 Signals,1708,0.0,True
+"frozen values: script, lock file and saved results",3,0.0,True
+2019 table built from raw files,59780,0.0,True
+2019 Brier scores and skill,176,4.94792732438909e-07,True
+2019 Brier scores and skill,80,3.765316736736857e-07,True
+2019 Brier differences and intervals,24,4.96399180505494e-07,True
+2019 Signal scores and intervals,66,4.897959158256526e-07,True
+2006-2009 Signal and Strong signal scores,132,4.976191539940444e-07,True
+2006-2009 date check,25,4.962548692588609e-06,True
