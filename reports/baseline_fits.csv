@@ -1,0 +1,41 @@
+evaluate,threshold_mm,model,train_years,train_events,train_episodes,fallback,setting,calibration_intercept,calibration_slope
+2006,64.5000,LightGBM,2000-2002,397,32,,"today, 4 leaves, 200 trees",0.0874,1.0098
+2007,64.5000,LightGBM,2000-2003,483,43,,"today, 4 leaves, 200 trees",0.0733,1.0252
+2008,64.5000,LightGBM,2000-2004,601,55,,"today+previous, 4 leaves, 200 trees",0.0508,1.0124
+2009,64.5000,LightGBM,2000-2005,717,62,,"today+previous, 4 leaves, 200 trees",0.0478,1.0198
+2006,64.5000,climatology,2000-2002,397,32,,,,
+2007,64.5000,climatology,2000-2003,483,43,,,,
+2008,64.5000,climatology,2000-2004,601,55,,,,
+2009,64.5000,climatology,2000-2005,717,62,,,,
+2006,64.5000,corrected forecast,2000-2002,397,32,,mean and spread,-0.0390,0.9810
+2007,64.5000,corrected forecast,2000-2003,483,43,,mean and spread,-0.0450,0.9809
+2008,64.5000,corrected forecast,2000-2004,601,55,,mean and spread,-0.0234,0.9892
+2009,64.5000,corrected forecast,2000-2005,717,62,,mean and spread,-0.0258,0.9889
+2006,64.5000,raw forecast,2000-2002,397,32,,,,
+2007,64.5000,raw forecast,2000-2003,483,43,,,,
+2008,64.5000,raw forecast,2000-2004,601,55,,,,
+2009,64.5000,raw forecast,2000-2005,717,62,,,,
+2006,64.5000,simplified CSGD,2000-2002,397,32,,mean and spread,-0.1229,1.0263
+2007,64.5000,simplified CSGD,2000-2003,483,43,,mean and spread,-0.1263,1.0491
+2008,64.5000,simplified CSGD,2000-2004,601,55,,mean and spread,-0.2651,0.9841
+2009,64.5000,simplified CSGD,2000-2005,717,62,,mean and spread,-0.1606,1.0241
+2006,115.6000,LightGBM,2000-2002,88,13,,"today, 4 leaves, 100 trees",0.3609,1.0414
+2007,115.6000,LightGBM,2000-2003,102,16,,"today+previous, 4 leaves, 200 trees",-0.0010,0.9196
+2008,115.6000,LightGBM,2000-2004,131,20,,"today+previous, 4 leaves, 100 trees",0.4909,1.1080
+2009,115.6000,LightGBM,2000-2005,164,25,,"today+previous, 4 leaves, 200 trees",0.0503,0.9529
+2006,115.6000,climatology,2000-2002,88,13,,,,
+2007,115.6000,climatology,2000-2003,102,16,,,,
+2008,115.6000,climatology,2000-2004,131,20,,,,
+2009,115.6000,climatology,2000-2005,164,25,,,,
+2006,115.6000,corrected forecast,2000-2002,88,13,,mean and spread,-0.3147,0.8677
+2007,115.6000,corrected forecast,2000-2003,102,16,,mean and spread,-0.1591,0.9260
+2008,115.6000,corrected forecast,2000-2004,131,20,,mean and spread,-0.1135,0.9517
+2009,115.6000,corrected forecast,2000-2005,164,25,,mean and spread,-0.0637,0.9740
+2006,115.6000,raw forecast,2000-2002,88,13,,,,
+2007,115.6000,raw forecast,2000-2003,102,16,,,,
+2008,115.6000,raw forecast,2000-2004,131,20,,,,
+2009,115.6000,raw forecast,2000-2005,164,25,,,,
+2006,115.6000,simplified CSGD,2000-2002,88,13,,mean and spread,0.2074,0.9938
+2007,115.6000,simplified CSGD,2000-2003,102,16,,mean and spread,0.3583,1.0608
+2008,115.6000,simplified CSGD,2000-2004,131,20,,mean and spread,-0.0320,0.9475
+2009,115.6000,simplified CSGD,2000-2005,164,25,,mean and spread,0.1361,0.9613

@@ -8,14 +8,29 @@ from __future__ import annotations
 
 import numpy as np
 from scipy.optimize import minimize
+from scipy.special import gammainc, gammaln
 from scipy.stats import gamma
+
+DRY_MM = 0.1
+MIN_SD_MM = 0.1  # without a floor, a forecast of exactly 0 mm can get no spread at all, and then no probability
+
+
+def log_likelihood(rain, dry, k, th, s):
+    """Log chance of "dry" on dry days, log density on wet days. Same as scipy's gamma, but each day is computed once."""
+    x = (np.where(dry, DRY_MM, rain) + s) / th
+    out = np.empty_like(x)
+    with np.errstate(divide="ignore"):
+        out[dry] = np.log(gammainc(k[dry], x[dry]))
+    wet = ~dry
+    out[wet] = (k[wet] - 1) * np.log(x[wet]) - x[wet] - gammaln(k[wet]) - np.log(th[wet])
+    return out
 
 
 class SimplifiedCSGD:
     def _shape(self, mean, spread, q=None):
         a, b, c, d, s = np.exp(self.q if q is None else q)
         mu = a + b * mean + s            # mean of the gamma before shifting left by s
-        sd = c + d * np.sqrt(mean + spread)
+        sd = np.maximum(c + d * np.sqrt(mean + spread), MIN_SD_MM)
         return (mu / sd) ** 2, sd ** 2 / mu, s
 
     def fit(self, mean, spread, rain, weight=None):
@@ -26,11 +41,11 @@ class SimplifiedCSGD:
                 raise ValueError(f"{name} and rain differ in length")
             if not np.isfinite(v).all():
                 raise ValueError(f"{name} has missing or infinite values: drop and count them first")
-        dry = y < 0.1
+        dry = y < DRY_MM
 
         def loss(q):
             k, th, s = self._shape(m, z, q)
-            ll = np.where(dry, gamma.logcdf(0.1 + s, k, scale=th), gamma.logpdf(y + s, k, scale=th))
+            ll = log_likelihood(y, dry, k, th, s)
             v = -np.sum(w * np.maximum(ll, -50)) / w.sum()
             return v if np.isfinite(v) else 1e6
 

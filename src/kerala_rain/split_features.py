@@ -31,17 +31,21 @@ def training_rows(table: pd.DataFrame, split: Split) -> pd.DataFrame:
     return rows
 
 
-def climatology(table: pd.DataFrame, split: Split, limit_mm: float) -> pd.DataFrame:
-    """Usual IMD event rate: one row per district, one column per season day (1 to 122).
+def event_rates(rows: pd.DataFrame, limit_mm: float) -> pd.DataFrame:
+    """Usual IMD event rate in the given rows: one row per district, one column per season day (1 to 122).
 
-    Uses every training day within 15 days of that point in the season.
+    Uses every day within 15 days of that point in the season. Pass training rows only.
     """
-    rows = training_rows(table, split)
     grouped = rows.groupby([*PLACE, "season_day"])[f"imd_event_{TAGS[limit_mm]}"].agg(["sum", "count"])
     days = np.arange(1, SEASON_DAYS + 1)
     near = (np.abs(days[:, None] - days[None, :]) <= CLIMATOLOGY_HALF_DAYS).astype(float)
     events, total = (grouped[k].unstack(fill_value=0).reindex(columns=days, fill_value=0) for k in ("sum", "count"))
     return (events @ near).div(total @ near).set_axis(days, axis=1)
+
+
+def climatology(table: pd.DataFrame, split: Split, limit_mm: float) -> pd.DataFrame:
+    """`event_rates` from the split's training years."""
+    return event_rates(training_rows(table, split), limit_mm)
 
 
 def rain_descriptions(table: pd.DataFrame, split: Split) -> pd.DataFrame:

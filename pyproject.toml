@@ -10,7 +10,7 @@ requires-python = ">=3.11"
 dependencies = [
   "numpy", "pandas", "pyarrow", "xarray", "imdlib>=0.4",
   "netCDF4", "eccodes", "requests", "geopandas", "shapely",
-  "scipy", "scikit-learn", "lightgbm", "matplotlib",
+  "scipy", "scikit-learn>=1.10", "lightgbm", "matplotlib",
 ]
 
 [project.optional-dependencies]

@@ -1,0 +1,4 @@
+model,real,shuffle 1,shuffle 2,canary
+corrected forecast,0.157171,-0.044261,-0.039539,1.000000
+simplified CSGD,0.149644,-0.039532,-0.018535,
+LightGBM,0.205685,-0.028914,-0.026958,1.000000

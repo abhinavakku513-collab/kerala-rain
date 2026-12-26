@@ -46,6 +46,15 @@ Add a row for each real choice. Newest at the bottom.
 | 2026-12-26 | Rain descriptions use the district maximum for both the mean and the 95th percentile | The table then needs no extra observed column that could leak | District mean for the first | 4 |
 | 2026-12-26 | Climatology pools training days within 15 days of the date. Similarity distance is straight-line over the five standardised descriptions | Heavy rain is rare, so single dates are too noisy. SPEC does not fix either detail | Monthly rates; average the five squared differences | 4 |
 | 2026-12-26 | Fetch ETOPO as a 3.2 MB subset from NOAA's server | The global file is 478 MB, and whole global files are not allowed | Download it all and crop | 4 |
+| 2026-12-26 | APPROVED by the owner: the Phase 4 choices above | Owner's message at the start of Phase 5 | Change them | 4 |
+| 2026-12-26 | Drop rain day 2006-09-18 (14 Kerala rows) for all five baselines | Some LightGBM settings use the previous day's forecast, and all models must share the same rows | Leave that feature group out | 5 |
+| 2026-12-26 | Climatology and the raw forecast are not calibrated. The other three are, by logistic calibration on held-out training years | SPEC defines the first two as they are; a calibrated raw forecast would be another corrected forecast | Calibrate all five | 5 |
+| 2026-12-26 | The LightGBM setting is chosen in each split by the held-out Brier score inside its training years. 12 settings, all saved | Choosing on 2006-2009 and then scoring on 2006-2009 would flatter LightGBM against the untuned baselines. The chosen setting can differ between splits | One setting chosen on 2006-2009 | 5 |
+| 2026-12-26 | A model is fitted only if its training years hold at least 10 episodes; otherwise climatology is used and the reason is saved. Never needed so far (fewest 13, for 115.6 mm in the 2006 split) | Same number as Gate A. The held-out folds inside a split may hold fewer (down to 8) | Require 10 in every fold, which would drop 115.6 mm in the 2006 split | 5 |
+| 2026-12-26 | CSGD spread is at least 0.1 mm | In one fit the spread shrank to 0 when all members forecast 0 mm, which gave no probability for 4 rows. Fitted parameters did not change | Fill those rows with 0 afterwards | 5 |
+| 2026-12-26 | Corrected forecast and CSGD pool all 14 districts and know nothing about the district | SPEC names only ensemble mean and spread. LightGBM also gets terrain, season, observed rain and neighbourhood, so its lead is not only about the type of model | Give all three the same features | 5 |
+| 2026-12-26 | Phase 5 alert scores use a provisional level: `alerts.choose_threshold` on IMD events of the calibration years, 10% target | Miss rate and false alarms need some level, and this one never sees the evaluated year. Phase 7 studies alert levels properly | A fixed 50% chance | 5 |
+| 2026-12-26 | Results are also shown without 2007 | 2007 has 247 of the 742 events. The rule about 2018 and 2019 cannot apply before Phase 8 | By year only | 5 |
 
 ## Phase status
 
@@ -56,7 +65,8 @@ Add a row for each real choice. Newest at the bottom.
 | 1B | done, awaiting review (2026-12-25) | `reports/imerg_yearly_checks.csv`, `reports/imerg_shift_test.csv`, `reports/record_agreement.csv`, `reports/record_disagreements.csv`, `reports/record_yearly_extremes.csv`, `reports/record_agreement.png` |
 | 2 | done, Gate B approved (2026-12-25) | `reports/gefs_pilot_log.csv`, `reports/gefs_timing.csv`, `reports/gefs_index_sizes.csv`, `reports/gefs_projection.csv`, `reports/gefs_shift_test.csv`, `reports/gefs_extra_members.csv`, `reports/gefs_pilot_reference.csv`, `reports/gate_b_*.csv`, `reports/gate_b_map.png` |
 | 3 | done, source gap accepted (2026-12-26) | `reports/gefs_download_log.csv`, `reports/gefs_dates_by_year.csv`, `reports/gefs_yearly_checks.csv`, `reports/gefs_redownload_check.csv`, `reports/gefs_shift_test_2006_2009.csv` |
-| 4 | done, awaiting review (2026-12-26) | `data/interim/model_table.parquet` (not in git), `docs/DATA_DICTIONARY.md`, `reports/gefs_peak_buckets.csv`, `reports/gefs_peak_neighbours.csv`, `reports/terrain.csv`, `reports/model_table_missing.csv`, `reports/model_table_dropped.csv`, `reports/trace_rows.csv`, `reports/imerg_limits_dev.csv`; audit by `scripts/audit_table.py` |
+| 4 | done, choices accepted (2026-12-26) | `data/interim/model_table.parquet` (not in git), `docs/DATA_DICTIONARY.md`, `reports/gefs_peak_buckets.csv`, `reports/gefs_peak_neighbours.csv`, `reports/terrain.csv`, `reports/model_table_missing.csv`, `reports/model_table_dropped.csv`, `reports/trace_rows.csv`, `reports/imerg_limits_dev.csv`; audit by `scripts/audit_table.py` |
+| 5 | done, awaiting review (2026-12-26). LightGBM is the best baseline at 64.5 mm against both records | `reports/baseline_scores.csv`, `reports/baseline_differences.csv`, `reports/baseline_fits.csv`, `reports/baseline_lightgbm_settings.csv`, `reports/baseline_leakage_tests.csv`, other `reports/baseline_*`; `scripts/recompute_score.py` matches; audit by `scripts/audit_table.py` and `scripts/audit_baselines.py` |
 
 ## Gate results
 

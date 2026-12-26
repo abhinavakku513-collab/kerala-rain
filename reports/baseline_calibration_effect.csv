@@ -1,0 +1,11 @@
+threshold_mm,model,brier_before_calibration,brier_after_calibration,evidence
+64.500000,LightGBM,0.074299,0.074009,main
+64.500000,climatology,0.093173,0.093173,main
+64.500000,corrected forecast,0.078492,0.078529,main
+64.500000,raw forecast,0.091734,0.091734,main
+64.500000,simplified CSGD,0.078343,0.079230,main
+115.600000,LightGBM,0.019667,0.019591,limited evidence
+115.600000,climatology,0.022768,0.022768,limited evidence
+115.600000,corrected forecast,0.022356,0.022151,limited evidence
+115.600000,raw forecast,0.023862,0.023862,limited evidence
+115.600000,simplified CSGD,0.022223,0.022391,limited evidence
