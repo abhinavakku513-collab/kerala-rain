@@ -1,0 +1,265 @@
+state,district,imerg_limit_mm,imd_events,imerg_events,reason,evaluate,threshold_mm
+Goa,North Goa,34.296,81,81,,2006,64.500
+Goa,South Goa,32.147,85,85,,2006,64.500
+Karnataka,Chikmagalur,59.260,35,35,,2006,64.500
+Karnataka,Dakshina Kannada,48.234,70,70,,2006,64.500
+Karnataka,Hassan,73.015,7,7,,2006,64.500
+Karnataka,Kodagu,41.762,51,51,,2006,64.500
+Karnataka,Shimoga,45.608,70,70,,2006,64.500
+Karnataka,Udupi,43.338,99,99,,2006,64.500
+Karnataka,Uttara Kannada,29.690,127,127,,2006,64.500
+Kerala,Alappuzha,56.370,17,17,,2006,64.500
+Kerala,Ernakulam,45.409,27,27,,2006,64.500
+Kerala,Idukki,36.516,39,39,,2006,64.500
+Kerala,Kannur,41.907,66,66,,2006,64.500
+Kerala,Kasaragod,47.254,60,60,,2006,64.500
+Kerala,Kollam,50.939,10,10,,2006,64.500
+Kerala,Kottayam,45.710,29,29,,2006,64.500
+Kerala,Kozhikode,56.898,22,22,,2006,64.500
+Kerala,Malappuram,52.922,22,22,,2006,64.500
+Kerala,Palakkad,64.874,13,13,,2006,64.500
+Kerala,Pathanamthitta,37.784,29,29,,2006,64.500
+Kerala,Thiruvananthapuram,79.323,3,3,,2006,64.500
+Kerala,Thrissur,41.191,44,44,,2006,64.500
+Kerala,Wayanad,56.812,16,16,,2006,64.500
+Maharashtra,Kolhapur,64.651,33,33,,2006,64.500
+Maharashtra,Raigarh,30.462,93,93,,2006,64.500
+Maharashtra,Ratnagiri,42.774,92,92,,2006,64.500
+Maharashtra,Satara,78.770,10,10,,2006,64.500
+Maharashtra,Sindhudurg,32.668,108,108,,2006,64.500
+Tamil Nadu,Coimbatore,48.205,11,11,,2006,64.500
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2006,64.500
+Tamil Nadu,The Nilgiris,51.645,9,9,,2006,64.500
+Tamil Nadu,Theni,70.604,1,1,,2006,64.500
+Tamil Nadu,Tirunelveli,61.061,2,2,,2006,64.500
+Goa,North Goa,83.818,22,22,,2006,115.600
+Goa,South Goa,71.416,24,24,,2006,115.600
+Karnataka,Chikmagalur,95.104,7,7,,2006,115.600
+Karnataka,Dakshina Kannada,93.168,12,12,,2006,115.600
+Karnataka,Hassan,,0,,no IMD event in training,2006,115.600
+Karnataka,Kodagu,60.993,18,18,,2006,115.600
+Karnataka,Shimoga,92.045,17,17,,2006,115.600
+Karnataka,Udupi,87.886,26,26,,2006,115.600
+Karnataka,Uttara Kannada,65.143,45,45,,2006,115.600
+Kerala,Alappuzha,83.327,4,4,,2006,115.600
+Kerala,Ernakulam,72.495,8,8,,2006,115.600
+Kerala,Idukki,53.697,10,10,,2006,115.600
+Kerala,Kannur,73.241,17,17,,2006,115.600
+Kerala,Kasaragod,95.777,6,6,,2006,115.600
+Kerala,Kollam,76.938,2,2,,2006,115.600
+Kerala,Kottayam,65.369,10,10,,2006,115.600
+Kerala,Kozhikode,85.942,4,4,,2006,115.600
+Kerala,Malappuram,106.868,3,3,,2006,115.600
+Kerala,Palakkad,,0,,no IMD event in training,2006,115.600
+Kerala,Pathanamthitta,50.634,11,11,,2006,115.600
+Kerala,Thiruvananthapuram,,0,,no IMD event in training,2006,115.600
+Kerala,Thrissur,73.431,11,11,,2006,115.600
+Kerala,Wayanad,83.394,2,2,,2006,115.600
+Maharashtra,Kolhapur,125.332,6,6,,2006,115.600
+Maharashtra,Raigarh,71.460,37,37,,2006,115.600
+Maharashtra,Ratnagiri,84.756,35,35,,2006,115.600
+Maharashtra,Satara,,0,,no IMD event in training,2006,115.600
+Maharashtra,Sindhudurg,79.313,37,37,,2006,115.600
+Tamil Nadu,Coimbatore,94.238,1,1,,2006,115.600
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2006,115.600
+Tamil Nadu,The Nilgiris,,0,,no IMD event in training,2006,115.600
+Tamil Nadu,Theni,,0,,no IMD event in training,2006,115.600
+Tamil Nadu,Tirunelveli,,0,,no IMD event in training,2006,115.600
+Goa,North Goa,33.361,110,110,,2007,64.500
+Goa,South Goa,33.021,111,111,,2007,64.500
+Karnataka,Chikmagalur,61.825,39,39,,2007,64.500
+Karnataka,Dakshina Kannada,44.898,95,95,,2007,64.500
+Karnataka,Hassan,80.326,7,7,,2007,64.500
+Karnataka,Kodagu,39.194,71,71,,2007,64.500
+Karnataka,Shimoga,45.039,85,85,,2007,64.500
+Karnataka,Udupi,42.177,126,126,,2007,64.500
+Karnataka,Uttara Kannada,30.494,165,165,,2007,64.500
+Kerala,Alappuzha,58.432,20,20,,2007,64.500
+Kerala,Ernakulam,49.930,31,31,,2007,64.500
+Kerala,Idukki,38.491,44,44,,2007,64.500
+Kerala,Kannur,42.921,84,84,,2007,64.500
+Kerala,Kasaragod,45.242,81,81,,2007,64.500
+Kerala,Kollam,50.939,12,12,,2007,64.500
+Kerala,Kottayam,47.689,35,35,,2007,64.500
+Kerala,Kozhikode,56.898,30,30,,2007,64.500
+Kerala,Malappuram,61.085,25,25,,2007,64.500
+Kerala,Palakkad,66.754,15,15,,2007,64.500
+Kerala,Pathanamthitta,39.265,35,35,,2007,64.500
+Kerala,Thiruvananthapuram,79.323,3,3,,2007,64.500
+Kerala,Thrissur,45.114,51,51,,2007,64.500
+Kerala,Wayanad,63.782,17,17,,2007,64.500
+Maharashtra,Kolhapur,54.503,49,49,,2007,64.500
+Maharashtra,Raigarh,31.793,132,132,,2007,64.500
+Maharashtra,Ratnagiri,41.990,126,126,,2007,64.500
+Maharashtra,Satara,72.067,14,14,,2007,64.500
+Maharashtra,Sindhudurg,34.133,136,136,,2007,64.500
+Tamil Nadu,Coimbatore,51.506,12,12,,2007,64.500
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2007,64.500
+Tamil Nadu,The Nilgiris,56.294,9,9,,2007,64.500
+Tamil Nadu,Theni,70.604,1,1,,2007,64.500
+Tamil Nadu,Tirunelveli,61.061,2,2,,2007,64.500
+Goa,North Goa,83.886,27,27,,2007,115.600
+Goa,South Goa,75.056,31,31,,2007,115.600
+Karnataka,Chikmagalur,101.802,8,8,,2007,115.600
+Karnataka,Dakshina Kannada,89.808,22,22,,2007,115.600
+Karnataka,Hassan,,0,,no IMD event in training,2007,115.600
+Karnataka,Kodagu,64.782,22,22,,2007,115.600
+Karnataka,Shimoga,94.196,19,19,,2007,115.600
+Karnataka,Udupi,90.562,31,31,,2007,115.600
+Karnataka,Uttara Kannada,65.143,57,57,,2007,115.600
+Kerala,Alappuzha,83.327,4,4,,2007,115.600
+Kerala,Ernakulam,74.166,8,8,,2007,115.600
+Kerala,Idukki,59.174,11,11,,2007,115.600
+Kerala,Kannur,77.487,21,21,,2007,115.600
+Kerala,Kasaragod,95.777,11,11,,2007,115.600
+Kerala,Kollam,76.938,2,2,,2007,115.600
+Kerala,Kottayam,69.646,10,10,,2007,115.600
+Kerala,Kozhikode,88.717,6,6,,2007,115.600
+Kerala,Malappuram,106.868,3,3,,2007,115.600
+Kerala,Palakkad,,0,,no IMD event in training,2007,115.600
+Kerala,Pathanamthitta,53.964,12,12,,2007,115.600
+Kerala,Thiruvananthapuram,,0,,no IMD event in training,2007,115.600
+Kerala,Thrissur,77.849,12,12,,2007,115.600
+Kerala,Wayanad,103.347,2,2,,2007,115.600
+Maharashtra,Kolhapur,103.356,9,9,,2007,115.600
+Maharashtra,Raigarh,71.572,48,48,,2007,115.600
+Maharashtra,Ratnagiri,79.313,49,49,,2007,115.600
+Maharashtra,Satara,,0,,no IMD event in training,2007,115.600
+Maharashtra,Sindhudurg,80.730,43,43,,2007,115.600
+Tamil Nadu,Coimbatore,94.238,1,1,,2007,115.600
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2007,115.600
+Tamil Nadu,The Nilgiris,,0,,no IMD event in training,2007,115.600
+Tamil Nadu,Theni,,0,,no IMD event in training,2007,115.600
+Tamil Nadu,Tirunelveli,,0,,no IMD event in training,2007,115.600
+Goa,North Goa,30.141,143,143,,2008,64.500
+Goa,South Goa,32.147,140,140,,2008,64.500
+Karnataka,Chikmagalur,51.266,61,61,,2008,64.500
+Karnataka,Dakshina Kannada,44.898,117,117,,2008,64.500
+Karnataka,Hassan,73.015,12,12,,2008,64.500
+Karnataka,Kodagu,39.884,80,80,,2008,64.500
+Karnataka,Shimoga,41.667,109,109,,2008,64.500
+Karnataka,Udupi,37.564,168,168,,2008,64.500
+Karnataka,Uttara Kannada,29.682,208,208,,2008,64.500
+Kerala,Alappuzha,57.021,25,25,,2008,64.500
+Kerala,Ernakulam,48.782,41,41,,2008,64.500
+Kerala,Idukki,39.068,54,54,,2008,64.500
+Kerala,Kannur,42.632,99,99,,2008,64.500
+Kerala,Kasaragod,46.410,94,94,,2008,64.500
+Kerala,Kollam,49.346,17,17,,2008,64.500
+Kerala,Kottayam,46.350,43,43,,2008,64.500
+Kerala,Kozhikode,54.182,44,44,,2008,64.500
+Kerala,Malappuram,56.950,32,32,,2008,64.500
+Kerala,Palakkad,64.874,20,20,,2008,64.500
+Kerala,Pathanamthitta,39.226,43,43,,2008,64.500
+Kerala,Thiruvananthapuram,76.885,4,4,,2008,64.500
+Kerala,Thrissur,46.407,59,59,,2008,64.500
+Kerala,Wayanad,53.146,26,26,,2008,64.500
+Maharashtra,Kolhapur,50.682,74,74,,2008,64.500
+Maharashtra,Raigarh,33.944,165,165,,2008,64.500
+Maharashtra,Ratnagiri,43.471,154,154,,2008,64.500
+Maharashtra,Satara,70.178,22,22,,2008,64.500
+Maharashtra,Sindhudurg,35.056,166,166,,2008,64.500
+Tamil Nadu,Coimbatore,44.889,18,18,,2008,64.500
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2008,64.500
+Tamil Nadu,The Nilgiris,56.212,13,13,,2008,64.500
+Tamil Nadu,Theni,70.604,1,1,,2008,64.500
+Tamil Nadu,Tirunelveli,67.359,3,3,,2008,64.500
+Goa,North Goa,79.570,37,37,,2008,115.600
+Goa,South Goa,71.416,39,39,,2008,115.600
+Karnataka,Chikmagalur,91.380,15,15,,2008,115.600
+Karnataka,Dakshina Kannada,90.771,25,25,,2008,115.600
+Karnataka,Hassan,103.534,1,1,,2008,115.600
+Karnataka,Kodagu,64.782,24,24,,2008,115.600
+Karnataka,Shimoga,92.654,26,26,,2008,115.600
+Karnataka,Udupi,86.011,44,44,,2008,115.600
+Karnataka,Uttara Kannada,61.911,74,74,,2008,115.600
+Kerala,Alappuzha,76.780,5,5,,2008,115.600
+Kerala,Ernakulam,72.944,11,11,,2008,115.600
+Kerala,Idukki,62.068,13,13,,2008,115.600
+Kerala,Kannur,80.817,24,24,,2008,115.600
+Kerala,Kasaragod,98.395,12,12,,2008,115.600
+Kerala,Kollam,76.938,2,2,,2008,115.600
+Kerala,Kottayam,69.100,11,11,,2008,115.600
+Kerala,Kozhikode,82.974,12,12,,2008,115.600
+Kerala,Malappuram,106.868,5,5,,2008,115.600
+Kerala,Palakkad,114.527,1,1,,2008,115.600
+Kerala,Pathanamthitta,54.145,13,13,,2008,115.600
+Kerala,Thiruvananthapuram,,0,,no IMD event in training,2008,115.600
+Kerala,Thrissur,77.849,15,15,,2008,115.600
+Kerala,Wayanad,79.334,7,7,,2008,115.600
+Maharashtra,Kolhapur,103.356,14,14,,2008,115.600
+Maharashtra,Raigarh,71.572,64,64,,2008,115.600
+Maharashtra,Ratnagiri,82.867,62,62,,2008,115.600
+Maharashtra,Satara,182.442,2,2,,2008,115.600
+Maharashtra,Sindhudurg,75.094,57,57,,2008,115.600
+Tamil Nadu,Coimbatore,71.360,2,2,,2008,115.600
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2008,115.600
+Tamil Nadu,The Nilgiris,,0,,no IMD event in training,2008,115.600
+Tamil Nadu,Theni,,0,,no IMD event in training,2008,115.600
+Tamil Nadu,Tirunelveli,,0,,no IMD event in training,2008,115.600
+Goa,North Goa,29.751,179,179,,2009,64.500
+Goa,South Goa,30.327,186,186,,2009,64.500
+Karnataka,Chikmagalur,50.951,77,77,,2009,64.500
+Karnataka,Dakshina Kannada,42.491,156,156,,2009,64.500
+Karnataka,Hassan,55.306,23,23,,2009,64.500
+Karnataka,Kodagu,38.692,109,109,,2009,64.500
+Karnataka,Shimoga,39.890,144,144,,2009,64.500
+Karnataka,Udupi,36.755,207,207,,2009,64.500
+Karnataka,Uttara Kannada,29.067,264,264,,2009,64.500
+Kerala,Alappuzha,56.370,31,31,,2009,64.500
+Kerala,Ernakulam,49.666,46,46,,2009,64.500
+Kerala,Idukki,42.138,56,56,,2009,64.500
+Kerala,Kannur,38.293,140,140,,2009,64.500
+Kerala,Kasaragod,42.700,134,134,,2009,64.500
+Kerala,Kollam,49.298,19,19,,2009,64.500
+Kerala,Kottayam,48.521,47,47,,2009,64.500
+Kerala,Kozhikode,55.079,48,48,,2009,64.500
+Kerala,Malappuram,61.085,35,35,,2009,64.500
+Kerala,Palakkad,64.874,23,23,,2009,64.500
+Kerala,Pathanamthitta,40.445,45,45,,2009,64.500
+Kerala,Thiruvananthapuram,79.323,4,4,,2009,64.500
+Kerala,Thrissur,48.469,63,63,,2009,64.500
+Kerala,Wayanad,60.839,26,26,,2009,64.500
+Maharashtra,Kolhapur,52.154,90,90,,2009,64.500
+Maharashtra,Raigarh,32.720,214,214,,2009,64.500
+Maharashtra,Ratnagiri,43.662,198,198,,2009,64.500
+Maharashtra,Satara,60.362,61,61,,2009,64.500
+Maharashtra,Sindhudurg,36.081,200,200,,2009,64.500
+Tamil Nadu,Coimbatore,50.246,18,18,,2009,64.500
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2009,64.500
+Tamil Nadu,The Nilgiris,57.741,13,13,,2009,64.500
+Tamil Nadu,Theni,70.604,1,1,,2009,64.500
+Tamil Nadu,Tirunelveli,74.577,3,3,,2009,64.500
+Goa,North Goa,74.364,51,51,,2009,115.600
+Goa,South Goa,62.310,63,63,,2009,115.600
+Karnataka,Chikmagalur,96.987,17,17,,2009,115.600
+Karnataka,Dakshina Kannada,82.386,38,38,,2009,115.600
+Karnataka,Hassan,111.193,2,2,,2009,115.600
+Karnataka,Kodagu,62.007,36,36,,2009,115.600
+Karnataka,Shimoga,91.004,37,37,,2009,115.600
+Karnataka,Udupi,81.908,59,59,,2009,115.600
+Karnataka,Uttara Kannada,59.750,100,100,,2009,115.600
+Kerala,Alappuzha,83.922,5,5,,2009,115.600
+Kerala,Ernakulam,76.941,12,12,,2009,115.600
+Kerala,Idukki,65.426,13,13,,2009,115.600
+Kerala,Kannur,73.241,39,39,,2009,115.600
+Kerala,Kasaragod,84.585,25,25,,2009,115.600
+Kerala,Kollam,76.938,3,3,,2009,115.600
+Kerala,Kottayam,72.343,11,11,,2009,115.600
+Kerala,Kozhikode,88.173,12,12,,2009,115.600
+Kerala,Malappuram,106.868,6,6,,2009,115.600
+Kerala,Palakkad,114.527,2,2,,2009,115.600
+Kerala,Pathanamthitta,60.438,13,13,,2009,115.600
+Kerala,Thiruvananthapuram,,0,,no IMD event in training,2009,115.600
+Kerala,Thrissur,77.849,16,16,,2009,115.600
+Kerala,Wayanad,86.685,7,7,,2009,115.600
+Maharashtra,Kolhapur,105.807,18,18,,2009,115.600
+Maharashtra,Raigarh,68.719,94,94,,2009,115.600
+Maharashtra,Ratnagiri,75.507,85,85,,2009,115.600
+Maharashtra,Satara,83.767,21,21,,2009,115.600
+Maharashtra,Sindhudurg,75.470,72,72,,2009,115.600
+Tamil Nadu,Coimbatore,94.238,2,2,,2009,115.600
+Tamil Nadu,Kanniyakumari,,0,,no IMD event in training,2009,115.600
+Tamil Nadu,The Nilgiris,,0,,no IMD event in training,2009,115.600
+Tamil Nadu,Theni,,0,,no IMD event in training,2009,115.600
+Tamil Nadu,Tirunelveli,,0,,no IMD event in training,2009,115.600

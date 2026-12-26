@@ -14,7 +14,7 @@ Checked on 25 December 2026. "Read" means the page or file itself was opened. "E
 | [Earth Engine copy of the IMD data](https://developers.google.com/earth-engine/datasets/catalog/IMD_RAINFALL) | **Date label marks the end of the 24 hours**, 03 UTC to 03 UTC; gauge density varies | Non-commercial; acknowledge IMD; cite Pai et al. (2014) | Read |
 | [IMDLIB](https://github.com/iamsaswata/imdlib) | Version 0.4.0 installs; `imd.load('rain', y1, y2)`; missing values become NaN | MIT (the code, not the data) | Read; library installed, data not downloaded |
 | [DataMeet districts](https://github.com/datameet/maps/tree/master/Districts) | 641 districts, EPSG:4326; all 14 Kerala and 19 helper names match `config.py` | CC BY 2.5 India | Downloaded and tested |
-| [ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model) | 60 arc-second NetCDF offered; DOI 10.25921/fd45-gt74 | CC0 1.0 | Excerpt |
+| [ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model) | 60 arc-second surface height; DOI 10.25921/fd45-gt74. Our region was cut out by NOAA's OPeNDAP server (`scripts/get_etopo.py`): 960 x 840 points, metres above EGM2008 | CC0 1.0 | Page: excerpt. Data: downloaded and checked, 2026-12-26 |
 | [IMD rainfall categories](https://internal.imd.gov.in/press_release/20240830_pr_3225.pdf) | 64.5, 115.6 and 204.5 mm limits | Not needed | Excerpt |
 
 **District files:** `https://raw.githubusercontent.com/datameet/maps/master/Districts/Census_2011/2011_Dist.shp` (also `.shx`, `.dbf`, `.prj`). Name column `DISTRICT`, state column `ST_NM`.

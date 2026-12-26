@@ -8,7 +8,7 @@ Turns past weather forecasts into the chance of heavy rain (gridded rainfall of 
 | 115.6 mm or more (very heavy) | Secondary, limited evidence |
 | 204.5 mm or more (extremely heavy) | Counts only, no miss-rate target |
 
-**Status:** Phases 1, 1B, 2 and 3 done. Gate A passed at 64.5 mm. Gate B passed on a four-month forecast pilot. The full forecast download is complete except one start date, 2006-09-15, which NOAA cannot supply in full. No model has been trained.
+**Status:** Phases 1, 1B, 2, 3 and 4 done. Gate A passed at 64.5 mm. Gate B passed on a four-month forecast pilot. The full forecast download is complete except one start date, 2006-09-15, which NOAA cannot supply in full. The model table has 80,487 rows. No model has been trained.
 
 ## Set up
 
@@ -36,7 +36,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
    pytest -q
    git init
    ```
-   Expect 116 passed. Without the `truth` extra, one is skipped.
+   Expect 140 passed. Without the `truth` extra, one is skipped.
 4. Start Claude Code, type `/` and check that the eight project skills are listed.
 5. Open `docs/PROMPTS.md`. Paste **one phase at a time**, starting with Phase 0.
 
@@ -50,6 +50,7 @@ Use Windows or WSL, but not a OneDrive folder. Python 3.11 or newer is needed.
 | `docs/PROMPTS.md` | Prompts for phases 0 to 11 (plus 1B), each with its own checks |
 | `docs/SOURCES.md` | Every source, what was confirmed, and what was not |
 | `docs/DECISIONS.md` | Log of choices, so you can explain them later |
+| `docs/DATA_DICTIONARY.md` | Every column of the model table, and when it is known |
 | `.claude/skills/` | Eight skills for downloads, dates, rainfall records, leakage, scoring, alerts, final test and phase checks |
 | `src/kerala_rain/`, `tests/` | Tested starter code |
 
