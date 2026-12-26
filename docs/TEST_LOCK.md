@@ -1,6 +1,6 @@
 # Lock file for the final test (2010-2019)
 
-**State: DRAFT. The owner's decisions are in; the 2010-2019 extra fields are not downloaded yet. The test has not been run. No model result for 2010-2019 exists.**
+**State: DRAFT. The owner's decisions are in; the 2010-2019 extra fields are downloaded and built, with no source gap. The test has not been run. No model result for 2010-2019 exists.**
 
 Everything below was chosen on 2006-2009. Once the state line says LOCKED, only the table below and the result may be filled in.
 
@@ -68,6 +68,22 @@ Soft labels, soft labels with borrowing, and "all 33 equal" are **not** run. The
 
 **No secondary result can change the main model, the main target or the alert weights.**
 
+### How the results will be judged (owner's rules, 2026-12-26, before any 2010-2019 result)
+
+**Rule 1. IMD decides comparison 1.** The main verdict on the Brier score at 64.5 mm comes from IMD. The IMERG result is always reported beside it, whatever it shows, as a check on whether the conclusion holds.
+
+**Rule 2. Wording for the 10% target,** given separately for IMD and for IMERG:
+
+| Wording | When | Label in `alert_targets.csv` |
+|---|---|---|
+| **met** | The measured miss rate is 10% or less | at or below target |
+| **above target, not clearly** | It is over 10%, but the 95% interval includes 10% | above target, but not clearly |
+| **clearly missed** | The whole 95% interval is above 10% | clearly above target |
+
+The measured miss rate is the one per episode (section 3), over 2010-2019, and the interval is the wider of the 1-week and 2-week ones (section 6). Alert days and false alarms are always shown beside the wording. "Met" describes these years; it is not a guarantee.
+
+**Rule 3. Everything planned is reported,** even if the main model loses or misses the target. Nothing is retuned or rerun because of a disappointing result.
+
 ## 6. Measures and tables
 
 - Brier skill against climatology and the corrected forecast; average precision beside the event rate; reliability with counts (fewer than 20 cases = weak evidence)
@@ -92,13 +108,13 @@ Known before the test: the extra fields passed their rule by only 0.000013 in Br
 
 `scripts/final_test.py` runs all of the above. Without `--unlock` it only rehearses on 2006-2009. The rehearsal of 2026-12-26 gave the saved Phase 5, 6 and 7 numbers again (`reports/final_rehearsal.csv`).
 
-It refuses to open 2010-2019 unless all of these hold: the exact phrase is given, the state line above says LOCKED, a commit ID is filled in, the code is identical to that commit with nothing uncommitted, the 2010-2019 extra fields are built, and the test has not been started before.
+It refuses to open 2010-2019 unless all of these hold: the exact phrase is given, the state line above no longer says it is a draft (the owner changes it to LOCKED), a commit ID is filled in, the code is identical to that commit with nothing uncommitted, the 2010-2019 extra fields are built, and the test has not been started before.
 
 It writes `reports/final/started.txt` before the first fit. If the run crashes, record the reason here before that file is removed.
 
 ## 9. Still to do before unlocking
 
-1. Download: `python scripts/get_extra.py --test-years` until it says DONE. If NOAA lacks a file, record it in `extra_fields.EXTRA_GAPS` and `docs/DECISIONS.md` before any result is seen
-2. Build: `python scripts/build_extra.py --test-years`
-3. Rehearse again, run the tests, ruff and the leakage audits; none may fail
+1. **Done 2026-12-26 (1,220 of 1,220 dates).** Download: `python scripts/get_extra.py --test-years` until it says DONE. If NOAA lacks a file, record it in `extra_fields.EXTRA_GAPS` and `docs/DECISIONS.md` before any result is seen
+2. **Done 2026-12-26 (17,080 rows, no gap).** Build: `python scripts/build_extra.py --test-years`
+3. **Done 2026-12-26, nothing failed.** Rehearse again, run the tests, ruff and the leakage audits; none may fail
 4. The owner commits the code, fills in the commit ID, and changes the state line to LOCKED
