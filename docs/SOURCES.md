@@ -53,11 +53,10 @@ Do not upload raw IMD data to GitHub. Share the download script instead.
 | [GEFS post-processing for India, 2021](https://www.sciencedirect.com/science/article/abs/pii/S0022169421004789) | Shows that correcting Indian rain forecasts is not new | Excerpt |
 | [GEFSv12 monsoon skill, 2022](https://journals.ametsoc.org/view/journals/wefo/37/7/WAF-D-21-0184.1.xml) | Same reforecast data, evaluated over India | Excerpt |
 | [WeatherEx Kerala evaluation, arXiv:2608.08563](https://arxiv.org/abs/2608.08563) | Recent Kerala system; one event; no probabilities reported | Read through a page summary |
-| [Claude Code skills](https://code.claude.com/docs/en/skills) | Folder and header format used here | Read |
 
 ## Not confirmed: check these yourself
 
-1. **No real rainfall or forecast file was opened** while making this pack. Phases 1 and 2 do that.
+1. **No real rainfall or forecast file was opened** while planning this project. Phases 1 and 2 do that.
 2. Resolved in Phase 2: the `.idx` text is what `parse_idx` expects, for example `10:4029382:d=2005070100:APCP:surface:24-30 hour acc fcst:ENS=low-res ctl`. Real lines are now in `tests/test_gefs.py`.
 3. How long after 00 UTC a GEFS run becomes available. Needed before claiming a real notice time.
 4. Resolved in Phase 2: lead 2 needs about 22 GB, close to the 25 GB estimate; leads 2 and 3 need about 41 GB (`reports/gefs_projection.csv`).
