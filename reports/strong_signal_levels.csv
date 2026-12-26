@@ -1,0 +1,17 @@
+threshold_mm,model,evaluate,alert_level,calibration_events,calibration_episodes,weighted_evidence,evidence_needed,enough_evidence,rule,label
+64.500000,with moisture and wind,2006,0.011477,319,30,30.000000,10,True,Signal (today's level),added after the final test
+64.500000,with moisture and wind,2007,0.011064,423,29,29.000000,10,True,Signal (today's level),added after the final test
+64.500000,with moisture and wind,2008,0.017770,553,29,29.000000,10,True,Signal (today's level),added after the final test
+64.500000,with moisture and wind,2009,0.015000,568,32,32.000000,10,True,Signal (today's level),added after the final test
+64.500000,with moisture and wind,2006,0.500000,319,30,30.000000,10,True,"A, fixed chance",added after the final test
+64.500000,with moisture and wind,2006,0.244425,319,30,30.000000,10,True,"B, limited days",added after the final test
+64.500000,with moisture and wind,2006,0.350000,319,30,30.000000,10,True,"C, half must be right",added after the final test
+64.500000,with moisture and wind,2007,0.500000,423,29,29.000000,10,True,"A, fixed chance",added after the final test
+64.500000,with moisture and wind,2007,0.312262,423,29,29.000000,10,True,"B, limited days",added after the final test
+64.500000,with moisture and wind,2007,0.350000,423,29,29.000000,10,True,"C, half must be right",added after the final test
+64.500000,with moisture and wind,2008,0.500000,553,29,29.000000,10,True,"A, fixed chance",added after the final test
+64.500000,with moisture and wind,2008,0.333833,553,29,29.000000,10,True,"B, limited days",added after the final test
+64.500000,with moisture and wind,2008,0.300000,553,29,29.000000,10,True,"C, half must be right",added after the final test
+64.500000,with moisture and wind,2009,0.500000,568,32,32.000000,10,True,"A, fixed chance",added after the final test
+64.500000,with moisture and wind,2009,0.279686,568,32,32.000000,10,True,"B, limited days",added after the final test
+64.500000,with moisture and wind,2009,0.250000,568,32,32.000000,10,True,"C, half must be right",added after the final test

@@ -1,0 +1,4 @@
+rule,false_alarm_ratio,episodes_hit,passes,miss_rate_by_episode,picked,frozen_level,label
+"A, fixed chance",0.269430,13,True,0.930915,False,,added after the final test
+"B, limited days",0.481990,20,True,0.821578,True,0.298479,added after the final test
+"C, half must be right",0.443359,19,True,0.845845,False,,added after the final test

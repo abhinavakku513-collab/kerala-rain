@@ -1,0 +1,13 @@
+threshold_mm,rule,events,missed,episodes,event_seen_by,miss_rate,label
+64.500000,"A, fixed chance",350,249,44,both records,0.711429,added after the final test
+64.500000,"B, limited days",350,163,44,both records,0.465714,added after the final test
+64.500000,"C, half must be right",350,168,44,both records,0.480000,added after the final test
+64.500000,Signal (today's level),350,5,44,both records,0.014286,added after the final test
+64.500000,"A, fixed chance",392,352,50,IMD only,0.897959,added after the final test
+64.500000,"B, limited days",392,277,50,IMD only,0.706633,added after the final test
+64.500000,"C, half must be right",392,289,50,IMD only,0.737245,added after the final test
+64.500000,Signal (today's level),392,14,50,IMD only,0.035714,added after the final test
+64.500000,"A, fixed chance",271,257,53,IMERG only,0.948339,added after the final test
+64.500000,"B, limited days",271,213,53,IMERG only,0.785978,added after the final test
+64.500000,"C, half must be right",271,230,53,IMERG only,0.848708,added after the final test
+64.500000,Signal (today's level),271,36,53,IMERG only,0.132841,added after the final test
