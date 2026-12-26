@@ -1,0 +1,2 @@
+model,threshold_mm,target,weights_chosen,equal_miss_rate_by_episode,equal_false_alarm_ratio,recency_miss_rate_by_episode,recency_false_alarm_ratio,evidence
+with moisture and wind,64.500000,0.100000,equal,0.065385,0.819205,0.065385,0.822577,main

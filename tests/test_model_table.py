@@ -11,6 +11,7 @@ from shapely.geometry import box
 
 from kerala_rain import model_table as mt
 from kerala_rain import split_features as sf
+from kerala_rain.extra_fields import EXTRA_FEATURES
 from kerala_rain.gefs import LATS, LONS
 from kerala_rain.gefs_index import MEMBERS
 from kerala_rain.observations import ROOT
@@ -117,7 +118,7 @@ def test_no_trained_value_or_target_is_a_feature():
 def test_dictionary_lists_exactly_the_columns():
     text = (ROOT / "docs" / "DATA_DICTIONARY.md").read_text(encoding="utf-8")
     listed = [name.strip("`") for line in text.splitlines() if line.startswith("| `") for name in line.split("|")[1].split()]
-    assert sorted(listed) == sorted(mt.COLUMNS)
+    assert sorted(listed) == sorted([*mt.COLUMNS, *EXTRA_FEATURES])  # the last three live in extra_features.parquet
 
 
 # ---- forecast features ----

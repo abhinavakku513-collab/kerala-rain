@@ -8,7 +8,7 @@ Turns past weather forecasts into the chance of heavy rain (gridded rainfall of 
 | 115.6 mm or more (very heavy) | Secondary, limited evidence |
 | 204.5 mm or more (extremely heavy) | Counts only, no miss-rate target |
 
-**Status:** Phases 1, 1B, 2, 3 and 4 done. Gate A passed at 64.5 mm. Gate B passed on a four-month forecast pilot. The full forecast download is complete except one start date, 2006-09-15, which NOAA cannot supply in full. The model table has 80,487 rows. No model has been trained.
+**Status:** Phases 0 to 7 done on development years (2006-2009); 2010-2019 is still locked. The plan for the one final test is in `docs/TEST_LOCK.md`. Gate A passed at 64.5 mm. Gate B passed on a four-month forecast pilot. The full forecast download is complete except one start date, 2006-09-15, which NOAA cannot supply in full. The model table has 80,487 rows.
 
 ## Set up
 

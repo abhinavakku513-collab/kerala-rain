@@ -1,0 +1,157 @@
+threshold_mm,rule,events,missed,episodes,event_seen_by,miss_rate,evidence
+64.500000,"LightGBM, chance at least 50%",350,249,44,both records,0.711429,main
+64.500000,"LightGBM, equal, 10% target",350,6,44,both records,0.017143,main
+64.500000,"LightGBM, equal, 20% target",350,20,44,both records,0.057143,main
+64.500000,"LightGBM, equal, 30% target",350,32,44,both records,0.091429,main
+64.500000,"LightGBM, equal, 5% target",350,1,44,both records,0.002857,main
+64.500000,"LightGBM, recency, 10% target",350,7,44,both records,0.020000,main
+64.500000,"LightGBM, recency, 20% target",350,20,44,both records,0.057143,main
+64.500000,"LightGBM, recency, 30% target",350,33,44,both records,0.094286,main
+64.500000,"LightGBM, recency, 5% target",350,1,44,both records,0.002857,main
+64.500000,alert every day,350,0,44,both records,0.000000,main
+64.500000,"corrected forecast, chance at least 50%",350,264,44,both records,0.754286,main
+64.500000,"corrected forecast, equal, 10% target",350,3,44,both records,0.008571,main
+64.500000,"corrected forecast, equal, 20% target",350,18,44,both records,0.051429,main
+64.500000,"corrected forecast, equal, 30% target",350,46,44,both records,0.131429,main
+64.500000,"corrected forecast, equal, 5% target",350,1,44,both records,0.002857,main
+64.500000,"corrected forecast, recency, 10% target",350,2,44,both records,0.005714,main
+64.500000,"corrected forecast, recency, 20% target",350,16,44,both records,0.045714,main
+64.500000,"corrected forecast, recency, 30% target",350,46,44,both records,0.131429,main
+64.500000,"corrected forecast, recency, 5% target",350,1,44,both records,0.002857,main
+64.500000,raw forecast average passes the limit,350,283,44,both records,0.808571,main
+64.500000,"with moisture and wind, chance at least 50%",350,249,44,both records,0.711429,main
+64.500000,"with moisture and wind, equal, 10% target",350,5,44,both records,0.014286,main
+64.500000,"with moisture and wind, equal, 20% target",350,20,44,both records,0.057143,main
+64.500000,"with moisture and wind, equal, 30% target",350,34,44,both records,0.097143,main
+64.500000,"with moisture and wind, equal, 5% target",350,1,44,both records,0.002857,main
+64.500000,"with moisture and wind, recency, 10% target",350,5,44,both records,0.014286,main
+64.500000,"with moisture and wind, recency, 20% target",350,20,44,both records,0.057143,main
+64.500000,"with moisture and wind, recency, 30% target",350,34,44,both records,0.097143,main
+64.500000,"with moisture and wind, recency, 5% target",350,1,44,both records,0.002857,main
+115.600000,"LightGBM, chance at least 50%",69,65,16,both records,0.942029,limited evidence
+115.600000,"LightGBM, equal, 10% target",69,0,16,both records,0.000000,limited evidence
+115.600000,"LightGBM, equal, 20% target",69,3,16,both records,0.043478,limited evidence
+115.600000,"LightGBM, equal, 30% target",69,5,16,both records,0.072464,limited evidence
+115.600000,"LightGBM, recency, 10% target",69,0,16,both records,0.000000,limited evidence
+115.600000,"LightGBM, recency, 20% target",69,2,16,both records,0.028986,limited evidence
+115.600000,"LightGBM, recency, 30% target",69,5,16,both records,0.072464,limited evidence
+115.600000,alert every day,69,0,16,both records,0.000000,limited evidence
+115.600000,"corrected forecast, chance at least 50%",69,65,16,both records,0.942029,limited evidence
+115.600000,"corrected forecast, equal, 10% target",69,0,16,both records,0.000000,limited evidence
+115.600000,"corrected forecast, equal, 20% target",69,2,16,both records,0.028986,limited evidence
+115.600000,"corrected forecast, equal, 30% target",69,6,16,both records,0.086957,limited evidence
+115.600000,"corrected forecast, recency, 10% target",69,0,16,both records,0.000000,limited evidence
+115.600000,"corrected forecast, recency, 20% target",69,2,16,both records,0.028986,limited evidence
+115.600000,"corrected forecast, recency, 30% target",69,5,16,both records,0.072464,limited evidence
+115.600000,raw forecast average passes the limit,69,67,16,both records,0.971014,limited evidence
+115.600000,"with moisture and wind, chance at least 50%",69,58,16,both records,0.840580,limited evidence
+115.600000,"with moisture and wind, equal, 10% target",69,0,16,both records,0.000000,limited evidence
+115.600000,"with moisture and wind, equal, 20% target",69,2,16,both records,0.028986,limited evidence
+115.600000,"with moisture and wind, equal, 30% target",69,4,16,both records,0.057971,limited evidence
+115.600000,"with moisture and wind, recency, 10% target",69,0,16,both records,0.000000,limited evidence
+115.600000,"with moisture and wind, recency, 20% target",69,2,16,both records,0.028986,limited evidence
+115.600000,"with moisture and wind, recency, 30% target",69,5,16,both records,0.072464,limited evidence
+64.500000,"LightGBM, chance at least 50%",392,353,50,IMD only,0.900510,main
+64.500000,"LightGBM, equal, 10% target",392,14,50,IMD only,0.035714,main
+64.500000,"LightGBM, equal, 20% target",392,45,50,IMD only,0.114796,main
+64.500000,"LightGBM, equal, 30% target",392,54,50,IMD only,0.137755,main
+64.500000,"LightGBM, equal, 5% target",392,5,50,IMD only,0.012755,main
+64.500000,"LightGBM, recency, 10% target",392,17,50,IMD only,0.043367,main
+64.500000,"LightGBM, recency, 20% target",392,43,50,IMD only,0.109694,main
+64.500000,"LightGBM, recency, 30% target",392,55,50,IMD only,0.140306,main
+64.500000,"LightGBM, recency, 5% target",392,1,50,IMD only,0.002551,main
+64.500000,alert every day,392,0,50,IMD only,0.000000,main
+64.500000,"corrected forecast, chance at least 50%",392,346,50,IMD only,0.882653,main
+64.500000,"corrected forecast, equal, 10% target",392,17,50,IMD only,0.043367,main
+64.500000,"corrected forecast, equal, 20% target",392,47,50,IMD only,0.119898,main
+64.500000,"corrected forecast, equal, 30% target",392,68,50,IMD only,0.173469,main
+64.500000,"corrected forecast, equal, 5% target",392,3,50,IMD only,0.007653,main
+64.500000,"corrected forecast, recency, 10% target",392,17,50,IMD only,0.043367,main
+64.500000,"corrected forecast, recency, 20% target",392,38,50,IMD only,0.096939,main
+64.500000,"corrected forecast, recency, 30% target",392,66,50,IMD only,0.168367,main
+64.500000,"corrected forecast, recency, 5% target",392,3,50,IMD only,0.007653,main
+64.500000,raw forecast average passes the limit,392,361,50,IMD only,0.920918,main
+64.500000,"with moisture and wind, chance at least 50%",392,352,50,IMD only,0.897959,main
+64.500000,"with moisture and wind, equal, 10% target",392,14,50,IMD only,0.035714,main
+64.500000,"with moisture and wind, equal, 20% target",392,45,50,IMD only,0.114796,main
+64.500000,"with moisture and wind, equal, 30% target",392,55,50,IMD only,0.140306,main
+64.500000,"with moisture and wind, equal, 5% target",392,5,50,IMD only,0.012755,main
+64.500000,"with moisture and wind, recency, 10% target",392,14,50,IMD only,0.035714,main
+64.500000,"with moisture and wind, recency, 20% target",392,43,50,IMD only,0.109694,main
+64.500000,"with moisture and wind, recency, 30% target",392,54,50,IMD only,0.137755,main
+64.500000,"with moisture and wind, recency, 5% target",392,3,50,IMD only,0.007653,main
+115.600000,"LightGBM, chance at least 50%",87,86,21,IMD only,0.988506,limited evidence
+115.600000,"LightGBM, equal, 10% target",87,3,21,IMD only,0.034483,limited evidence
+115.600000,"LightGBM, equal, 20% target",87,5,21,IMD only,0.057471,limited evidence
+115.600000,"LightGBM, equal, 30% target",87,9,21,IMD only,0.103448,limited evidence
+115.600000,"LightGBM, recency, 10% target",87,3,21,IMD only,0.034483,limited evidence
+115.600000,"LightGBM, recency, 20% target",87,5,21,IMD only,0.057471,limited evidence
+115.600000,"LightGBM, recency, 30% target",87,9,21,IMD only,0.103448,limited evidence
+115.600000,alert every day,87,0,21,IMD only,0.000000,limited evidence
+115.600000,"corrected forecast, chance at least 50%",87,83,21,IMD only,0.954023,limited evidence
+115.600000,"corrected forecast, equal, 10% target",87,3,21,IMD only,0.034483,limited evidence
+115.600000,"corrected forecast, equal, 20% target",87,6,21,IMD only,0.068966,limited evidence
+115.600000,"corrected forecast, equal, 30% target",87,13,21,IMD only,0.149425,limited evidence
+115.600000,"corrected forecast, recency, 10% target",87,3,21,IMD only,0.034483,limited evidence
+115.600000,"corrected forecast, recency, 20% target",87,6,21,IMD only,0.068966,limited evidence
+115.600000,"corrected forecast, recency, 30% target",87,15,21,IMD only,0.172414,limited evidence
+115.600000,raw forecast average passes the limit,87,87,21,IMD only,1.000000,limited evidence
+115.600000,"with moisture and wind, chance at least 50%",87,82,21,IMD only,0.942529,limited evidence
+115.600000,"with moisture and wind, equal, 10% target",87,1,21,IMD only,0.011494,limited evidence
+115.600000,"with moisture and wind, equal, 20% target",87,5,21,IMD only,0.057471,limited evidence
+115.600000,"with moisture and wind, equal, 30% target",87,11,21,IMD only,0.126437,limited evidence
+115.600000,"with moisture and wind, recency, 10% target",87,1,21,IMD only,0.011494,limited evidence
+115.600000,"with moisture and wind, recency, 20% target",87,5,21,IMD only,0.057471,limited evidence
+115.600000,"with moisture and wind, recency, 30% target",87,12,21,IMD only,0.137931,limited evidence
+64.500000,"LightGBM, chance at least 50%",271,248,53,IMERG only,0.915129,main
+64.500000,"LightGBM, equal, 10% target",271,34,53,IMERG only,0.125461,main
+64.500000,"LightGBM, equal, 20% target",271,77,53,IMERG only,0.284133,main
+64.500000,"LightGBM, equal, 30% target",271,94,53,IMERG only,0.346863,main
+64.500000,"LightGBM, equal, 5% target",271,15,53,IMERG only,0.055351,main
+64.500000,"LightGBM, recency, 10% target",271,34,53,IMERG only,0.125461,main
+64.500000,"LightGBM, recency, 20% target",271,73,53,IMERG only,0.269373,main
+64.500000,"LightGBM, recency, 30% target",271,95,53,IMERG only,0.350554,main
+64.500000,"LightGBM, recency, 5% target",271,5,53,IMERG only,0.018450,main
+64.500000,alert every day,271,0,53,IMERG only,0.000000,main
+64.500000,"corrected forecast, chance at least 50%",271,240,53,IMERG only,0.885609,main
+64.500000,"corrected forecast, equal, 10% target",271,35,53,IMERG only,0.129151,main
+64.500000,"corrected forecast, equal, 20% target",271,61,53,IMERG only,0.225092,main
+64.500000,"corrected forecast, equal, 30% target",271,104,53,IMERG only,0.383764,main
+64.500000,"corrected forecast, equal, 5% target",271,9,53,IMERG only,0.033210,main
+64.500000,"corrected forecast, recency, 10% target",271,35,53,IMERG only,0.129151,main
+64.500000,"corrected forecast, recency, 20% target",271,54,53,IMERG only,0.199262,main
+64.500000,"corrected forecast, recency, 30% target",271,101,53,IMERG only,0.372694,main
+64.500000,"corrected forecast, recency, 5% target",271,7,53,IMERG only,0.025830,main
+64.500000,raw forecast average passes the limit,271,248,53,IMERG only,0.915129,main
+64.500000,"with moisture and wind, chance at least 50%",271,257,53,IMERG only,0.948339,main
+64.500000,"with moisture and wind, equal, 10% target",271,36,53,IMERG only,0.132841,main
+64.500000,"with moisture and wind, equal, 20% target",271,72,53,IMERG only,0.265683,main
+64.500000,"with moisture and wind, equal, 30% target",271,94,53,IMERG only,0.346863,main
+64.500000,"with moisture and wind, equal, 5% target",271,16,53,IMERG only,0.059041,main
+64.500000,"with moisture and wind, recency, 10% target",271,33,53,IMERG only,0.121771,main
+64.500000,"with moisture and wind, recency, 20% target",271,69,53,IMERG only,0.254613,main
+64.500000,"with moisture and wind, recency, 30% target",271,95,53,IMERG only,0.350554,main
+64.500000,"with moisture and wind, recency, 5% target",271,7,53,IMERG only,0.025830,main
+115.600000,"LightGBM, chance at least 50%",96,96,30,IMERG only,1.000000,limited evidence
+115.600000,"LightGBM, equal, 10% target",96,9,30,IMERG only,0.093750,limited evidence
+115.600000,"LightGBM, equal, 20% target",96,33,30,IMERG only,0.343750,limited evidence
+115.600000,"LightGBM, equal, 30% target",96,44,30,IMERG only,0.458333,limited evidence
+115.600000,"LightGBM, recency, 10% target",96,9,30,IMERG only,0.093750,limited evidence
+115.600000,"LightGBM, recency, 20% target",96,33,30,IMERG only,0.343750,limited evidence
+115.600000,"LightGBM, recency, 30% target",96,44,30,IMERG only,0.458333,limited evidence
+115.600000,alert every day,96,0,30,IMERG only,0.000000,limited evidence
+115.600000,"corrected forecast, chance at least 50%",96,94,30,IMERG only,0.979167,limited evidence
+115.600000,"corrected forecast, equal, 10% target",96,14,30,IMERG only,0.145833,limited evidence
+115.600000,"corrected forecast, equal, 20% target",96,24,30,IMERG only,0.250000,limited evidence
+115.600000,"corrected forecast, equal, 30% target",96,44,30,IMERG only,0.458333,limited evidence
+115.600000,"corrected forecast, recency, 10% target",96,14,30,IMERG only,0.145833,limited evidence
+115.600000,"corrected forecast, recency, 20% target",96,24,30,IMERG only,0.250000,limited evidence
+115.600000,"corrected forecast, recency, 30% target",96,44,30,IMERG only,0.458333,limited evidence
+115.600000,raw forecast average passes the limit,96,94,30,IMERG only,0.979167,limited evidence
+115.600000,"with moisture and wind, chance at least 50%",96,94,30,IMERG only,0.979167,limited evidence
+115.600000,"with moisture and wind, equal, 10% target",96,4,30,IMERG only,0.041667,limited evidence
+115.600000,"with moisture and wind, equal, 20% target",96,36,30,IMERG only,0.375000,limited evidence
+115.600000,"with moisture and wind, equal, 30% target",96,44,30,IMERG only,0.458333,limited evidence
+115.600000,"with moisture and wind, recency, 10% target",96,4,30,IMERG only,0.041667,limited evidence
+115.600000,"with moisture and wind, recency, 20% target",96,35,30,IMERG only,0.364583,limited evidence
+115.600000,"with moisture and wind, recency, 30% target",96,43,30,IMERG only,0.447917,limited evidence

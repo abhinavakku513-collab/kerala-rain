@@ -9,15 +9,15 @@ from collections.abc import Callable, Iterator
 import numpy as np
 import pandas as pd
 
-from .alerts import choose_threshold, episode_loss
-from .config import SEED, TARGET_MISS_RATE
+from .alerts import ALWAYS_ALERT, choose_threshold, episode_loss, min_episodes
+from .config import MIN_GATE_EPISODES, SEED, TARGET_MISS_RATE
 from .episodes import label_episodes
 from .metrics import alert_scores, brier, brier_skill
 from .split_features import PLACE, imerg_limits
 from .splits import Split
 
 REPEATS = 2000
-CHUNK = 250        # repeats handled at once, to keep memory small
+CHUNK = 25         # repeats handled at once, small enough to stay in the processor cache
 ROW = ["target_label", *PLACE]
 
 
@@ -37,16 +37,25 @@ def add_events(predictions: pd.DataFrame, table: pd.DataFrame, splits: list[Spli
     return out
 
 
-def add_alerts(rows: pd.DataFrame, alpha: float = TARGET_MISS_RATE) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """(rows with an `alert` column, alert levels). Levels use IMD events of the calibration years only."""
+def add_alerts(rows: pd.DataFrame, alpha: float = TARGET_MISS_RATE, yearly_factor: float = 1.0) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(rows with an `alert` column, alert levels). Levels use IMD events of the calibration years only.
+
+    `yearly_factor` below 1 gives older years less weight: the newest calibration year weighs 1, the one before
+    `yearly_factor`, and so on. With too little weighted evidence the level is "always alert".
+    """
+    needed = max(MIN_GATE_EPISODES, min_episodes(alpha))
     parts, levels = [], []
     for (mm, model, year), group in rows.groupby(["threshold_mm", "model", "evaluate"]):
         hit = group[(group["role"] == "calibrate") & (group["imd"] == 1)]
         episode = hit["target_label"].map(label_episodes(hit["target_label"]))
-        level = choose_threshold(hit["chance"], episode, alpha)
+        ages = year - 1 - hit["target_label"].dt.year
+        weights = (yearly_factor ** ages).groupby(episode).first().to_dict()
+        evidence = sum(weights.values())
+        level = choose_threshold(hit["chance"], episode, alpha, weights) if evidence >= needed else ALWAYS_ALERT
         parts.append(group.assign(alert=group["chance"] >= level))
         levels.append({"threshold_mm": mm, "model": model, "evaluate": year, "alert_level": level,
-                       "calibration_events": len(hit), "calibration_episodes": episode.nunique()})
+                       "calibration_events": len(hit), "calibration_episodes": episode.nunique(),
+                       "weighted_evidence": evidence, "evidence_needed": needed, "enough_evidence": evidence >= needed})
     return pd.concat(parts, ignore_index=True), pd.DataFrame(levels)
 
 
@@ -56,6 +65,16 @@ def week_numbers(dates: pd.Series) -> np.ndarray:
     """0, 1, 2... for each calendar week (ISO year and week)."""
     iso = pd.DatetimeIndex(dates).isocalendar()
     return pd.factorize(iso["year"].to_numpy() * 100 + iso["week"].to_numpy(), sort=True)[0]
+
+
+def block_numbers(dates: pd.Series, weeks: int = 1, start: int = 0) -> np.ndarray:
+    """0, 1, 2... for each block of `weeks` calendar weeks, paired inside each year from that season's first week.
+
+    `start` = 1 leaves the first week on its own and pairs from the second. Blocks never join two years.
+    """
+    iso = pd.DatetimeIndex(dates).isocalendar().reset_index(drop=True).astype(int)
+    place = iso["week"] - iso.groupby("year")["week"].transform("min")
+    return pd.factorize(iso["year"] * 100 + (place + (weeks - start) % weeks) // weeks, sort=True)[0]
 
 
 def week_draws(weeks: int, repeats: int = REPEATS, seed: int = SEED) -> np.ndarray:
@@ -72,11 +91,12 @@ def average_precision(p: np.ndarray, y: np.ndarray, week: np.ndarray, draws: np.
     order = np.argsort(-p, kind="stable")
     p, y, week = p[order], y[order], week[order]
     last = np.r_[np.flatnonzero(np.diff(p)), len(p) - 1]  # tied chances are switched on together
+    inside = (week == np.arange(draws.shape[1])[:, None]).astype(float)
+    hits_by_week, alerts_by_week = (np.cumsum(inside * v, axis=1)[:, last] for v in (y, 1.0))  # counts so far, week by week
     out = []
     for start in range(0, len(draws), CHUNK):
-        weight = draws[start:start + CHUNK][:, week].astype(float)
-        hits = np.cumsum(weight * y, axis=1)[:, last]
-        alerts = np.cumsum(weight, axis=1)[:, last]
+        weight = draws[start:start + CHUNK].astype(float)
+        hits, alerts = weight @ hits_by_week, weight @ alerts_by_week
         with np.errstate(invalid="ignore", divide="ignore"):
             precision = np.where(alerts > 0, hits / alerts, 0.0)
             out.append((np.diff(hits, axis=1, prepend=0) * precision).sum(axis=1) / hits[:, -1])
@@ -103,12 +123,15 @@ def wide(rows: pd.DataFrame, column: str) -> pd.DataFrame:
     return out
 
 
-def score_group(rows: pd.DataFrame, record: str, references: tuple[str, str]) -> tuple[list[dict], list[dict]]:
-    """(scores by model, paired differences) for one rain limit, one set of evaluated rows and one record."""
+def score_group(rows: pd.DataFrame, record: str, references: tuple[str, str], block_weeks: int = 1) -> tuple[list[dict], list[dict]]:
+    """(scores by model, paired differences) for one rain limit, one set of evaluated rows and one record.
+
+    Intervals resample blocks of `block_weeks` calendar weeks. The `weeks` count is the number of blocks.
+    """
     chance, alert = wide(rows, "chance"), wide(rows, "alert").astype(bool)
     y = wide(rows, record).iloc[:, 0].to_numpy()
     dates = chance.index.to_frame(index=False)
-    week = week_numbers(dates["target_label"])
+    week = block_numbers(dates["target_label"], block_weeks)
     draws = week_draws(week.max() + 1)
     episode = dates["target_label"].map(label_episodes(dates.loc[y == 1, "target_label"]))
     counts = {"years": ", ".join(str(v) for v in sorted(dates["target_label"].dt.year.unique())), "district_days": len(y),
@@ -163,7 +186,7 @@ def record_views(rows: pd.DataFrame) -> Iterator[tuple[str, str, pd.DataFrame]]:
     yield "IMERG", "imerg", rows[fair]
 
 
-def score_all(rows: pd.DataFrame, scopes: list[Scope], references: tuple[str, str]) -> tuple[pd.DataFrame, pd.DataFrame]:
+def score_all(rows: pd.DataFrame, scopes: list[Scope], references: tuple[str, str], block_weeks: int = 1) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Every rain limit, scope and record. `rows` must be evaluated-year rows with events and alerts."""
     if not (rows["role"] == "evaluate").all():
         raise ValueError("calibration years must not be scored")
@@ -172,7 +195,7 @@ def score_all(rows: pd.DataFrame, scopes: list[Scope], references: tuple[str, st
         for scope, pick in scopes:
             for name, column, view in record_views(by_limit[pick(by_limit)]):
                 keys = {"threshold_mm": mm, "scope": scope, "record": name}
-                one, two = score_group(view, column, references)
+                one, two = score_group(view, column, references, block_weeks)
                 scores += [keys | s for s in one]
                 pairs += [keys | p for p in two]
     return pd.DataFrame(scores), pd.DataFrame(pairs)

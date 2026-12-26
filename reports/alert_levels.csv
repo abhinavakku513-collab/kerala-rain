@@ -1,0 +1,193 @@
+threshold_mm,model,evaluate,alert_level,calibration_events,calibration_episodes,weighted_evidence,evidence_needed,enough_evidence,rule,weights,target,evidence
+64.500000,LightGBM,2006,0.006719,319,30,30.000000,19,True,"LightGBM, equal, 5% target",equal,0.050000,main
+64.500000,LightGBM,2007,0.005508,423,29,29.000000,19,True,"LightGBM, equal, 5% target",equal,0.050000,main
+64.500000,LightGBM,2008,0.005805,553,29,29.000000,19,True,"LightGBM, equal, 5% target",equal,0.050000,main
+64.500000,LightGBM,2009,0.006208,568,32,32.000000,19,True,"LightGBM, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2006,0.013771,319,30,30.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2007,0.012260,423,29,29.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2008,0.014927,553,29,29.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,corrected forecast,2009,0.013257,568,32,32.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2006,0.008069,319,30,30.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2007,0.005783,423,29,29.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2008,0.006398,553,29,29.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+64.500000,with moisture and wind,2009,0.007322,568,32,32.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,main
+115.600000,LightGBM,2006,-inf,76,12,12.000000,19,False,"LightGBM, equal, 5% target",equal,0.050000,limited evidence
+115.600000,LightGBM,2007,-inf,96,17,17.000000,19,False,"LightGBM, equal, 5% target",equal,0.050000,limited evidence
+115.600000,LightGBM,2008,0.001966,138,24,24.000000,19,True,"LightGBM, equal, 5% target",equal,0.050000,limited evidence
+115.600000,LightGBM,2009,0.001334,127,23,23.000000,19,True,"LightGBM, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2006,-inf,76,12,12.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2007,-inf,96,17,17.000000,19,False,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2008,0.002682,138,24,24.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,corrected forecast,2009,0.002475,127,23,23.000000,19,True,"corrected forecast, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2006,-inf,76,12,12.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2007,-inf,96,17,17.000000,19,False,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2008,0.001596,138,24,24.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+115.600000,with moisture and wind,2009,0.001061,127,23,23.000000,19,True,"with moisture and wind, equal, 5% target",equal,0.050000,limited evidence
+64.500000,LightGBM,2006,0.009689,319,30,30.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,main
+64.500000,LightGBM,2007,0.010656,423,29,29.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,main
+64.500000,LightGBM,2008,0.015190,553,29,29.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,main
+64.500000,LightGBM,2009,0.014392,568,32,32.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2006,0.019510,319,30,30.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2007,0.016220,423,29,29.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2008,0.017899,553,29,29.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,corrected forecast,2009,0.016024,568,32,32.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2006,0.011477,319,30,30.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2007,0.011064,423,29,29.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2008,0.017770,553,29,29.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+64.500000,with moisture and wind,2009,0.015000,568,32,32.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,main
+115.600000,LightGBM,2006,0.003129,76,12,12.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,limited evidence
+115.600000,LightGBM,2007,0.001857,96,17,17.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,limited evidence
+115.600000,LightGBM,2008,0.002026,138,24,24.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,limited evidence
+115.600000,LightGBM,2009,0.001371,127,23,23.000000,10,True,"LightGBM, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2006,0.004557,76,12,12.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2007,0.004055,96,17,17.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2008,0.003582,138,24,24.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,corrected forecast,2009,0.003316,127,23,23.000000,10,True,"corrected forecast, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2006,0.001962,76,12,12.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2007,0.001362,96,17,17.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2008,0.001629,138,24,24.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+115.600000,with moisture and wind,2009,0.001086,127,23,23.000000,10,True,"with moisture and wind, equal, 10% target",equal,0.100000,limited evidence
+64.500000,LightGBM,2006,0.017920,319,30,30.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,main
+64.500000,LightGBM,2007,0.023183,423,29,29.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,main
+64.500000,LightGBM,2008,0.037523,553,29,29.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,main
+64.500000,LightGBM,2009,0.025233,568,32,32.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2006,0.027277,319,30,30.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2007,0.024412,423,29,29.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2008,0.021236,553,29,29.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,corrected forecast,2009,0.020220,568,32,32.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2006,0.021787,319,30,30.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2007,0.020920,423,29,29.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2008,0.038529,553,29,29.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+64.500000,with moisture and wind,2009,0.023733,568,32,32.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,main
+115.600000,LightGBM,2006,0.005000,76,12,12.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,limited evidence
+115.600000,LightGBM,2007,0.002989,96,17,17.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,limited evidence
+115.600000,LightGBM,2008,0.011596,138,24,24.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,limited evidence
+115.600000,LightGBM,2009,0.013069,127,23,23.000000,10,True,"LightGBM, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2006,0.005226,76,12,12.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2007,0.007064,96,17,17.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2008,0.006546,138,24,24.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,corrected forecast,2009,0.006096,127,23,23.000000,10,True,"corrected forecast, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2006,0.004054,76,12,12.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2007,0.002735,96,17,17.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2008,0.006511,138,24,24.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+115.600000,with moisture and wind,2009,0.006534,127,23,23.000000,10,True,"with moisture and wind, equal, 20% target",equal,0.200000,limited evidence
+64.500000,LightGBM,2006,0.029244,319,30,30.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,main
+64.500000,LightGBM,2007,0.031941,423,29,29.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,main
+64.500000,LightGBM,2008,0.053327,553,29,29.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,main
+64.500000,LightGBM,2009,0.039387,568,32,32.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2006,0.051682,319,30,30.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2007,0.034046,423,29,29.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2008,0.031635,553,29,29.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,corrected forecast,2009,0.025266,568,32,32.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2006,0.032328,319,30,30.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2007,0.032980,423,29,29.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2008,0.048114,553,29,29.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+64.500000,with moisture and wind,2009,0.036178,568,32,32.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,main
+115.600000,LightGBM,2006,0.018665,76,12,12.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,limited evidence
+115.600000,LightGBM,2007,0.017133,96,17,17.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,limited evidence
+115.600000,LightGBM,2008,0.016685,138,24,24.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,limited evidence
+115.600000,LightGBM,2009,0.021908,127,23,23.000000,10,True,"LightGBM, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2006,0.011551,76,12,12.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2007,0.015771,96,17,17.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2008,0.018791,138,24,24.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,corrected forecast,2009,0.015563,127,23,23.000000,10,True,"corrected forecast, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2006,0.008164,76,12,12.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2007,0.009922,96,17,17.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2008,0.008061,138,24,24.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+115.600000,with moisture and wind,2009,0.014073,127,23,23.000000,10,True,"with moisture and wind, equal, 30% target",equal,0.300000,limited evidence
+64.500000,LightGBM,2006,0.004858,319,30,23.640000,19,True,"LightGBM, recency, 5% target",recency,0.050000,main
+64.500000,LightGBM,2007,0.003549,423,29,23.280000,19,True,"LightGBM, recency, 5% target",recency,0.050000,main
+64.500000,LightGBM,2008,0.003835,553,29,24.480000,19,True,"LightGBM, recency, 5% target",recency,0.050000,main
+64.500000,LightGBM,2009,0.005267,568,32,26.000000,19,True,"LightGBM, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2006,0.012552,319,30,23.640000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2007,0.010907,423,29,23.280000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2008,0.014927,553,29,24.480000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,corrected forecast,2009,0.013257,568,32,26.000000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2006,0.006901,319,30,23.640000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2007,0.004258,423,29,23.280000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2008,0.003877,553,29,24.480000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+64.500000,with moisture and wind,2009,0.005676,568,32,26.000000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,main
+115.600000,LightGBM,2006,-inf,76,12,10.120000,19,False,"LightGBM, recency, 5% target",recency,0.050000,limited evidence
+115.600000,LightGBM,2007,-inf,96,17,14.560000,19,False,"LightGBM, recency, 5% target",recency,0.050000,limited evidence
+115.600000,LightGBM,2008,0.001966,138,24,20.600000,19,True,"LightGBM, recency, 5% target",recency,0.050000,limited evidence
+115.600000,LightGBM,2009,-inf,127,23,17.920000,19,False,"LightGBM, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2006,-inf,76,12,10.120000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2007,-inf,96,17,14.560000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2008,0.002682,138,24,20.600000,19,True,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,corrected forecast,2009,-inf,127,23,17.920000,19,False,"corrected forecast, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2006,-inf,76,12,10.120000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2007,-inf,96,17,14.560000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2008,0.001596,138,24,20.600000,19,True,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+115.600000,with moisture and wind,2009,-inf,127,23,17.920000,19,False,"with moisture and wind, recency, 5% target",recency,0.050000,limited evidence
+64.500000,LightGBM,2006,0.009689,319,30,23.640000,10,True,"LightGBM, recency, 10% target",recency,0.100000,main
+64.500000,LightGBM,2007,0.012324,423,29,23.280000,10,True,"LightGBM, recency, 10% target",recency,0.100000,main
+64.500000,LightGBM,2008,0.013791,553,29,24.480000,10,True,"LightGBM, recency, 10% target",recency,0.100000,main
+64.500000,LightGBM,2009,0.012887,568,32,26.000000,10,True,"LightGBM, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2006,0.018983,319,30,23.640000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2007,0.016220,423,29,23.280000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2008,0.017899,553,29,24.480000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,corrected forecast,2009,0.016024,568,32,26.000000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2006,0.011477,319,30,23.640000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2007,0.011186,423,29,23.280000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2008,0.014859,553,29,24.480000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+64.500000,with moisture and wind,2009,0.014092,568,32,26.000000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,main
+115.600000,LightGBM,2006,0.003129,76,12,10.120000,10,True,"LightGBM, recency, 10% target",recency,0.100000,limited evidence
+115.600000,LightGBM,2007,0.001857,96,17,14.560000,10,True,"LightGBM, recency, 10% target",recency,0.100000,limited evidence
+115.600000,LightGBM,2008,0.002026,138,24,20.600000,10,True,"LightGBM, recency, 10% target",recency,0.100000,limited evidence
+115.600000,LightGBM,2009,0.001371,127,23,17.920000,10,True,"LightGBM, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2006,0.004557,76,12,10.120000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2007,0.003976,96,17,14.560000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2008,0.003582,138,24,20.600000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,corrected forecast,2009,0.003316,127,23,17.920000,10,True,"corrected forecast, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2006,0.001962,76,12,10.120000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2007,0.001362,96,17,14.560000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2008,0.001629,138,24,20.600000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+115.600000,with moisture and wind,2009,0.001074,127,23,17.920000,10,True,"with moisture and wind, recency, 10% target",recency,0.100000,limited evidence
+64.500000,LightGBM,2006,0.020478,319,30,23.640000,10,True,"LightGBM, recency, 20% target",recency,0.200000,main
+64.500000,LightGBM,2007,0.024272,423,29,23.280000,10,True,"LightGBM, recency, 20% target",recency,0.200000,main
+64.500000,LightGBM,2008,0.030941,553,29,24.480000,10,True,"LightGBM, recency, 20% target",recency,0.200000,main
+64.500000,LightGBM,2009,0.025233,568,32,26.000000,10,True,"LightGBM, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2006,0.027277,319,30,23.640000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2007,0.020330,423,29,23.280000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2008,0.020624,553,29,24.480000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,corrected forecast,2009,0.020426,568,32,26.000000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2006,0.021787,319,30,23.640000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2007,0.020920,423,29,23.280000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2008,0.033950,553,29,24.480000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+64.500000,with moisture and wind,2009,0.023733,568,32,26.000000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,main
+115.600000,LightGBM,2006,0.005000,76,12,10.120000,10,True,"LightGBM, recency, 20% target",recency,0.200000,limited evidence
+115.600000,LightGBM,2007,0.002989,96,17,14.560000,10,True,"LightGBM, recency, 20% target",recency,0.200000,limited evidence
+115.600000,LightGBM,2008,0.009788,138,24,20.600000,10,True,"LightGBM, recency, 20% target",recency,0.200000,limited evidence
+115.600000,LightGBM,2009,0.011135,127,23,17.920000,10,True,"LightGBM, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2006,0.005226,76,12,10.120000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2007,0.007064,96,17,14.560000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2008,0.006541,138,24,20.600000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,corrected forecast,2009,0.006096,127,23,17.920000,10,True,"corrected forecast, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2006,0.004054,76,12,10.120000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2007,0.002735,96,17,14.560000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2008,0.005504,138,24,20.600000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+115.600000,with moisture and wind,2009,0.006534,127,23,17.920000,10,True,"with moisture and wind, recency, 20% target",recency,0.200000,limited evidence
+64.500000,LightGBM,2006,0.030189,319,30,23.640000,10,True,"LightGBM, recency, 30% target",recency,0.300000,main
+64.500000,LightGBM,2007,0.032668,423,29,23.280000,10,True,"LightGBM, recency, 30% target",recency,0.300000,main
+64.500000,LightGBM,2008,0.047281,553,29,24.480000,10,True,"LightGBM, recency, 30% target",recency,0.300000,main
+64.500000,LightGBM,2009,0.039225,568,32,26.000000,10,True,"LightGBM, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2006,0.055344,319,30,23.640000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2007,0.031460,423,29,23.280000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2008,0.030364,553,29,24.480000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,corrected forecast,2009,0.025724,568,32,26.000000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2006,0.032356,319,30,23.640000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2007,0.034391,423,29,23.280000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2008,0.045427,553,29,24.480000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+64.500000,with moisture and wind,2009,0.036178,568,32,26.000000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,main
+115.600000,LightGBM,2006,0.018665,76,12,10.120000,10,True,"LightGBM, recency, 30% target",recency,0.300000,limited evidence
+115.600000,LightGBM,2007,0.017133,96,17,14.560000,10,True,"LightGBM, recency, 30% target",recency,0.300000,limited evidence
+115.600000,LightGBM,2008,0.016244,138,24,20.600000,10,True,"LightGBM, recency, 30% target",recency,0.300000,limited evidence
+115.600000,LightGBM,2009,0.020968,127,23,17.920000,10,True,"LightGBM, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2006,0.011551,76,12,10.120000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2007,0.017943,96,17,14.560000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2008,0.016544,138,24,20.600000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,corrected forecast,2009,0.015563,127,23,17.920000,10,True,"corrected forecast, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2006,0.009557,76,12,10.120000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2007,0.009922,96,17,14.560000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2008,0.007852,138,24,20.600000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
+115.600000,with moisture and wind,2009,0.011081,127,23,17.920000,10,True,"with moisture and wind, recency, 30% target",recency,0.300000,limited evidence
