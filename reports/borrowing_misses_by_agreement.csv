@@ -1,0 +1,181 @@
+threshold_mm,model,events,missed,episodes,event_seen_by,miss_rate,kind,evidence
+64.500000,A trust 0.25,350,4,44,both records,0.011429,full logistic,main
+64.500000,A trust 0.5,350,6,44,both records,0.017143,full logistic,main
+64.500000,A+B trust 0.25 tau 0.5,350,5,44,both records,0.014286,full logistic,main
+64.500000,A+B trust 0.25 tau 1,350,4,44,both records,0.011429,full logistic,main
+64.500000,A+B trust 0.25 tau 2,350,4,44,both records,0.011429,full logistic,main
+64.500000,A+B trust 0.5 tau 0.5,350,7,44,both records,0.020000,full logistic,main
+64.500000,A+B trust 0.5 tau 1,350,6,44,both records,0.017143,full logistic,main
+64.500000,A+B trust 0.5 tau 2,350,6,44,both records,0.017143,full logistic,main
+64.500000,B tau 0.5,350,5,44,both records,0.014286,full logistic,main
+64.500000,B tau 1,350,5,44,both records,0.014286,full logistic,main
+64.500000,B tau 2,350,5,44,both records,0.014286,full logistic,main
+64.500000,all 33 equal,350,8,44,both records,0.022857,full logistic,main
+64.500000,climatology,350,3,44,both records,0.008571,full logistic,main
+64.500000,corrected forecast,350,3,44,both records,0.008571,full logistic,main
+64.500000,neither,350,5,44,both records,0.014286,full logistic,main
+115.600000,A trust 0.25,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A trust 0.5,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 0.5,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 1,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 2,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 0.5,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 1,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 2,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,B tau 0.5,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,B tau 1,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,B tau 2,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,all 33 equal,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,climatology,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,corrected forecast,69,0,16,both records,0.000000,full logistic,limited evidence
+115.600000,neither,69,0,16,both records,0.000000,full logistic,limited evidence
+64.500000,A trust 0.25,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,A trust 0.5,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,A+B trust 0.25 tau 0.5,392,14,50,IMD only,0.035714,full logistic,main
+64.500000,A+B trust 0.25 tau 1,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,A+B trust 0.25 tau 2,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,A+B trust 0.5 tau 0.5,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,A+B trust 0.5 tau 1,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,A+B trust 0.5 tau 2,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,B tau 0.5,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,B tau 1,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,B tau 2,392,13,50,IMD only,0.033163,full logistic,main
+64.500000,all 33 equal,392,21,50,IMD only,0.053571,full logistic,main
+64.500000,climatology,392,0,50,IMD only,0.000000,full logistic,main
+64.500000,corrected forecast,392,17,50,IMD only,0.043367,full logistic,main
+64.500000,neither,392,13,50,IMD only,0.033163,full logistic,main
+115.600000,A trust 0.25,87,4,21,IMD only,0.045977,full logistic,limited evidence
+115.600000,A trust 0.5,87,4,21,IMD only,0.045977,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 0.5,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 1,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 2,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 0.5,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 1,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 2,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,B tau 0.5,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,B tau 1,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,B tau 2,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,all 33 equal,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,climatology,87,0,21,IMD only,0.000000,full logistic,limited evidence
+115.600000,corrected forecast,87,3,21,IMD only,0.034483,full logistic,limited evidence
+115.600000,neither,87,4,21,IMD only,0.045977,full logistic,limited evidence
+64.500000,A trust 0.25,271,27,53,IMERG only,0.099631,full logistic,main
+64.500000,A trust 0.5,271,26,53,IMERG only,0.095941,full logistic,main
+64.500000,A+B trust 0.25 tau 0.5,271,25,53,IMERG only,0.092251,full logistic,main
+64.500000,A+B trust 0.25 tau 1,271,27,53,IMERG only,0.099631,full logistic,main
+64.500000,A+B trust 0.25 tau 2,271,27,53,IMERG only,0.099631,full logistic,main
+64.500000,A+B trust 0.5 tau 0.5,271,24,53,IMERG only,0.088561,full logistic,main
+64.500000,A+B trust 0.5 tau 1,271,26,53,IMERG only,0.095941,full logistic,main
+64.500000,A+B trust 0.5 tau 2,271,26,53,IMERG only,0.095941,full logistic,main
+64.500000,B tau 0.5,271,24,53,IMERG only,0.088561,full logistic,main
+64.500000,B tau 1,271,26,53,IMERG only,0.095941,full logistic,main
+64.500000,B tau 2,271,26,53,IMERG only,0.095941,full logistic,main
+64.500000,all 33 equal,271,45,53,IMERG only,0.166052,full logistic,main
+64.500000,climatology,271,4,53,IMERG only,0.014760,full logistic,main
+64.500000,corrected forecast,271,35,53,IMERG only,0.129151,full logistic,main
+64.500000,neither,271,26,53,IMERG only,0.095941,full logistic,main
+115.600000,A trust 0.25,96,18,30,IMERG only,0.187500,full logistic,limited evidence
+115.600000,A trust 0.5,96,19,30,IMERG only,0.197917,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 0.5,96,19,30,IMERG only,0.197917,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 1,96,20,30,IMERG only,0.208333,full logistic,limited evidence
+115.600000,A+B trust 0.25 tau 2,96,20,30,IMERG only,0.208333,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 0.5,96,21,30,IMERG only,0.218750,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 1,96,23,30,IMERG only,0.239583,full logistic,limited evidence
+115.600000,A+B trust 0.5 tau 2,96,21,30,IMERG only,0.218750,full logistic,limited evidence
+115.600000,B tau 0.5,96,16,30,IMERG only,0.166667,full logistic,limited evidence
+115.600000,B tau 1,96,20,30,IMERG only,0.208333,full logistic,limited evidence
+115.600000,B tau 2,96,19,30,IMERG only,0.197917,full logistic,limited evidence
+115.600000,all 33 equal,96,21,30,IMERG only,0.218750,full logistic,limited evidence
+115.600000,climatology,96,0,30,IMERG only,0.000000,full logistic,limited evidence
+115.600000,corrected forecast,96,14,30,IMERG only,0.145833,full logistic,limited evidence
+115.600000,neither,96,18,30,IMERG only,0.187500,full logistic,limited evidence
+64.500000,A trust 0.25,350,7,44,both records,0.020000,LightGBM,main
+64.500000,A trust 0.5,350,8,44,both records,0.022857,LightGBM,main
+64.500000,A+B trust 0.25 tau 0.5,350,7,44,both records,0.020000,LightGBM,main
+64.500000,A+B trust 0.25 tau 1,350,9,44,both records,0.025714,LightGBM,main
+64.500000,A+B trust 0.25 tau 2,350,8,44,both records,0.022857,LightGBM,main
+64.500000,A+B trust 0.5 tau 0.5,350,9,44,both records,0.025714,LightGBM,main
+64.500000,A+B trust 0.5 tau 1,350,9,44,both records,0.025714,LightGBM,main
+64.500000,A+B trust 0.5 tau 2,350,7,44,both records,0.020000,LightGBM,main
+64.500000,B tau 0.5,350,6,44,both records,0.017143,LightGBM,main
+64.500000,B tau 1,350,6,44,both records,0.017143,LightGBM,main
+64.500000,B tau 2,350,6,44,both records,0.017143,LightGBM,main
+64.500000,all 33 equal,350,8,44,both records,0.022857,LightGBM,main
+64.500000,climatology,350,3,44,both records,0.008571,LightGBM,main
+64.500000,corrected forecast,350,3,44,both records,0.008571,LightGBM,main
+64.500000,neither,350,6,44,both records,0.017143,LightGBM,main
+115.600000,A trust 0.25,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A trust 0.5,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 0.5,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 1,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 2,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 0.5,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 1,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 2,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,B tau 0.5,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,B tau 1,69,1,16,both records,0.014493,LightGBM,limited evidence
+115.600000,B tau 2,69,1,16,both records,0.014493,LightGBM,limited evidence
+115.600000,all 33 equal,69,1,16,both records,0.014493,LightGBM,limited evidence
+115.600000,climatology,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,corrected forecast,69,0,16,both records,0.000000,LightGBM,limited evidence
+115.600000,neither,69,0,16,both records,0.000000,LightGBM,limited evidence
+64.500000,A trust 0.25,392,17,50,IMD only,0.043367,LightGBM,main
+64.500000,A trust 0.5,392,15,50,IMD only,0.038265,LightGBM,main
+64.500000,A+B trust 0.25 tau 0.5,392,18,50,IMD only,0.045918,LightGBM,main
+64.500000,A+B trust 0.25 tau 1,392,15,50,IMD only,0.038265,LightGBM,main
+64.500000,A+B trust 0.25 tau 2,392,16,50,IMD only,0.040816,LightGBM,main
+64.500000,A+B trust 0.5 tau 0.5,392,14,50,IMD only,0.035714,LightGBM,main
+64.500000,A+B trust 0.5 tau 1,392,15,50,IMD only,0.038265,LightGBM,main
+64.500000,A+B trust 0.5 tau 2,392,16,50,IMD only,0.040816,LightGBM,main
+64.500000,B tau 0.5,392,16,50,IMD only,0.040816,LightGBM,main
+64.500000,B tau 1,392,14,50,IMD only,0.035714,LightGBM,main
+64.500000,B tau 2,392,12,50,IMD only,0.030612,LightGBM,main
+64.500000,all 33 equal,392,15,50,IMD only,0.038265,LightGBM,main
+64.500000,climatology,392,0,50,IMD only,0.000000,LightGBM,main
+64.500000,corrected forecast,392,17,50,IMD only,0.043367,LightGBM,main
+64.500000,neither,392,14,50,IMD only,0.035714,LightGBM,main
+115.600000,A trust 0.25,87,1,21,IMD only,0.011494,LightGBM,limited evidence
+115.600000,A trust 0.5,87,2,21,IMD only,0.022989,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 0.5,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 1,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 2,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 0.5,87,2,21,IMD only,0.022989,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 1,87,2,21,IMD only,0.022989,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 2,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,B tau 0.5,87,2,21,IMD only,0.022989,LightGBM,limited evidence
+115.600000,B tau 1,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,B tau 2,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,all 33 equal,87,2,21,IMD only,0.022989,LightGBM,limited evidence
+115.600000,climatology,87,0,21,IMD only,0.000000,LightGBM,limited evidence
+115.600000,corrected forecast,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+115.600000,neither,87,3,21,IMD only,0.034483,LightGBM,limited evidence
+64.500000,A trust 0.25,271,36,53,IMERG only,0.132841,LightGBM,main
+64.500000,A trust 0.5,271,32,53,IMERG only,0.118081,LightGBM,main
+64.500000,A+B trust 0.25 tau 0.5,271,35,53,IMERG only,0.129151,LightGBM,main
+64.500000,A+B trust 0.25 tau 1,271,36,53,IMERG only,0.132841,LightGBM,main
+64.500000,A+B trust 0.25 tau 2,271,34,53,IMERG only,0.125461,LightGBM,main
+64.500000,A+B trust 0.5 tau 0.5,271,34,53,IMERG only,0.125461,LightGBM,main
+64.500000,A+B trust 0.5 tau 1,271,30,53,IMERG only,0.110701,LightGBM,main
+64.500000,A+B trust 0.5 tau 2,271,33,53,IMERG only,0.121771,LightGBM,main
+64.500000,B tau 0.5,271,34,53,IMERG only,0.125461,LightGBM,main
+64.500000,B tau 1,271,35,53,IMERG only,0.129151,LightGBM,main
+64.500000,B tau 2,271,34,53,IMERG only,0.125461,LightGBM,main
+64.500000,all 33 equal,271,35,53,IMERG only,0.129151,LightGBM,main
+64.500000,climatology,271,4,53,IMERG only,0.014760,LightGBM,main
+64.500000,corrected forecast,271,35,53,IMERG only,0.129151,LightGBM,main
+64.500000,neither,271,32,53,IMERG only,0.118081,LightGBM,main
+115.600000,A trust 0.25,96,10,30,IMERG only,0.104167,LightGBM,limited evidence
+115.600000,A trust 0.5,96,12,30,IMERG only,0.125000,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 0.5,96,12,30,IMERG only,0.125000,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 1,96,12,30,IMERG only,0.125000,LightGBM,limited evidence
+115.600000,A+B trust 0.25 tau 2,96,14,30,IMERG only,0.145833,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 0.5,96,11,30,IMERG only,0.114583,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 1,96,15,30,IMERG only,0.156250,LightGBM,limited evidence
+115.600000,A+B trust 0.5 tau 2,96,15,30,IMERG only,0.156250,LightGBM,limited evidence
+115.600000,B tau 0.5,96,7,30,IMERG only,0.072917,LightGBM,limited evidence
+115.600000,B tau 1,96,11,30,IMERG only,0.114583,LightGBM,limited evidence
+115.600000,B tau 2,96,12,30,IMERG only,0.125000,LightGBM,limited evidence
+115.600000,all 33 equal,96,12,30,IMERG only,0.125000,LightGBM,limited evidence
+115.600000,climatology,96,0,30,IMERG only,0.000000,LightGBM,limited evidence
+115.600000,corrected forecast,96,14,30,IMERG only,0.145833,LightGBM,limited evidence
+115.600000,neither,96,9,30,IMERG only,0.093750,LightGBM,limited evidence

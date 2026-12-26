@@ -1,0 +1,3 @@
+kind,lowest_brier,against_neither,carried_forward
+full logistic,A+B trust 0.25 tau 0.5,no clear difference,neither
+LightGBM,B tau 1,no clear difference,neither

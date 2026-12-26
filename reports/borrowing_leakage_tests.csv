@@ -1,0 +1,9 @@
+kind,model,real,canary,shuffle 1,shuffle 2
+LightGBM,A+B trust 0.5 tau 1,0.201492,0.999695,-0.033586,-0.021565
+LightGBM,B tau 1,0.216262,1.000000,-0.035355,-0.030554
+LightGBM,all 33 equal,0.202300,1.000000,-0.034999,-0.031050
+LightGBM,neither,0.205685,1.000000,-0.035355,-0.030554
+full logistic,A+B trust 0.5 tau 1,0.167694,0.982253,-0.024191,-0.011110
+full logistic,B tau 1,0.168647,0.999992,-0.021414,-0.014984
+full logistic,all 33 equal,0.164678,0.999998,-0.021671,-0.019633
+full logistic,neither,0.168647,0.999944,-0.021414,-0.014984

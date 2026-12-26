@@ -1,0 +1,361 @@
+init_date,member,field,option,bytes
+2000-06-15,c00,pwat_eatm,"one hour (39, mid-window)",458551
+2000-06-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1831135
+2000-06-15,c00,pwat_eatm,every 3 hours (27 to 51),4116346
+2000-06-15,c00,cape_sfc,"one hour (39, mid-window)",522535
+2000-06-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2045300
+2000-06-15,c00,cape_sfc,every 3 hours (27 to 51),4597736
+2000-06-15,c00,ugrd_pres,"one hour (39, mid-window)",850090
+2000-06-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3396887
+2000-06-15,c00,ugrd_pres,every 3 hours (27 to 51),7645608
+2000-06-15,p01,pwat_eatm,"one hour (39, mid-window)",464360
+2000-06-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1835646
+2000-06-15,p01,pwat_eatm,every 3 hours (27 to 51),4144088
+2000-06-15,p01,cape_sfc,"one hour (39, mid-window)",517083
+2000-06-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",2022817
+2000-06-15,p01,cape_sfc,every 3 hours (27 to 51),4544960
+2000-06-15,p01,ugrd_pres,"one hour (39, mid-window)",856832
+2000-06-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3426496
+2000-06-15,p01,ugrd_pres,every 3 hours (27 to 51),7712657
+2000-06-15,p02,pwat_eatm,"one hour (39, mid-window)",461780
+2000-06-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1839870
+2000-06-15,p02,pwat_eatm,every 3 hours (27 to 51),4137742
+2000-06-15,p02,cape_sfc,"one hour (39, mid-window)",522449
+2000-06-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",2034593
+2000-06-15,p02,cape_sfc,every 3 hours (27 to 51),4573361
+2000-06-15,p02,ugrd_pres,"one hour (39, mid-window)",859946
+2000-06-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3426089
+2000-06-15,p02,ugrd_pres,every 3 hours (27 to 51),7709982
+2000-06-15,p03,pwat_eatm,"one hour (39, mid-window)",459984
+2000-06-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1841733
+2000-06-15,p03,pwat_eatm,every 3 hours (27 to 51),4139638
+2000-06-15,p03,cape_sfc,"one hour (39, mid-window)",518090
+2000-06-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",2030417
+2000-06-15,p03,cape_sfc,every 3 hours (27 to 51),4566361
+2000-06-15,p03,ugrd_pres,"one hour (39, mid-window)",858099
+2000-06-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3415220
+2000-06-15,p03,ugrd_pres,every 3 hours (27 to 51),7682805
+2000-06-15,p04,pwat_eatm,"one hour (39, mid-window)",460546
+2000-06-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1841643
+2000-06-15,p04,pwat_eatm,every 3 hours (27 to 51),4146938
+2000-06-15,p04,cape_sfc,"one hour (39, mid-window)",514533
+2000-06-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",2014085
+2000-06-15,p04,cape_sfc,every 3 hours (27 to 51),4529713
+2000-06-15,p04,ugrd_pres,"one hour (39, mid-window)",855713
+2000-06-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3422264
+2000-06-15,p04,ugrd_pres,every 3 hours (27 to 51),7693989
+2001-07-15,c00,pwat_eatm,"one hour (39, mid-window)",469267
+2001-07-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1875958
+2001-07-15,c00,pwat_eatm,every 3 hours (27 to 51),4218241
+2001-07-15,c00,cape_sfc,"one hour (39, mid-window)",542775
+2001-07-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2124730
+2001-07-15,c00,cape_sfc,every 3 hours (27 to 51),4779686
+2001-07-15,c00,ugrd_pres,"one hour (39, mid-window)",860984
+2001-07-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3421357
+2001-07-15,c00,ugrd_pres,every 3 hours (27 to 51),7700923
+2001-07-15,p01,pwat_eatm,"one hour (39, mid-window)",473545
+2001-07-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1886567
+2001-07-15,p01,pwat_eatm,every 3 hours (27 to 51),4241900
+2001-07-15,p01,cape_sfc,"one hour (39, mid-window)",542606
+2001-07-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",2114909
+2001-07-15,p01,cape_sfc,every 3 hours (27 to 51),4773569
+2001-07-15,p01,ugrd_pres,"one hour (39, mid-window)",864976
+2001-07-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3462528
+2001-07-15,p01,ugrd_pres,every 3 hours (27 to 51),7784147
+2001-07-15,p02,pwat_eatm,"one hour (39, mid-window)",471165
+2001-07-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1885075
+2001-07-15,p02,pwat_eatm,every 3 hours (27 to 51),4234023
+2001-07-15,p02,cape_sfc,"one hour (39, mid-window)",542487
+2001-07-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",2122386
+2001-07-15,p02,cape_sfc,every 3 hours (27 to 51),4774945
+2001-07-15,p02,ugrd_pres,"one hour (39, mid-window)",861216
+2001-07-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3448504
+2001-07-15,p02,ugrd_pres,every 3 hours (27 to 51),7755067
+2001-07-15,p03,pwat_eatm,"one hour (39, mid-window)",471052
+2001-07-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1878488
+2001-07-15,p03,pwat_eatm,every 3 hours (27 to 51),4232506
+2001-07-15,p03,cape_sfc,"one hour (39, mid-window)",545427
+2001-07-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",2125488
+2001-07-15,p03,cape_sfc,every 3 hours (27 to 51),4793863
+2001-07-15,p03,ugrd_pres,"one hour (39, mid-window)",863883
+2001-07-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3440546
+2001-07-15,p03,ugrd_pres,every 3 hours (27 to 51),7750073
+2001-07-15,p04,pwat_eatm,"one hour (39, mid-window)",474057
+2001-07-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1884413
+2001-07-15,p04,pwat_eatm,every 3 hours (27 to 51),4244172
+2001-07-15,p04,cape_sfc,"one hour (39, mid-window)",532822
+2001-07-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",2079903
+2001-07-15,p04,cape_sfc,every 3 hours (27 to 51),4685286
+2001-07-15,p04,ugrd_pres,"one hour (39, mid-window)",861267
+2001-07-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3431692
+2001-07-15,p04,ugrd_pres,every 3 hours (27 to 51),7715595
+2002-08-15,c00,pwat_eatm,"one hour (39, mid-window)",462677
+2002-08-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1850498
+2002-08-15,c00,pwat_eatm,every 3 hours (27 to 51),4160248
+2002-08-15,c00,cape_sfc,"one hour (39, mid-window)",518609
+2002-08-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2040420
+2002-08-15,c00,cape_sfc,every 3 hours (27 to 51),4579918
+2002-08-15,c00,ugrd_pres,"one hour (39, mid-window)",852530
+2002-08-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3409268
+2002-08-15,c00,ugrd_pres,every 3 hours (27 to 51),7665947
+2002-08-15,p01,pwat_eatm,"one hour (39, mid-window)",464886
+2002-08-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1854986
+2002-08-15,p01,pwat_eatm,every 3 hours (27 to 51),4171908
+2002-08-15,p01,cape_sfc,"one hour (39, mid-window)",520495
+2002-08-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",2035335
+2002-08-15,p01,cape_sfc,every 3 hours (27 to 51),4572857
+2002-08-15,p01,ugrd_pres,"one hour (39, mid-window)",859195
+2002-08-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3423691
+2002-08-15,p01,ugrd_pres,every 3 hours (27 to 51),7701637
+2002-08-15,p02,pwat_eatm,"one hour (39, mid-window)",464588
+2002-08-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1860381
+2002-08-15,p02,pwat_eatm,every 3 hours (27 to 51),4177612
+2002-08-15,p02,cape_sfc,"one hour (39, mid-window)",518678
+2002-08-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",2030709
+2002-08-15,p02,cape_sfc,every 3 hours (27 to 51),4563504
+2002-08-15,p02,ugrd_pres,"one hour (39, mid-window)",856317
+2002-08-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3426596
+2002-08-15,p02,ugrd_pres,every 3 hours (27 to 51),7710003
+2002-08-15,p03,pwat_eatm,"one hour (39, mid-window)",463306
+2002-08-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1856099
+2002-08-15,p03,pwat_eatm,every 3 hours (27 to 51),4172241
+2002-08-15,p03,cape_sfc,"one hour (39, mid-window)",517599
+2002-08-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",2021651
+2002-08-15,p03,cape_sfc,every 3 hours (27 to 51),4541531
+2002-08-15,p03,ugrd_pres,"one hour (39, mid-window)",855392
+2002-08-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3430905
+2002-08-15,p03,ugrd_pres,every 3 hours (27 to 51),7701320
+2002-08-15,p04,pwat_eatm,"one hour (39, mid-window)",464796
+2002-08-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1860393
+2002-08-15,p04,pwat_eatm,every 3 hours (27 to 51),4177519
+2002-08-15,p04,cape_sfc,"one hour (39, mid-window)",517415
+2002-08-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",2023577
+2002-08-15,p04,cape_sfc,every 3 hours (27 to 51),4550330
+2002-08-15,p04,ugrd_pres,"one hour (39, mid-window)",859557
+2002-08-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3423418
+2002-08-15,p04,ugrd_pres,every 3 hours (27 to 51),7702779
+2004-09-15,c00,pwat_eatm,"one hour (39, mid-window)",459341
+2004-09-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1830975
+2004-09-15,c00,pwat_eatm,every 3 hours (27 to 51),4110641
+2004-09-15,c00,cape_sfc,"one hour (39, mid-window)",501995
+2004-09-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2002369
+2004-09-15,c00,cape_sfc,every 3 hours (27 to 51),4493558
+2004-09-15,c00,ugrd_pres,"one hour (39, mid-window)",849956
+2004-09-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3040420
+2004-09-15,c00,ugrd_pres,every 3 hours (27 to 51),6923471
+2004-09-15,p01,pwat_eatm,"one hour (39, mid-window)",461611
+2004-09-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1836482
+2004-09-15,p01,pwat_eatm,every 3 hours (27 to 51),4134991
+2004-09-15,p01,cape_sfc,"one hour (39, mid-window)",500085
+2004-09-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",1976541
+2004-09-15,p01,cape_sfc,every 3 hours (27 to 51),4454236
+2004-09-15,p01,ugrd_pres,"one hour (39, mid-window)",851822
+2004-09-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3048736
+2004-09-15,p01,ugrd_pres,every 3 hours (27 to 51),6577779
+2004-09-15,p02,pwat_eatm,"one hour (39, mid-window)",457639
+2004-09-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1828839
+2004-09-15,p02,pwat_eatm,every 3 hours (27 to 51),4112320
+2004-09-15,p02,cape_sfc,"one hour (39, mid-window)",498433
+2004-09-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",1969366
+2004-09-15,p02,cape_sfc,every 3 hours (27 to 51),4436972
+2004-09-15,p02,ugrd_pres,"one hour (39, mid-window)",853465
+2004-09-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3418219
+2004-09-15,p02,ugrd_pres,every 3 hours (27 to 51),7691238
+2004-09-15,p03,pwat_eatm,"one hour (39, mid-window)",456321
+2004-09-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1834063
+2004-09-15,p03,pwat_eatm,every 3 hours (27 to 51),4118522
+2004-09-15,p03,cape_sfc,"one hour (39, mid-window)",502117
+2004-09-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",1987529
+2004-09-15,p03,cape_sfc,every 3 hours (27 to 51),4472985
+2004-09-15,p03,ugrd_pres,"one hour (39, mid-window)",857689
+2004-09-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3415162
+2004-09-15,p03,ugrd_pres,every 3 hours (27 to 51),7687992
+2004-09-15,p04,pwat_eatm,"one hour (39, mid-window)",458108
+2004-09-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1830723
+2004-09-15,p04,pwat_eatm,every 3 hours (27 to 51),4120140
+2004-09-15,p04,cape_sfc,"one hour (39, mid-window)",503142
+2004-09-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",1983759
+2004-09-15,p04,cape_sfc,every 3 hours (27 to 51),4465640
+2004-09-15,p04,ugrd_pres,"one hour (39, mid-window)",855951
+2004-09-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3060988
+2004-09-15,p04,ugrd_pres,every 3 hours (27 to 51),6607350
+2005-07-15,c00,pwat_eatm,"one hour (39, mid-window)",472550
+2005-07-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1880123
+2005-07-15,c00,pwat_eatm,every 3 hours (27 to 51),4230137
+2005-07-15,c00,cape_sfc,"one hour (39, mid-window)",536652
+2005-07-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2089226
+2005-07-15,c00,cape_sfc,every 3 hours (27 to 51),4699505
+2005-07-15,c00,ugrd_pres,"one hour (39, mid-window)",497597
+2005-07-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",1969779
+2005-07-15,c00,ugrd_pres,every 3 hours (27 to 51),4434013
+2005-07-15,p01,pwat_eatm,"one hour (39, mid-window)",471557
+2005-07-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1892375
+2005-07-15,p01,pwat_eatm,every 3 hours (27 to 51),4253598
+2005-07-15,p01,cape_sfc,"one hour (39, mid-window)",534741
+2005-07-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",2074576
+2005-07-15,p01,cape_sfc,every 3 hours (27 to 51),4667488
+2005-07-15,p01,ugrd_pres,"one hour (39, mid-window)",501721
+2005-07-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",2396177
+2005-07-15,p01,ugrd_pres,every 3 hours (27 to 51),4882811
+2005-07-15,p02,pwat_eatm,"one hour (39, mid-window)",474192
+2005-07-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1887091
+2005-07-15,p02,pwat_eatm,every 3 hours (27 to 51),4242196
+2005-07-15,p02,cape_sfc,"one hour (39, mid-window)",533880
+2005-07-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",2078420
+2005-07-15,p02,cape_sfc,every 3 hours (27 to 51),4678117
+2005-07-15,p02,ugrd_pres,"one hour (39, mid-window)",500238
+2005-07-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",1986478
+2005-07-15,p02,ugrd_pres,every 3 hours (27 to 51),4469979
+2005-07-15,p03,pwat_eatm,"one hour (39, mid-window)",469033
+2005-07-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1883517
+2005-07-15,p03,pwat_eatm,every 3 hours (27 to 51),4232758
+2005-07-15,p03,cape_sfc,"one hour (39, mid-window)",531296
+2005-07-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",2070547
+2005-07-15,p03,cape_sfc,every 3 hours (27 to 51),4658079
+2005-07-15,p03,ugrd_pres,"one hour (39, mid-window)",495439
+2005-07-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",1982712
+2005-07-15,p03,ugrd_pres,every 3 hours (27 to 51),4458983
+2005-07-15,p04,pwat_eatm,"one hour (39, mid-window)",476857
+2005-07-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1898849
+2005-07-15,p04,pwat_eatm,every 3 hours (27 to 51),4269720
+2005-07-15,p04,cape_sfc,"one hour (39, mid-window)",535190
+2005-07-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",2086549
+2005-07-15,p04,cape_sfc,every 3 hours (27 to 51),4692659
+2005-07-15,p04,ugrd_pres,"one hour (39, mid-window)",500391
+2005-07-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",1991763
+2005-07-15,p04,ugrd_pres,every 3 hours (27 to 51),4476035
+2007-06-15,c00,pwat_eatm,"one hour (39, mid-window)",459983
+2007-06-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1834317
+2007-06-15,c00,pwat_eatm,every 3 hours (27 to 51),4119229
+2007-06-15,c00,cape_sfc,"one hour (39, mid-window)",524952
+2007-06-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2055423
+2007-06-15,c00,cape_sfc,every 3 hours (27 to 51),4628683
+2007-06-15,c00,ugrd_pres,"one hour (39, mid-window)",844286
+2007-06-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3378809
+2007-06-15,c00,ugrd_pres,every 3 hours (27 to 51),7605077
+2007-06-15,p01,pwat_eatm,"one hour (39, mid-window)",461984
+2007-06-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1837367
+2007-06-15,p01,pwat_eatm,every 3 hours (27 to 51),4131294
+2007-06-15,p01,cape_sfc,"one hour (39, mid-window)",516456
+2007-06-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",2036539
+2007-06-15,p01,cape_sfc,every 3 hours (27 to 51),4580080
+2007-06-15,p01,ugrd_pres,"one hour (39, mid-window)",853121
+2007-06-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3400647
+2007-06-15,p01,ugrd_pres,every 3 hours (27 to 51),7655910
+2007-06-15,p02,pwat_eatm,"one hour (39, mid-window)",460166
+2007-06-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1836734
+2007-06-15,p02,pwat_eatm,every 3 hours (27 to 51),4134341
+2007-06-15,p02,cape_sfc,"one hour (39, mid-window)",517290
+2007-06-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",2036103
+2007-06-15,p02,cape_sfc,every 3 hours (27 to 51),4585564
+2007-06-15,p02,ugrd_pres,"one hour (39, mid-window)",849496
+2007-06-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3399973
+2007-06-15,p02,ugrd_pres,every 3 hours (27 to 51),7651409
+2007-06-15,p03,pwat_eatm,"one hour (39, mid-window)",459329
+2007-06-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1838182
+2007-06-15,p03,pwat_eatm,every 3 hours (27 to 51),4140770
+2007-06-15,p03,cape_sfc,"one hour (39, mid-window)",521769
+2007-06-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",2045041
+2007-06-15,p03,cape_sfc,every 3 hours (27 to 51),4604985
+2007-06-15,p03,ugrd_pres,"one hour (39, mid-window)",853554
+2007-06-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3404728
+2007-06-15,p03,ugrd_pres,every 3 hours (27 to 51),7672465
+2007-06-15,p04,pwat_eatm,"one hour (39, mid-window)",457593
+2007-06-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1830208
+2007-06-15,p04,pwat_eatm,every 3 hours (27 to 51),4120144
+2007-06-15,p04,cape_sfc,"one hour (39, mid-window)",521236
+2007-06-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",2044519
+2007-06-15,p04,cape_sfc,every 3 hours (27 to 51),4601101
+2007-06-15,p04,ugrd_pres,"one hour (39, mid-window)",849547
+2007-06-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3398808
+2007-06-15,p04,ugrd_pres,every 3 hours (27 to 51),7651411
+2008-08-15,c00,pwat_eatm,"one hour (39, mid-window)",464134
+2008-08-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1865325
+2008-08-15,c00,pwat_eatm,every 3 hours (27 to 51),4184631
+2008-08-15,c00,cape_sfc,"one hour (39, mid-window)",531089
+2008-08-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2080853
+2008-08-15,c00,cape_sfc,every 3 hours (27 to 51),4686711
+2008-08-15,c00,ugrd_pres,"one hour (39, mid-window)",858830
+2008-08-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3424762
+2008-08-15,c00,ugrd_pres,every 3 hours (27 to 51),7702803
+2008-08-15,p01,pwat_eatm,"one hour (39, mid-window)",468501
+2008-08-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1870409
+2008-08-15,p01,pwat_eatm,every 3 hours (27 to 51),4200161
+2008-08-15,p01,cape_sfc,"one hour (39, mid-window)",523398
+2008-08-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",2060995
+2008-08-15,p01,cape_sfc,every 3 hours (27 to 51),4649394
+2008-08-15,p01,ugrd_pres,"one hour (39, mid-window)",858584
+2008-08-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3445111
+2008-08-15,p01,ugrd_pres,every 3 hours (27 to 51),7738620
+2008-08-15,p02,pwat_eatm,"one hour (39, mid-window)",468431
+2008-08-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1863277
+2008-08-15,p02,pwat_eatm,every 3 hours (27 to 51),4188776
+2008-08-15,p02,cape_sfc,"one hour (39, mid-window)",529121
+2008-08-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",2075755
+2008-08-15,p02,cape_sfc,every 3 hours (27 to 51),4674928
+2008-08-15,p02,ugrd_pres,"one hour (39, mid-window)",862621
+2008-08-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3434498
+2008-08-15,p02,ugrd_pres,every 3 hours (27 to 51),7729539
+2008-08-15,p03,pwat_eatm,"one hour (39, mid-window)",463482
+2008-08-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1861738
+2008-08-15,p03,pwat_eatm,every 3 hours (27 to 51),4179377
+2008-08-15,p03,cape_sfc,"one hour (39, mid-window)",529290
+2008-08-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",2073527
+2008-08-15,p03,cape_sfc,every 3 hours (27 to 51),4664085
+2008-08-15,p03,ugrd_pres,"one hour (39, mid-window)",861049
+2008-08-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3425841
+2008-08-15,p03,ugrd_pres,every 3 hours (27 to 51),7710937
+2008-08-15,p04,pwat_eatm,"one hour (39, mid-window)",465090
+2008-08-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1862591
+2008-08-15,p04,pwat_eatm,every 3 hours (27 to 51),4186402
+2008-08-15,p04,cape_sfc,"one hour (39, mid-window)",531540
+2008-08-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",2084442
+2008-08-15,p04,cape_sfc,every 3 hours (27 to 51),4690215
+2008-08-15,p04,ugrd_pres,"one hour (39, mid-window)",862926
+2008-08-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3440608
+2008-08-15,p04,ugrd_pres,every 3 hours (27 to 51),7733994
+2009-09-15,c00,pwat_eatm,"one hour (39, mid-window)",459721
+2009-09-15,c00,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1836357
+2009-09-15,c00,pwat_eatm,every 3 hours (27 to 51),4124690
+2009-09-15,c00,cape_sfc,"one hour (39, mid-window)",505455
+2009-09-15,c00,cape_sfc,"every 6 hours (30, 36, 42, 48)",2002769
+2009-09-15,c00,cape_sfc,every 3 hours (27 to 51),4507336
+2009-09-15,c00,ugrd_pres,"one hour (39, mid-window)",483944
+2009-09-15,c00,ugrd_pres,"every 6 hours (30, 36, 42, 48)",2287303
+2009-09-15,c00,ugrd_pres,every 3 hours (27 to 51),5060460
+2009-09-15,p01,pwat_eatm,"one hour (39, mid-window)",461303
+2009-09-15,p01,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1842603
+2009-09-15,p01,pwat_eatm,every 3 hours (27 to 51),4135496
+2009-09-15,p01,cape_sfc,"one hour (39, mid-window)",504944
+2009-09-15,p01,cape_sfc,"every 6 hours (30, 36, 42, 48)",1994570
+2009-09-15,p01,cape_sfc,every 3 hours (27 to 51),4487562
+2009-09-15,p01,ugrd_pres,"one hour (39, mid-window)",481053
+2009-09-15,p01,ugrd_pres,"every 6 hours (30, 36, 42, 48)",1933148
+2009-09-15,p01,ugrd_pres,every 3 hours (27 to 51),4706872
+2009-09-15,p02,pwat_eatm,"one hour (39, mid-window)",460421
+2009-09-15,p02,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1830326
+2009-09-15,p02,pwat_eatm,every 3 hours (27 to 51),4126108
+2009-09-15,p02,cape_sfc,"one hour (39, mid-window)",504666
+2009-09-15,p02,cape_sfc,"every 6 hours (30, 36, 42, 48)",1997512
+2009-09-15,p02,cape_sfc,every 3 hours (27 to 51),4495615
+2009-09-15,p02,ugrd_pres,"one hour (39, mid-window)",480392
+2009-09-15,p02,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3027275
+2009-09-15,p02,ugrd_pres,every 3 hours (27 to 51),6158953
+2009-09-15,p03,pwat_eatm,"one hour (39, mid-window)",460984
+2009-09-15,p03,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1834796
+2009-09-15,p03,pwat_eatm,every 3 hours (27 to 51),4124604
+2009-09-15,p03,cape_sfc,"one hour (39, mid-window)",505406
+2009-09-15,p03,cape_sfc,"every 6 hours (30, 36, 42, 48)",1990349
+2009-09-15,p03,cape_sfc,every 3 hours (27 to 51),4476595
+2009-09-15,p03,ugrd_pres,"one hour (39, mid-window)",845814
+2009-09-15,p03,ugrd_pres,"every 6 hours (30, 36, 42, 48)",3390123
+2009-09-15,p03,ugrd_pres,every 3 hours (27 to 51),7617927
+2009-09-15,p04,pwat_eatm,"one hour (39, mid-window)",461875
+2009-09-15,p04,pwat_eatm,"every 6 hours (30, 36, 42, 48)",1843659
+2009-09-15,p04,pwat_eatm,every 3 hours (27 to 51),4142935
+2009-09-15,p04,cape_sfc,"one hour (39, mid-window)",505759
+2009-09-15,p04,cape_sfc,"every 6 hours (30, 36, 42, 48)",1993240
+2009-09-15,p04,cape_sfc,every 3 hours (27 to 51),4486023
+2009-09-15,p04,ugrd_pres,"one hour (39, mid-window)",487396
+2009-09-15,p04,ugrd_pres,"every 6 hours (30, 36, 42, 48)",1941532
+2009-09-15,p04,ugrd_pres,every 3 hours (27 to 51),4735048

@@ -125,8 +125,8 @@ def main() -> None:
                           (results["canary"].dropna() > 0.9).all() and results["canary"].notna().sum() == 2 and same_as_saved("removed")))
     same = all(imerg_limits(table, s, MAIN).equals(imerg_limits(spoiled(table, s), s, MAIN)) for s in splits)
     checks.append(verdict("10. IMERG limits do not change when later years do", same))
-    soft = [p.name for p, text in code.items() if "soft_label" in text and p.name not in ("truth.py", "audit_baselines.py")]
-    checks.append(verdict(f"11. Soft labels are not used in Phase 5: files that call them {soft}", not soft))
+    soft = [p.name for p, text in code.items() if "soft_label" in text and p.name not in ("truth.py", "audit_baselines.py", "borrowing.py", "audit_borrowing.py")]
+    checks.append(verdict(f"11. Soft labels are not used in Phase 5. Files that call them, apart from the Phase 6 method: {soft}", not soft))
     if not all(checks):
         raise SystemExit("STOP: a leakage check failed")
 

@@ -46,13 +46,15 @@ class Forecaster(Protocol):
 Factory = Callable[[], Forecaster]
 
 
-def load_development_rows() -> tuple[pd.DataFrame, pd.DataFrame]:
-    """(Kerala rows of 2000-2009, dropped rows). The locked test years are never read from disk.
+def load_development_rows(helpers: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(Kerala rows of 2000-2009, dropped rows), with the 19 helper districts too if asked. The locked test years are never read from disk.
 
     Rows without the previous day's forecast are dropped for every model, because some
     LightGBM settings use it and all models must be compared on the same rows.
     """
-    table = pd.read_parquet(TABLE_FILE, filters=[("year", "in", list(DEV_YEARS)), ("state", "==", "Kerala")])
+    table = pd.read_parquet(TABLE_FILE, filters=[("year", "in", list(DEV_YEARS))])
+    if not helpers:
+        table = table[table["state"] == "Kerala"].reset_index(drop=True)
     gone = table.isna().any(axis=1)
     return table[~gone].reset_index(drop=True), table[gone].reset_index(drop=True)
 
@@ -133,15 +135,19 @@ LGBM_SETTINGS = {f"{f}, {leaves} leaves, {trees} trees": {"features": f, "num_le
                  for f, leaves, trees in product(LGBM_FEATURES, (4, 8), (100, 200, 400))}
 
 
+def lightgbm_options(setting: str) -> dict:
+    size = {k: v for k, v in LGBM_SETTINGS[setting].items() if k != "features"}
+    return size | {"learning_rate": 0.03, "min_child_samples": 100, "reg_lambda": 10.0, "subsample": 0.8, "subsample_freq": 1,
+                   "colsample_bytree": 0.7, "random_state": SEED, "deterministic": True, "force_row_wise": True, "n_jobs": 1, "verbose": -1}
+
+
 class LightGBMForecast:
     def __init__(self, limit_mm: float, setting: str, extra: Sequence[str] = ()):
-        chosen = dict(LGBM_SETTINGS[setting])
-        self.limit_mm, self.columns, self.size = limit_mm, [*LGBM_FEATURES[chosen.pop("features")], *extra], chosen
+        self.limit_mm, self.setting = limit_mm, setting
+        self.columns = [*LGBM_FEATURES[LGBM_SETTINGS[setting]["features"]], *extra]
 
     def fit(self, train: pd.DataFrame) -> LightGBMForecast:
-        self.model = LGBMClassifier(
-            **self.size, learning_rate=0.03, min_child_samples=100, reg_lambda=10.0, subsample=0.8, subsample_freq=1,
-            colsample_bytree=0.7, random_state=SEED, deterministic=True, force_row_wise=True, n_jobs=1, verbose=-1)
+        self.model = LGBMClassifier(**lightgbm_options(self.setting))
         self.model.fit(train[self.columns], events(train, self.limit_mm))
         return self
 
@@ -172,6 +178,14 @@ def held_out(factory: Factory, train: pd.DataFrame) -> np.ndarray:
     return out
 
 
+def require_enough_events(train: pd.DataFrame, y: np.ndarray) -> None:
+    episodes = label_episodes(train.loc[y == 1, "target_label"]).nunique()
+    if episodes < MIN_TRAIN_EPISODES:
+        raise TooFewEvents(f"{y.sum()} events in {episodes} episodes; {MIN_TRAIN_EPISODES} episodes needed")
+    if any(y[(train["year"] != year).to_numpy()].sum() == 0 for year in train["year"].unique()):
+        raise TooFewEvents("a held-out fold has no event left to fit on")
+
+
 def log_odds(p: np.ndarray) -> np.ndarray:
     p = np.clip(p, MIN_CHANCE, 1 - MIN_CHANCE)
     return np.log(p / (1 - p))[:, None]
@@ -189,11 +203,7 @@ class Calibrated:
 
     def fit(self, train: pd.DataFrame) -> Calibrated:
         y = events(train, self.limit_mm)
-        episodes = label_episodes(train.loc[y == 1, "target_label"]).nunique()
-        if episodes < MIN_TRAIN_EPISODES:
-            raise TooFewEvents(f"{y.sum()} events in {episodes} episodes; {MIN_TRAIN_EPISODES} episodes needed")
-        if any(y[(train["year"] != year).to_numpy()].sum() == 0 for year in train["year"].unique()):
-            raise TooFewEvents("a held-out fold has no event left to fit on")
+        require_enough_events(train, y)
         guesses = {name: held_out(factory, train) for name, factory in self.candidates.items()}
         self.scores = {name: brier(p, y) for name, p in guesses.items()}
         self.chosen = min(self.scores, key=self.scores.get)

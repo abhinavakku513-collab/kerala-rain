@@ -128,7 +128,8 @@ def draw_reliability(bins: pd.DataFrame, limit: float, models: tuple[str, ...] =
     save(fig, f"{prefix}_reliability_{int(limit)}.png")
 
 
-def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline") -> None:
+def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float, models: tuple[str, ...] = MODELS, prefix: str = "baseline",
+                what: str = "Baselines") -> None:
     fig, axes = plt.subplots(2, 2, figsize=(11, 9), sharey="row", layout="constrained")
     for record, model, p, y in by_view(rows, limit, models):
         k = list(RECORD_STYLE).index(record)
@@ -151,7 +152,7 @@ def draw_curves(rows: pd.DataFrame, values: pd.DataFrame, limit: float, models: 
     axes[0, 0].set_ylabel("Share of alerts that were right (precision)", fontsize=9, color=INK)
     axes[1, 0].set_ylabel("Relative value (1 = perfect, 0 = no help)", fontsize=9, color=INK)
     fig.legend(loc="outside lower center", ncols=5, fontsize=9, frameon=False)
-    fig.suptitle(f"Baselines at {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009", fontsize=12, color=INK)
+    fig.suptitle(f"{what} at {limit} mm ({NOTE[limit]}), Kerala, June-September 2006-2009", fontsize=12, color=INK)
     save(fig, f"{prefix}_curves_{int(limit)}.png")
 
 

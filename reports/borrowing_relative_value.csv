@@ -1,0 +1,1145 @@
+threshold_mm,record,model,cost_loss,relative_value,kind,evidence
+64.500000,IMD,neither,0.010000,0.180304,full logistic,main
+64.500000,IMD,neither,0.020000,0.114649,full logistic,main
+64.500000,IMD,neither,0.030000,0.215001,full logistic,main
+64.500000,IMD,neither,0.050000,0.355658,full logistic,main
+64.500000,IMD,neither,0.075000,0.452711,full logistic,main
+64.500000,IMD,neither,0.100000,0.522105,full logistic,main
+64.500000,IMD,neither,0.150000,0.455605,full logistic,main
+64.500000,IMD,neither,0.200000,0.357143,full logistic,main
+64.500000,IMD,neither,0.300000,0.228533,full logistic,main
+64.500000,IMD,neither,0.400000,0.128931,full logistic,main
+64.500000,IMD,neither,0.500000,0.044474,full logistic,main
+64.500000,IMD,A trust 0.25,0.010000,0.204553,full logistic,main
+64.500000,IMD,A trust 0.25,0.020000,0.134279,full logistic,main
+64.500000,IMD,A trust 0.25,0.030000,0.222314,full logistic,main
+64.500000,IMD,A trust 0.25,0.050000,0.366381,full logistic,main
+64.500000,IMD,A trust 0.25,0.075000,0.447157,full logistic,main
+64.500000,IMD,A trust 0.25,0.100000,0.526064,full logistic,main
+64.500000,IMD,A trust 0.25,0.150000,0.449580,full logistic,main
+64.500000,IMD,A trust 0.25,0.200000,0.361523,full logistic,main
+64.500000,IMD,A trust 0.25,0.300000,0.224682,full logistic,main
+64.500000,IMD,A trust 0.25,0.400000,0.129380,full logistic,main
+64.500000,IMD,A trust 0.25,0.500000,0.041779,full logistic,main
+64.500000,IMD,A trust 0.5,0.010000,0.187067,full logistic,main
+64.500000,IMD,A trust 0.5,0.020000,0.131805,full logistic,main
+64.500000,IMD,A trust 0.5,0.030000,0.209667,full logistic,main
+64.500000,IMD,A trust 0.5,0.050000,0.364731,full logistic,main
+64.500000,IMD,A trust 0.5,0.075000,0.453866,full logistic,main
+64.500000,IMD,A trust 0.5,0.100000,0.521775,full logistic,main
+64.500000,IMD,A trust 0.5,0.150000,0.441176,full logistic,main
+64.500000,IMD,A trust 0.5,0.200000,0.357817,full logistic,main
+64.500000,IMD,A trust 0.5,0.300000,0.219291,full logistic,main
+64.500000,IMD,A trust 0.5,0.400000,0.128482,full logistic,main
+64.500000,IMD,A trust 0.5,0.500000,0.033693,full logistic,main
+64.500000,IMD,B tau 0.5,0.010000,0.197295,full logistic,main
+64.500000,IMD,B tau 0.5,0.020000,0.133949,full logistic,main
+64.500000,IMD,B tau 0.5,0.030000,0.211151,full logistic,main
+64.500000,IMD,B tau 0.5,0.050000,0.355328,full logistic,main
+64.500000,IMD,B tau 0.5,0.075000,0.453701,full logistic,main
+64.500000,IMD,B tau 0.5,0.100000,0.523919,full logistic,main
+64.500000,IMD,B tau 0.5,0.150000,0.455763,full logistic,main
+64.500000,IMD,B tau 0.5,0.200000,0.358827,full logistic,main
+64.500000,IMD,B tau 0.5,0.300000,0.234886,full logistic,main
+64.500000,IMD,B tau 0.5,0.400000,0.126685,full logistic,main
+64.500000,IMD,B tau 0.5,0.500000,0.045822,full logistic,main
+64.500000,IMD,B tau 1,0.010000,0.180304,full logistic,main
+64.500000,IMD,B tau 1,0.020000,0.114649,full logistic,main
+64.500000,IMD,B tau 1,0.030000,0.215001,full logistic,main
+64.500000,IMD,B tau 1,0.050000,0.355658,full logistic,main
+64.500000,IMD,B tau 1,0.075000,0.452711,full logistic,main
+64.500000,IMD,B tau 1,0.100000,0.522105,full logistic,main
+64.500000,IMD,B tau 1,0.150000,0.455605,full logistic,main
+64.500000,IMD,B tau 1,0.200000,0.357143,full logistic,main
+64.500000,IMD,B tau 1,0.300000,0.228533,full logistic,main
+64.500000,IMD,B tau 1,0.400000,0.128931,full logistic,main
+64.500000,IMD,B tau 1,0.500000,0.044474,full logistic,main
+64.500000,IMD,B tau 2,0.010000,0.180304,full logistic,main
+64.500000,IMD,B tau 2,0.020000,0.114649,full logistic,main
+64.500000,IMD,B tau 2,0.030000,0.215001,full logistic,main
+64.500000,IMD,B tau 2,0.050000,0.355658,full logistic,main
+64.500000,IMD,B tau 2,0.075000,0.452711,full logistic,main
+64.500000,IMD,B tau 2,0.100000,0.522105,full logistic,main
+64.500000,IMD,B tau 2,0.150000,0.455605,full logistic,main
+64.500000,IMD,B tau 2,0.200000,0.357143,full logistic,main
+64.500000,IMD,B tau 2,0.300000,0.228533,full logistic,main
+64.500000,IMD,B tau 2,0.400000,0.128931,full logistic,main
+64.500000,IMD,B tau 2,0.500000,0.044474,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.010000,0.200099,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.020000,0.136424,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.030000,0.218300,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.050000,0.367700,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.075000,0.446497,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.100000,0.529033,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.150000,0.450055,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.200000,0.362534,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.300000,0.232384,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.400000,0.128931,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.500000,0.043127,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.010000,0.204553,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.020000,0.134279,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.030000,0.222314,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.050000,0.366381,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.075000,0.447157,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.100000,0.526064,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.150000,0.449580,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.200000,0.361523,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.300000,0.224682,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.400000,0.129380,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.500000,0.041779,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.010000,0.204553,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.020000,0.134279,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.030000,0.222314,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.050000,0.366381,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.075000,0.447157,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.100000,0.526064,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.150000,0.449580,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.200000,0.361523,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.300000,0.224682,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.400000,0.129380,full logistic,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.500000,0.041779,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.010000,0.168921,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.020000,0.142857,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.030000,0.227648,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.050000,0.370835,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.075000,0.445563,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.100000,0.527219,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.150000,0.439591,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.200000,0.354784,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.300000,0.220832,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.400000,0.129829,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.500000,0.033693,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.010000,0.187067,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.020000,0.131805,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.030000,0.209667,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.050000,0.364731,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.075000,0.453866,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.100000,0.521775,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.150000,0.441176,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.200000,0.357817,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.300000,0.219291,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.400000,0.128482,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.500000,0.033693,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.010000,0.187067,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.020000,0.131805,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.030000,0.209667,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.050000,0.364731,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.075000,0.453866,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.100000,0.521775,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.150000,0.441176,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.200000,0.357817,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.300000,0.219291,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.400000,0.128482,full logistic,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.500000,0.033693,full logistic,main
+64.500000,IMD,all 33 equal,0.010000,0.175025,full logistic,main
+64.500000,IMD,all 33 equal,0.020000,0.121412,full logistic,main
+64.500000,IMD,all 33 equal,0.030000,0.174530,full logistic,main
+64.500000,IMD,all 33 equal,0.050000,0.308644,full logistic,main
+64.500000,IMD,all 33 equal,0.075000,0.438139,full logistic,main
+64.500000,IMD,all 33 equal,0.100000,0.523755,full logistic,main
+64.500000,IMD,all 33 equal,0.150000,0.450848,full logistic,main
+64.500000,IMD,all 33 equal,0.200000,0.357143,full logistic,main
+64.500000,IMD,all 33 equal,0.300000,0.229496,full logistic,main
+64.500000,IMD,all 33 equal,0.400000,0.106918,full logistic,main
+64.500000,IMD,all 33 equal,0.500000,0.049865,full logistic,main
+64.500000,IMERG,neither,0.010000,0.015041,full logistic,main
+64.500000,IMERG,neither,0.020000,-0.105936,full logistic,main
+64.500000,IMERG,neither,0.030000,-0.064154,full logistic,main
+64.500000,IMERG,neither,0.050000,0.193434,full logistic,main
+64.500000,IMERG,neither,0.075000,0.387784,full logistic,main
+64.500000,IMERG,neither,0.100000,0.438540,full logistic,main
+64.500000,IMERG,neither,0.150000,0.326513,full logistic,main
+64.500000,IMERG,neither,0.200000,0.247585,full logistic,main
+64.500000,IMERG,neither,0.300000,0.123533,full logistic,main
+64.500000,IMERG,neither,0.400000,0.054750,full logistic,main
+64.500000,IMERG,neither,0.500000,-0.014493,full logistic,main
+64.500000,IMERG,A trust 0.25,0.010000,0.071163,full logistic,main
+64.500000,IMERG,A trust 0.25,0.020000,-0.110949,full logistic,main
+64.500000,IMERG,A trust 0.25,0.030000,-0.051593,full logistic,main
+64.500000,IMERG,A trust 0.25,0.050000,0.191008,full logistic,main
+64.500000,IMERG,A trust 0.25,0.075000,0.388808,full logistic,main
+64.500000,IMERG,A trust 0.25,0.100000,0.446413,full logistic,main
+64.500000,IMERG,A trust 0.25,0.150000,0.330681,full logistic,main
+64.500000,IMERG,A trust 0.25,0.200000,0.256844,full logistic,main
+64.500000,IMERG,A trust 0.25,0.300000,0.135036,full logistic,main
+64.500000,IMERG,A trust 0.25,0.400000,0.063339,full logistic,main
+64.500000,IMERG,A trust 0.25,0.500000,-0.004831,full logistic,main
+64.500000,IMERG,A trust 0.5,0.010000,0.118713,full logistic,main
+64.500000,IMERG,A trust 0.5,0.020000,-0.113375,full logistic,main
+64.500000,IMERG,A trust 0.5,0.030000,-0.069384,full logistic,main
+64.500000,IMERG,A trust 0.5,0.050000,0.192625,full logistic,main
+64.500000,IMERG,A trust 0.5,0.075000,0.391072,full logistic,main
+64.500000,IMERG,A trust 0.5,0.100000,0.448918,full logistic,main
+64.500000,IMERG,A trust 0.5,0.150000,0.333902,full logistic,main
+64.500000,IMERG,A trust 0.5,0.200000,0.262480,full logistic,main
+64.500000,IMERG,A trust 0.5,0.300000,0.146998,full logistic,main
+64.500000,IMERG,A trust 0.5,0.400000,0.062265,full logistic,main
+64.500000,IMERG,A trust 0.5,0.500000,0.008052,full logistic,main
+64.500000,IMERG,B tau 0.5,0.010000,0.047873,full logistic,main
+64.500000,IMERG,B tau 0.5,0.020000,-0.095099,full logistic,main
+64.500000,IMERG,B tau 0.5,0.030000,-0.073319,full logistic,main
+64.500000,IMERG,B tau 0.5,0.050000,0.199579,full logistic,main
+64.500000,IMERG,B tau 0.5,0.075000,0.386598,full logistic,main
+64.500000,IMERG,B tau 0.5,0.100000,0.436930,full logistic,main
+64.500000,IMERG,B tau 0.5,0.150000,0.322914,full logistic,main
+64.500000,IMERG,B tau 0.5,0.200000,0.245572,full logistic,main
+64.500000,IMERG,B tau 0.5,0.300000,0.128824,full logistic,main
+64.500000,IMERG,B tau 0.5,0.400000,0.057434,full logistic,main
+64.500000,IMERG,B tau 0.5,0.500000,-0.012882,full logistic,main
+64.500000,IMERG,B tau 1,0.010000,0.015041,full logistic,main
+64.500000,IMERG,B tau 1,0.020000,-0.105936,full logistic,main
+64.500000,IMERG,B tau 1,0.030000,-0.064154,full logistic,main
+64.500000,IMERG,B tau 1,0.050000,0.193434,full logistic,main
+64.500000,IMERG,B tau 1,0.075000,0.387784,full logistic,main
+64.500000,IMERG,B tau 1,0.100000,0.438540,full logistic,main
+64.500000,IMERG,B tau 1,0.150000,0.326513,full logistic,main
+64.500000,IMERG,B tau 1,0.200000,0.247585,full logistic,main
+64.500000,IMERG,B tau 1,0.300000,0.123533,full logistic,main
+64.500000,IMERG,B tau 1,0.400000,0.054750,full logistic,main
+64.500000,IMERG,B tau 1,0.500000,-0.014493,full logistic,main
+64.500000,IMERG,B tau 2,0.010000,0.015041,full logistic,main
+64.500000,IMERG,B tau 2,0.020000,-0.105936,full logistic,main
+64.500000,IMERG,B tau 2,0.030000,-0.064154,full logistic,main
+64.500000,IMERG,B tau 2,0.050000,0.193434,full logistic,main
+64.500000,IMERG,B tau 2,0.075000,0.387784,full logistic,main
+64.500000,IMERG,B tau 2,0.100000,0.438540,full logistic,main
+64.500000,IMERG,B tau 2,0.150000,0.326513,full logistic,main
+64.500000,IMERG,B tau 2,0.200000,0.247585,full logistic,main
+64.500000,IMERG,B tau 2,0.300000,0.123533,full logistic,main
+64.500000,IMERG,B tau 2,0.400000,0.054750,full logistic,main
+64.500000,IMERG,B tau 2,0.500000,-0.014493,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.010000,0.082969,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.020000,-0.125020,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.030000,-0.044746,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.050000,0.189067,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.075000,0.386005,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.100000,0.444266,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.150000,0.323671,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.200000,0.260064,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.300000,0.141937,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.400000,0.062802,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.500000,-0.003221,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.010000,0.071163,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.020000,-0.110949,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.030000,-0.051593,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.050000,0.191008,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.075000,0.388808,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.100000,0.446413,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.150000,0.330681,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.200000,0.256844,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.300000,0.135036,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.400000,0.063339,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.500000,-0.004831,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.010000,0.071163,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.020000,-0.110949,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.030000,-0.051593,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.050000,0.191008,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.075000,0.388808,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.100000,0.446413,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.150000,0.330681,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.200000,0.256844,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.300000,0.135036,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.400000,0.063339,full logistic,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.500000,-0.004831,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.010000,0.117095,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.020000,-0.110626,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.030000,-0.046364,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.050000,0.195374,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.075000,0.385088,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.100000,0.449454,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.150000,0.326324,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.200000,0.260870,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.300000,0.144237,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.400000,0.063875,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.500000,0.014493,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.010000,0.118713,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.020000,-0.113375,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.030000,-0.069384,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.050000,0.192625,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.075000,0.391072,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.100000,0.448918,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.150000,0.333902,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.200000,0.262480,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.300000,0.146998,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.400000,0.062265,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.500000,0.008052,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.010000,0.118713,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.020000,-0.113375,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.030000,-0.069384,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.050000,0.192625,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.075000,0.391072,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.100000,0.448918,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.150000,0.333902,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.200000,0.262480,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.300000,0.146998,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.400000,0.062265,full logistic,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.500000,0.008052,full logistic,main
+64.500000,IMERG,all 33 equal,0.010000,0.074559,full logistic,main
+64.500000,IMERG,all 33 equal,0.020000,-0.123565,full logistic,main
+64.500000,IMERG,all 33 equal,0.030000,-0.033748,full logistic,main
+64.500000,IMERG,all 33 equal,0.050000,0.182921,full logistic,main
+64.500000,IMERG,all 33 equal,0.075000,0.379967,full logistic,main
+64.500000,IMERG,all 33 equal,0.100000,0.438540,full logistic,main
+64.500000,IMERG,all 33 equal,0.150000,0.330302,full logistic,main
+64.500000,IMERG,all 33 equal,0.200000,0.253623,full logistic,main
+64.500000,IMERG,all 33 equal,0.300000,0.129285,full logistic,main
+64.500000,IMERG,all 33 equal,0.400000,0.044552,full logistic,main
+64.500000,IMERG,all 33 equal,0.500000,-0.008052,full logistic,main
+115.600000,IMD,neither,0.010000,0.592715,full logistic,limited evidence
+115.600000,IMD,neither,0.020000,0.712372,full logistic,limited evidence
+115.600000,IMD,neither,0.030000,0.639046,full logistic,limited evidence
+115.600000,IMD,neither,0.050000,0.517105,full logistic,limited evidence
+115.600000,IMD,neither,0.075000,0.391047,full logistic,limited evidence
+115.600000,IMD,neither,0.100000,0.265278,full logistic,limited evidence
+115.600000,IMD,neither,0.150000,0.094118,full logistic,limited evidence
+115.600000,IMD,neither,0.200000,0.043750,full logistic,limited evidence
+115.600000,IMD,neither,0.300000,-0.050893,full logistic,limited evidence
+115.600000,IMD,neither,0.400000,-0.085417,full logistic,limited evidence
+115.600000,IMD,neither,0.500000,-0.106250,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.010000,0.600692,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.020000,0.713877,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.030000,0.627964,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.050000,0.515789,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.075000,0.384459,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.100000,0.264583,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.150000,0.087868,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.200000,0.043750,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.300000,-0.062500,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.400000,-0.083333,full logistic,limited evidence
+115.600000,IMD,A trust 0.25,0.500000,-0.106250,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.010000,0.588350,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.020000,0.715683,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.030000,0.629768,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.050000,0.541118,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.075000,0.370439,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.100000,0.264583,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.150000,0.073162,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.200000,0.043750,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.300000,-0.069643,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.400000,-0.110417,full logistic,limited evidence
+115.600000,IMD,A trust 0.5,0.500000,-0.118750,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.010000,0.619055,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.020000,0.694612,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.030000,0.650387,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.050000,0.523355,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.075000,0.379561,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.100000,0.261111,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.150000,0.143382,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.200000,0.043750,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.300000,-0.068750,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.400000,-0.089583,full logistic,limited evidence
+115.600000,IMD,B tau 0.5,0.500000,-0.118750,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.010000,0.625978,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.020000,0.675045,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.030000,0.644523,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.050000,0.511513,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.075000,0.376182,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.100000,0.251389,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.150000,0.130882,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.200000,0.064063,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.300000,-0.056250,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.400000,-0.135417,full logistic,limited evidence
+115.600000,IMD,B tau 1,0.500000,-0.162500,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.010000,0.588952,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.020000,0.684226,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.030000,0.643363,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.050000,0.493750,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.075000,0.360811,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.100000,0.262500,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.150000,0.119118,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.200000,0.062500,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.300000,-0.066964,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.400000,-0.135417,full logistic,limited evidence
+115.600000,IMD,B tau 2,0.500000,-0.162500,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.010000,0.615141,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.020000,0.703793,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.030000,0.634021,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.050000,0.528947,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.075000,0.373818,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.100000,0.259722,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.150000,0.116176,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.200000,0.046875,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.300000,-0.086607,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.400000,-0.097917,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.500000,-0.137500,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.010000,0.621162,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.020000,0.679711,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.030000,0.635180,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.050000,0.502632,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.075000,0.374155,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.100000,0.257639,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.150000,0.113971,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.200000,0.035938,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.300000,-0.065179,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.400000,-0.135417,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.500000,-0.162500,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.010000,0.584287,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.020000,0.673841,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.030000,0.640464,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.050000,0.505263,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.075000,0.352027,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.100000,0.255556,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.150000,0.103309,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.200000,0.037500,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.300000,-0.075000,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.400000,-0.143750,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.500000,-0.200000,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.010000,0.619055,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.020000,0.698826,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.030000,0.637371,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.050000,0.521382,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.075000,0.367061,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.100000,0.246528,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.150000,0.087132,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.200000,0.032813,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.300000,-0.072321,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.400000,-0.112500,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.500000,-0.137500,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.010000,0.602800,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.020000,0.676701,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.030000,0.638144,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.050000,0.500658,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.075000,0.362838,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.100000,0.238194,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.150000,0.117279,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.200000,0.025000,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.300000,-0.072321,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.400000,-0.143750,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.500000,-0.168750,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.010000,0.580825,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.020000,0.670831,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.030000,0.631894,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.050000,0.500658,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.075000,0.361318,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.100000,0.245139,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.150000,0.105515,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.200000,0.032812,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.300000,-0.089286,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.400000,-0.145833,full logistic,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.500000,-0.200000,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.010000,0.594220,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.020000,0.676400,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.030000,0.642397,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.050000,0.509539,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.075000,0.344932,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.100000,0.261806,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.150000,0.138603,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.200000,0.028125,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.300000,-0.068750,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.400000,-0.152083,full logistic,limited evidence
+115.600000,IMD,all 33 equal,0.500000,-0.175000,full logistic,limited evidence
+115.600000,IMERG,neither,0.010000,0.163932,full logistic,limited evidence
+115.600000,IMERG,neither,0.020000,0.392996,full logistic,limited evidence
+115.600000,IMERG,neither,0.030000,0.484036,full logistic,limited evidence
+115.600000,IMERG,neither,0.050000,0.342265,full logistic,limited evidence
+115.600000,IMERG,neither,0.075000,0.248976,full logistic,limited evidence
+115.600000,IMERG,neither,0.100000,0.164310,full logistic,limited evidence
+115.600000,IMERG,neither,0.150000,0.059180,full logistic,limited evidence
+115.600000,IMERG,neither,0.200000,0.013636,full logistic,limited evidence
+115.600000,IMERG,neither,0.300000,-0.064069,full logistic,limited evidence
+115.600000,IMERG,neither,0.400000,-0.088889,full logistic,limited evidence
+115.600000,IMERG,neither,0.500000,-0.096970,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.010000,0.174082,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.020000,0.404162,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.030000,0.492971,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.050000,0.360128,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.075000,0.250123,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.100000,0.176431,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.150000,0.038859,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.200000,0.004545,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.300000,-0.058009,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.400000,-0.096970,full logistic,limited evidence
+115.600000,IMERG,A trust 0.25,0.500000,-0.096970,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.010000,0.179665,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.020000,0.398241,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.030000,0.488847,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.050000,0.366188,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.075000,0.243079,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.100000,0.170370,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.150000,0.059180,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.200000,0.003030,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.300000,-0.056277,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.400000,-0.103030,full logistic,limited evidence
+115.600000,IMERG,A trust 0.5,0.500000,-0.103030,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.010000,0.121976,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.020000,0.405684,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.030000,0.463230,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.050000,0.361085,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.075000,0.251433,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.100000,0.173737,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.150000,0.079501,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.200000,-0.001515,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.300000,-0.064069,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.400000,-0.103030,full logistic,limited evidence
+115.600000,IMERG,B tau 0.5,0.500000,-0.115152,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.010000,0.109795,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.020000,0.399932,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.030000,0.457170,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.050000,0.356619,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.075000,0.267813,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.100000,0.164983,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.150000,0.074510,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.200000,0.000000,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.300000,-0.064069,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.400000,-0.157576,full logistic,limited evidence
+115.600000,IMERG,B tau 1,0.500000,-0.169697,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.010000,0.066486,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.020000,0.392658,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.030000,0.467791,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.050000,0.351834,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.075000,0.266011,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.100000,0.169697,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.150000,0.062032,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.200000,-0.001515,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.300000,-0.100433,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.400000,-0.167677,full logistic,limited evidence
+115.600000,IMERG,B tau 2,0.500000,-0.181818,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.010000,0.118423,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.020000,0.407884,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.030000,0.460419,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.050000,0.372887,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.075000,0.258968,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.100000,0.193266,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.150000,0.067380,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.200000,0.000000,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.300000,-0.081385,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.400000,-0.111111,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.500000,-0.133333,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.010000,0.105058,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.020000,0.397226,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.030000,0.467042,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.050000,0.360447,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.075000,0.265848,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.100000,0.177778,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.150000,0.058111,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.200000,-0.004545,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.300000,-0.072727,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.400000,-0.147475,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.500000,-0.169697,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.010000,0.078498,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.020000,0.398241,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.030000,0.471415,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.050000,0.369378,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.075000,0.270598,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.100000,0.176431,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.150000,0.040642,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.200000,-0.003030,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.300000,-0.090909,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.400000,-0.185859,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.500000,-0.206061,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.010000,0.124344,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.020000,0.402301,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.030000,0.464230,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.050000,0.372249,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.075000,0.259459,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.100000,0.186532,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.150000,0.046346,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.200000,0.010606,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.300000,-0.058874,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.400000,-0.115152,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.500000,-0.133333,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.010000,0.118423,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.020000,0.393842,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.030000,0.470291,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.050000,0.358852,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.075000,0.261916,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.100000,0.173064,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.150000,0.054189,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.200000,0.007576,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.300000,-0.070996,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.400000,-0.145455,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.500000,-0.175758,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.010000,0.092539,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.020000,0.386398,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.030000,0.469916,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.050000,0.370654,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.075000,0.272563,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.100000,0.159596,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.150000,0.063102,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.200000,-0.006061,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.300000,-0.084848,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.400000,-0.167677,full logistic,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.500000,-0.193939,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.010000,0.072238,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.020000,0.384030,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.030000,0.473102,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.050000,0.372887,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.075000,0.276822,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.100000,0.162290,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.150000,0.073797,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.200000,0.001515,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.300000,-0.076190,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.400000,-0.173737,full logistic,limited evidence
+115.600000,IMERG,all 33 equal,0.500000,-0.181818,full logistic,limited evidence
+64.500000,IMD,neither,0.010000,0.154240,LightGBM,main
+64.500000,IMD,neither,0.020000,0.194985,LightGBM,main
+64.500000,IMD,neither,0.030000,0.222149,LightGBM,main
+64.500000,IMD,neither,0.050000,0.388156,LightGBM,main
+64.500000,IMD,neither,0.075000,0.493676,LightGBM,main
+64.500000,IMD,neither,0.100000,0.551138,LightGBM,main
+64.500000,IMD,neither,0.150000,0.502140,LightGBM,main
+64.500000,IMD,neither,0.200000,0.400606,LightGBM,main
+64.500000,IMD,neither,0.300000,0.258568,LightGBM,main
+64.500000,IMD,neither,0.400000,0.159928,LightGBM,main
+64.500000,IMD,neither,0.500000,0.070081,LightGBM,main
+64.500000,IMD,A trust 0.25,0.010000,0.094028,LightGBM,main
+64.500000,IMD,A trust 0.25,0.020000,0.189211,LightGBM,main
+64.500000,IMD,A trust 0.25,0.030000,0.224293,LightGBM,main
+64.500000,IMD,A trust 0.25,0.050000,0.405642,LightGBM,main
+64.500000,IMD,A trust 0.25,0.075000,0.504784,LightGBM,main
+64.500000,IMD,A trust 0.25,0.100000,0.567140,LightGBM,main
+64.500000,IMD,A trust 0.25,0.150000,0.486047,LightGBM,main
+64.500000,IMD,A trust 0.25,0.200000,0.401617,LightGBM,main
+64.500000,IMD,A trust 0.25,0.300000,0.236234,LightGBM,main
+64.500000,IMD,A trust 0.25,0.400000,0.154088,LightGBM,main
+64.500000,IMD,A trust 0.25,0.500000,0.079515,LightGBM,main
+64.500000,IMD,A trust 0.5,0.010000,0.127351,LightGBM,main
+64.500000,IMD,A trust 0.5,0.020000,0.199934,LightGBM,main
+64.500000,IMD,A trust 0.5,0.030000,0.240845,LightGBM,main
+64.500000,IMD,A trust 0.5,0.050000,0.374959,LightGBM,main
+64.500000,IMD,A trust 0.5,0.075000,0.491477,LightGBM,main
+64.500000,IMD,A trust 0.5,0.100000,0.562026,LightGBM,main
+64.500000,IMD,A trust 0.5,0.150000,0.484065,LightGBM,main
+64.500000,IMD,A trust 0.5,0.200000,0.392183,LightGBM,main
+64.500000,IMD,A trust 0.5,0.300000,0.241432,LightGBM,main
+64.500000,IMD,A trust 0.5,0.400000,0.154537,LightGBM,main
+64.500000,IMD,A trust 0.5,0.500000,0.078167,LightGBM,main
+64.500000,IMD,B tau 0.5,0.010000,0.128176,LightGBM,main
+64.500000,IMD,B tau 0.5,0.020000,0.165292,LightGBM,main
+64.500000,IMD,B tau 0.5,0.030000,0.242934,LightGBM,main
+64.500000,IMD,B tau 0.5,0.050000,0.384362,LightGBM,main
+64.500000,IMD,B tau 0.5,0.075000,0.481194,LightGBM,main
+64.500000,IMD,B tau 0.5,0.100000,0.548169,LightGBM,main
+64.500000,IMD,B tau 0.5,0.150000,0.504043,LightGBM,main
+64.500000,IMD,B tau 0.5,0.200000,0.414084,LightGBM,main
+64.500000,IMD,B tau 0.5,0.300000,0.266461,LightGBM,main
+64.500000,IMD,B tau 0.5,0.400000,0.156783,LightGBM,main
+64.500000,IMD,B tau 0.5,0.500000,0.070081,LightGBM,main
+64.500000,IMD,B tau 1,0.010000,0.164302,LightGBM,main
+64.500000,IMD,B tau 1,0.020000,0.162323,LightGBM,main
+64.500000,IMD,B tau 1,0.030000,0.232542,LightGBM,main
+64.500000,IMD,B tau 1,0.050000,0.363576,LightGBM,main
+64.500000,IMD,B tau 1,0.075000,0.486583,LightGBM,main
+64.500000,IMD,B tau 1,0.100000,0.552788,LightGBM,main
+64.500000,IMD,B tau 1,0.150000,0.492707,LightGBM,main
+64.500000,IMD,B tau 1,0.200000,0.402628,LightGBM,main
+64.500000,IMD,B tau 1,0.300000,0.273777,LightGBM,main
+64.500000,IMD,B tau 1,0.400000,0.176550,LightGBM,main
+64.500000,IMD,B tau 1,0.500000,0.083558,LightGBM,main
+64.500000,IMD,B tau 2,0.010000,0.171396,LightGBM,main
+64.500000,IMD,B tau 2,0.020000,0.152755,LightGBM,main
+64.500000,IMD,B tau 2,0.030000,0.217365,LightGBM,main
+64.500000,IMD,B tau 2,0.050000,0.364236,LightGBM,main
+64.500000,IMD,B tau 2,0.075000,0.478115,LightGBM,main
+64.500000,IMD,B tau 2,0.100000,0.551798,LightGBM,main
+64.500000,IMD,B tau 2,0.150000,0.487474,LightGBM,main
+64.500000,IMD,B tau 2,0.200000,0.394879,LightGBM,main
+64.500000,IMD,B tau 2,0.300000,0.262803,LightGBM,main
+64.500000,IMD,B tau 2,0.400000,0.172058,LightGBM,main
+64.500000,IMD,B tau 2,0.500000,0.072776,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.010000,0.108875,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.020000,0.167766,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.030000,0.263169,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.050000,0.391950,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.075000,0.485593,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.100000,0.552953,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.150000,0.500872,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.200000,0.408019,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.300000,0.261070,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.400000,0.165319,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 0.5,0.500000,0.083558,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.010000,0.063016,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.020000,0.153580,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.030000,0.215330,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.050000,0.365886,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.075000,0.472836,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.100000,0.543385,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.150000,0.468527,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.200000,0.411725,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.300000,0.266461,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.400000,0.154088,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 1,0.500000,0.072776,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.010000,0.066315,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.020000,0.168261,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.030000,0.229737,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.050000,0.361762,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.075000,0.478775,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.100000,0.542065,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.150000,0.478040,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.200000,0.395553,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.300000,0.264921,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.400000,0.167116,LightGBM,main
+64.500000,IMD,A+B trust 0.25 tau 2,0.500000,0.082210,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.010000,0.092049,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.020000,0.163312,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.030000,0.255526,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.050000,0.388816,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.075000,0.498680,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.100000,0.554767,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.150000,0.487554,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.200000,0.397911,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.300000,0.265114,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.400000,0.156334,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 0.5,0.500000,0.083558,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.010000,0.054108,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.020000,0.119433,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.030000,0.213406,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.050000,0.380073,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.075000,0.466623,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.100000,0.533652,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.150000,0.465752,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.200000,0.391509,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.300000,0.256642,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.400000,0.146900,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 1,0.500000,0.060647,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.010000,0.075058,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.020000,0.174530,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.030000,0.237655,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.050000,0.374794,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.075000,0.474156,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.100000,0.535467,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.150000,0.471540,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.200000,0.390162,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.300000,0.250866,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.400000,0.165319,LightGBM,main
+64.500000,IMD,A+B trust 0.5 tau 2,0.500000,0.079515,LightGBM,main
+64.500000,IMD,all 33 equal,0.010000,0.079512,LightGBM,main
+64.500000,IMD,all 33 equal,0.020000,0.163972,LightGBM,main
+64.500000,IMD,all 33 equal,0.030000,0.209557,LightGBM,main
+64.500000,IMD,all 33 equal,0.050000,0.326790,LightGBM,main
+64.500000,IMD,all 33 equal,0.075000,0.460849,LightGBM,main
+64.500000,IMD,all 33 equal,0.100000,0.546684,LightGBM,main
+64.500000,IMD,all 33 equal,0.150000,0.480498,LightGBM,main
+64.500000,IMD,all 33 equal,0.200000,0.397237,LightGBM,main
+64.500000,IMD,all 33 equal,0.300000,0.265306,LightGBM,main
+64.500000,IMD,all 33 equal,0.400000,0.148697,LightGBM,main
+64.500000,IMD,all 33 equal,0.500000,0.063342,LightGBM,main
+64.500000,IMERG,neither,0.010000,-0.075206,LightGBM,main
+64.500000,IMERG,neither,0.020000,-0.027171,LightGBM,main
+64.500000,IMERG,neither,0.030000,0.039894,LightGBM,main
+64.500000,IMERG,neither,0.050000,0.247938,LightGBM,main
+64.500000,IMERG,neither,0.075000,0.412852,LightGBM,main
+64.500000,IMERG,neither,0.100000,0.461084,LightGBM,main
+64.500000,IMERG,neither,0.150000,0.374538,LightGBM,main
+64.500000,IMERG,neither,0.200000,0.305556,LightGBM,main
+64.500000,IMERG,neither,0.300000,0.161721,LightGBM,main
+64.500000,IMERG,neither,0.400000,0.070317,LightGBM,main
+64.500000,IMERG,neither,0.500000,0.025765,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.010000,-0.101892,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.020000,-0.016659,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.030000,0.041997,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.050000,0.242439,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.075000,0.419430,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.100000,0.469494,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.150000,0.379937,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.200000,0.298712,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.300000,0.162641,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.400000,0.079442,LightGBM,main
+64.500000,IMERG,A trust 0.25,0.500000,0.059581,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.010000,-0.117742,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.020000,-0.030406,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.030000,0.052833,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.050000,0.238234,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.075000,0.406383,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.100000,0.480050,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.150000,0.387042,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.200000,0.293478,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.300000,0.173453,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.400000,0.112185,LightGBM,main
+64.500000,IMERG,A trust 0.5,0.500000,0.074074,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.010000,-0.084587,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.020000,-0.040110,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.030000,0.027926,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.050000,0.240983,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.075000,0.398458,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.100000,0.457864,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.150000,0.371128,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.200000,0.297504,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.300000,0.155049,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.400000,0.074611,LightGBM,main
+64.500000,IMERG,B tau 0.5,0.500000,0.025765,LightGBM,main
+64.500000,IMERG,B tau 1,0.010000,-0.097687,LightGBM,main
+64.500000,IMERG,B tau 1,0.020000,-0.099628,LightGBM,main
+64.500000,IMERG,B tau 1,0.030000,0.028519,LightGBM,main
+64.500000,IMERG,B tau 1,0.050000,0.214136,LightGBM,main
+64.500000,IMERG,B tau 1,0.075000,0.397272,LightGBM,main
+64.500000,IMERG,B tau 1,0.100000,0.453927,LightGBM,main
+64.500000,IMERG,B tau 1,0.150000,0.363266,LightGBM,main
+64.500000,IMERG,B tau 1,0.200000,0.291868,LightGBM,main
+64.500000,IMERG,B tau 1,0.300000,0.145388,LightGBM,main
+64.500000,IMERG,B tau 1,0.400000,0.082126,LightGBM,main
+64.500000,IMERG,B tau 1,0.500000,0.035427,LightGBM,main
+64.500000,IMERG,B tau 2,0.010000,-0.090733,LightGBM,main
+64.500000,IMERG,B tau 2,0.020000,-0.068575,LightGBM,main
+64.500000,IMERG,B tau 2,0.030000,0.013640,LightGBM,main
+64.500000,IMERG,B tau 2,0.050000,0.218017,LightGBM,main
+64.500000,IMERG,B tau 2,0.075000,0.395439,LightGBM,main
+64.500000,IMERG,B tau 2,0.100000,0.451065,LightGBM,main
+64.500000,IMERG,B tau 2,0.150000,0.366487,LightGBM,main
+64.500000,IMERG,B tau 2,0.200000,0.284622,LightGBM,main
+64.500000,IMERG,B tau 2,0.300000,0.139176,LightGBM,main
+64.500000,IMERG,B tau 2,0.400000,0.068706,LightGBM,main
+64.500000,IMERG,B tau 2,0.500000,0.035427,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.010000,-0.087336,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.020000,-0.070031,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.030000,0.063939,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.050000,0.232250,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.075000,0.398458,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.100000,0.466631,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.150000,0.374917,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.200000,0.302335,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.300000,0.162411,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.400000,0.095545,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 0.5,0.500000,0.054750,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.010000,-0.132298,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.020000,-0.108200,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.030000,0.027818,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.050000,0.216400,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.075000,0.385951,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.100000,0.452675,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.150000,0.360898,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.200000,0.300725,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.300000,0.150449,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.400000,0.090177,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 1,0.500000,0.048309,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.010000,-0.129064,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.020000,-0.069546,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.030000,0.031161,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.050000,0.202652,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.075000,0.389617,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.100000,0.447665,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.150000,0.357109,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.200000,0.289452,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.300000,0.155510,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.400000,0.084273,LightGBM,main
+64.500000,IMERG,A+B trust 0.25 tau 2,0.500000,0.059581,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.010000,-0.120006,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.020000,-0.082484,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.030000,0.034881,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.050000,0.213003,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.075000,0.409133,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.100000,0.466810,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.150000,0.376054,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.200000,0.294283,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.300000,0.178744,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.400000,0.117016,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 0.5,0.500000,0.083736,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.010000,-0.141032,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.020000,-0.076985,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.030000,0.036714,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.050000,0.217370,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.075000,0.394954,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.100000,0.458222,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.150000,0.363266,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.200000,0.294686,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.300000,0.170922,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.400000,0.089640,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 1,0.500000,0.066023,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.010000,-0.169012,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.020000,-0.079573,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.030000,0.033533,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.050000,0.202491,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.075000,0.393714,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.100000,0.453033,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.150000,0.364497,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.200000,0.283011,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.300000,0.152519,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.400000,0.095545,LightGBM,main
+64.500000,IMERG,A+B trust 0.5 tau 2,0.500000,0.072464,LightGBM,main
+64.500000,IMERG,all 33 equal,0.010000,-0.196992,LightGBM,main
+64.500000,IMERG,all 33 equal,0.020000,-0.114184,LightGBM,main
+64.500000,IMERG,all 33 equal,0.030000,0.005984,LightGBM,main
+64.500000,IMERG,all 33 equal,0.050000,0.197477,LightGBM,main
+64.500000,IMERG,all 33 equal,0.075000,0.382824,LightGBM,main
+64.500000,IMERG,all 33 equal,0.100000,0.447307,LightGBM,main
+64.500000,IMERG,all 33 equal,0.150000,0.358151,LightGBM,main
+64.500000,IMERG,all 33 equal,0.200000,0.291465,LightGBM,main
+64.500000,IMERG,all 33 equal,0.300000,0.144467,LightGBM,main
+64.500000,IMERG,all 33 equal,0.400000,0.054214,LightGBM,main
+64.500000,IMERG,all 33 equal,0.500000,0.020934,LightGBM,main
+115.600000,IMD,neither,0.010000,0.641481,LightGBM,limited evidence
+115.600000,IMD,neither,0.020000,0.713576,LightGBM,limited evidence
+115.600000,IMD,neither,0.030000,0.649098,LightGBM,limited evidence
+115.600000,IMD,neither,0.050000,0.528618,LightGBM,limited evidence
+115.600000,IMD,neither,0.075000,0.427703,LightGBM,limited evidence
+115.600000,IMD,neither,0.100000,0.317361,LightGBM,limited evidence
+115.600000,IMD,neither,0.150000,0.174632,LightGBM,limited evidence
+115.600000,IMD,neither,0.200000,0.115625,LightGBM,limited evidence
+115.600000,IMD,neither,0.300000,0.076786,LightGBM,limited evidence
+115.600000,IMD,neither,0.400000,0.045833,LightGBM,limited evidence
+115.600000,IMD,neither,0.500000,0.012500,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.010000,0.647803,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.020000,0.726671,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.030000,0.655928,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.050000,0.532895,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.075000,0.421959,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.100000,0.345139,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.150000,0.161765,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.200000,0.107813,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.300000,0.058929,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.400000,0.031250,LightGBM,limited evidence
+115.600000,IMD,A trust 0.25,0.500000,0.006250,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.010000,0.619958,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.020000,0.714178,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.030000,0.656186,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.050000,0.532566,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.075000,0.413514,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.100000,0.336111,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.150000,0.155882,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.200000,0.085938,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.300000,0.041071,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.400000,0.033333,LightGBM,limited evidence
+115.600000,IMD,A trust 0.5,0.500000,-0.006250,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.010000,0.652318,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.020000,0.716586,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.030000,0.643686,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.050000,0.520395,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.075000,0.401182,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.100000,0.325694,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.150000,0.208824,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.200000,0.139063,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.300000,0.058036,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.400000,0.033333,LightGBM,limited evidence
+115.600000,IMD,B tau 0.5,0.500000,-0.012500,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.010000,0.643438,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.020000,0.693107,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.030000,0.662307,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.050000,0.523684,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.075000,0.417736,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.100000,0.305556,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.150000,0.196324,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.200000,0.129688,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.300000,0.036607,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.400000,-0.006250,LightGBM,limited evidence
+115.600000,IMD,B tau 1,0.500000,0.000000,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.010000,0.630343,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.020000,0.690849,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.030000,0.675773,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.050000,0.508882,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.075000,0.428209,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.100000,0.312500,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.150000,0.186397,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.200000,0.101563,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.300000,0.036607,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.400000,-0.006250,LightGBM,limited evidence
+115.600000,IMD,B tau 2,0.500000,0.006250,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.010000,0.648856,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.020000,0.699127,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.030000,0.665979,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.050000,0.529934,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.075000,0.431926,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.100000,0.335417,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.150000,0.188235,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.200000,0.145313,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.300000,0.069643,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.400000,0.008333,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 0.5,0.500000,0.000000,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.010000,0.628236,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.020000,0.683173,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.030000,0.656057,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.050000,0.531908,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.075000,0.389696,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.100000,0.313194,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.150000,0.188971,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.200000,0.117187,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.300000,0.045536,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.400000,-0.006250,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 1,0.500000,-0.018750,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.010000,0.639675,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.020000,0.685280,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.030000,0.658827,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.050000,0.512171,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.075000,0.422973,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.100000,0.301389,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.150000,0.171324,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.200000,0.095313,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.300000,0.032143,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.400000,-0.012500,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.25 tau 2,0.500000,0.006250,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.010000,0.636364,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.020000,0.717339,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.030000,0.658441,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.050000,0.526316,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.075000,0.433615,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.100000,0.324306,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.150000,0.201103,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.200000,0.109375,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.300000,0.075000,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.400000,0.029167,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 0.5,0.500000,0.012500,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.010000,0.636063,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.020000,0.687237,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.030000,0.645554,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.050000,0.530592,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.075000,0.394764,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.100000,0.289583,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.150000,0.195221,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.200000,0.131250,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.300000,0.041071,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.400000,-0.020833,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 1,0.500000,-0.012500,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.010000,0.611078,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.020000,0.689795,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.030000,0.649678,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.050000,0.535526,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.075000,0.404054,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.100000,0.285417,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.150000,0.166176,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.200000,0.095312,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.300000,0.018750,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.400000,-0.008333,LightGBM,limited evidence
+115.600000,IMD,A+B trust 0.5 tau 2,0.500000,-0.012500,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.010000,0.645394,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.020000,0.689494,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.030000,0.678351,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.050000,0.501974,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.075000,0.432939,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.100000,0.291667,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.150000,0.161765,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.200000,0.092188,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.300000,0.007143,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.400000,-0.014583,LightGBM,limited evidence
+115.600000,IMD,all 33 equal,0.500000,0.006250,LightGBM,limited evidence
+115.600000,IMERG,neither,0.010000,0.088141,LightGBM,limited evidence
+115.600000,IMERG,neither,0.020000,0.409575,LightGBM,limited evidence
+115.600000,IMERG,neither,0.030000,0.506467,LightGBM,limited evidence
+115.600000,IMERG,neither,0.050000,0.418501,LightGBM,limited evidence
+115.600000,IMERG,neither,0.075000,0.304668,LightGBM,limited evidence
+115.600000,IMERG,neither,0.100000,0.239057,LightGBM,limited evidence
+115.600000,IMERG,neither,0.150000,0.146168,LightGBM,limited evidence
+115.600000,IMERG,neither,0.200000,0.084848,LightGBM,limited evidence
+115.600000,IMERG,neither,0.300000,0.065801,LightGBM,limited evidence
+115.600000,IMERG,neither,0.400000,0.034343,LightGBM,limited evidence
+115.600000,IMERG,neither,0.500000,0.000000,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.010000,0.129589,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.020000,0.415327,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.030000,0.493596,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.050000,0.403509,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.075000,0.298608,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.100000,0.246465,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.150000,0.139750,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.200000,0.068182,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.300000,0.057143,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.400000,0.020202,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.25,0.500000,-0.006061,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.010000,0.151243,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.020000,0.435967,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.030000,0.524524,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.050000,0.396172,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.075000,0.295987,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.100000,0.257239,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.150000,0.118717,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.200000,0.060606,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.300000,0.031169,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.400000,0.012121,LightGBM,limited evidence
+115.600000,IMERG,A trust 0.5,0.500000,-0.006061,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.010000,0.116562,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.020000,0.420233,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.030000,0.524898,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.050000,0.378947,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.075000,0.285012,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.100000,0.228283,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.150000,0.145811,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.200000,0.109091,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.300000,0.021645,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.400000,0.002020,LightGBM,limited evidence
+115.600000,IMERG,B tau 0.5,0.500000,-0.024242,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.010000,0.088987,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.020000,0.402808,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.030000,0.506404,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.050000,0.387879,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.075000,0.287469,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.100000,0.230976,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.150000,0.127629,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.200000,0.093939,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.300000,-0.007792,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.400000,-0.046465,LightGBM,limited evidence
+115.600000,IMERG,B tau 1,0.500000,-0.012121,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.010000,0.058197,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.020000,0.408729,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.030000,0.500906,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.050000,0.360766,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.075000,0.272400,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.100000,0.210774,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.150000,0.133333,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.200000,0.051515,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.300000,-0.016450,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.400000,-0.056566,LightGBM,limited evidence
+115.600000,IMERG,B tau 2,0.500000,-0.006061,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.010000,0.095754,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.020000,0.426662,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.030000,0.503155,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.050000,0.400957,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.075000,0.281572,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.100000,0.224242,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.150000,0.130838,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.200000,0.110606,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.300000,0.024242,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.400000,-0.012121,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 0.5,0.500000,-0.012121,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.010000,0.105397,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.020000,0.442734,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.030000,0.493721,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.050000,0.365231,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.075000,0.281409,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.100000,0.218182,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.150000,0.138681,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.200000,0.083333,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.300000,-0.025108,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.400000,-0.036364,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 1,0.500000,-0.030303,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.010000,0.119777,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.020000,0.437320,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.030000,0.490534,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.050000,0.371292,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.075000,0.273874,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.100000,0.214141,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.150000,0.130838,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.200000,0.071212,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.300000,-0.012121,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.400000,-0.062626,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.25 tau 2,0.500000,-0.006061,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.010000,0.117408,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.020000,0.456437,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.030000,0.508716,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.050000,0.377671,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.075000,0.283210,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.100000,0.240404,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.150000,0.147237,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.200000,0.098485,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.300000,0.038095,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.400000,-0.002020,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 0.5,0.500000,0.000000,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.010000,0.150567,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.020000,0.431568,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.030000,0.496595,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.050000,0.370335,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.075000,0.259623,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.100000,0.195286,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.150000,0.142602,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.200000,0.096970,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.300000,0.005195,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.400000,-0.050505,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 1,0.500000,-0.024242,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.010000,0.156826,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.020000,0.417527,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.030000,0.470103,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.050000,0.388198,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.075000,0.281736,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.100000,0.191919,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.150000,0.116578,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.200000,0.062121,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.300000,-0.016450,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.400000,-0.048485,LightGBM,limited evidence
+115.600000,IMERG,A+B trust 0.5 tau 2,0.500000,-0.024242,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.010000,0.074437,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.020000,0.407376,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.030000,0.484661,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.050000,0.354386,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.075000,0.269943,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.100000,0.211448,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.150000,0.144029,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.200000,0.050000,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.300000,-0.010390,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.400000,-0.064646,LightGBM,limited evidence
+115.600000,IMERG,all 33 equal,0.500000,-0.006061,LightGBM,limited evidence
