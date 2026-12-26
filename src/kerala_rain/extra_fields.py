@@ -77,8 +77,13 @@ def find_message(text: str, name: str) -> Message:
 
 def decode_extra(raw: bytes, init: date, member: str, name: str) -> np.ndarray:
     """Field values on our box. Call from one thread at a time, as for rain."""
+    values, _ = decode_field(raw, FIELDS[name].keys | {"stepType": "instant"} | expected_keys(init, member, (HOUR, HOUR)))
+    return in_range(values, name)
+
+
+def in_range(values: np.ndarray, name: str) -> np.ndarray:
+    """The same values, or an error if they look like a decoding fault."""
     field = FIELDS[name]
-    values, _ = decode_field(raw, field.keys | {"stepType": "instant"} | expected_keys(init, member, (HOUR, HOUR)))
     if values.min() < field.low or values.max() > field.high:
         raise BadDownload(f"{name} runs from {values.min()} to {values.max()}, outside {field.low} to {field.high}")
     return values

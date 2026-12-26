@@ -130,8 +130,10 @@ def decode(raw: bytes, init: date, member: str, bucket: Bucket) -> tuple[np.ndar
     return rain, step
 
 
-def decode_field(raw: bytes, expected: dict[str, object]) -> tuple[np.ndarray, float]:
+def decode_field(raw: bytes, expected: dict[str, object], to_box: Callable[[np.ndarray], np.ndarray] = crop) -> tuple[np.ndarray, float]:
     """(values on our box, storage step). Refuses a message we did not ask for.
+
+    `to_box` turns the global grid named in `expected` (Nj rows, Ni columns) into our box.
 
     Call from one thread at a time: ecCodes crashed here when two threads decoded together.
     """
@@ -144,7 +146,7 @@ def decode_field(raw: bytes, expected: dict[str, object]) -> tuple[np.ndarray, f
             if got != want:
                 raise BadDownload(f"{key} is {got}, expected {want}")
         step = 2.0 ** ec.codes_get(handle, "binaryScaleFactor") / 10.0 ** ec.codes_get(handle, "decimalScaleFactor")
-        values = crop(ec.codes_get_values(handle).reshape(721, 1440))
+        values = to_box(ec.codes_get_values(handle).reshape(expected["Nj"], expected["Ni"]))
     finally:
         ec.codes_release(handle)
     if not np.isfinite(values).all():
@@ -283,7 +285,7 @@ def download_each(inits: Iterable[date], path_of: Callable[[date], Path], load: 
         row = {"init_date": init, "status": status, "reason": reason, "megabytes": np.nan, "seconds": np.nan}
         if status == "ok":
             data = load(init)
-            row["megabytes"] = (int(data["message_bytes"].sum()) + int(data["index_bytes"].sum())) / 1e6
+            row["megabytes"] = sum(int(data[name].sum()) for name in data.data_vars if name.endswith("_bytes")) / 1e6
             row["seconds"] = data.attrs["seconds"]
         rows.append(row)
         note = "kept" if before is None else f"fetched (was {before[:60]})"
