@@ -7,6 +7,7 @@ Checked on 25 December 2026. "Read" means the page or file itself was opened. "E
 | Source | Confirmed | Licence or terms | Check |
 |---|---|---|---|
 | [GEFSv12 reforecast, NOAA description](https://noaa-gefs-retrospective.s3.amazonaws.com/Description_of_reforecast_data.pdf) | 2000-2019, 00 UTC start, 5 members daily and 11 weekly, GRIB2, 0.25 degree 3-hourly to day 10, 3-hour and 6-hour rain buckets | Open to the public; NOAA asks for attribution | Read |
+| [Bucket listing](https://noaa-gefs-retrospective.s3.amazonaws.com/?list-type=2&prefix=GEFSv12/reforecast/2006/2006091500/p01/) | One gap in our 2,460 start dates: `Days:1-10/apcp_sfc_2006091500_p01.grib2` is absent and only its `.idx` exists | As above | Read, 2026-12-26 |
 | [AWS registry entry](https://registry.opendata.aws/noaa-gefs-reforecast/) | Same coverage and the open-use terms | As above | Read (registry source file) |
 | [Community notes on the bucket](https://github.com/KnownStormChaser/master-weather-model-list/blob/main/models/ensemble_models/global/usa/gefs.md) | Exact path layout, about 27 MB per rain file, `.idx` files, one 2010-07-01 run misfiled under `2020/` | Not needed | Read; not an official source |
 | [IMD 0.25 degree rainfall](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html) | 135 x 129 grid from 6.5N 66.5E, millimetres, 1901 onwards | Page carries an accuracy disclaimer | Read |

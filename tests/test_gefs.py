@@ -322,3 +322,84 @@ def test_season_starts_include_late_may_and_share_dates():
     assert len(alone) == 2440 and alone[0] == (date(2000, 5, 30), (2,)) and alone[-1] == (date(2019, 9, 28), (2,))
     assert len(together) == 2460 and together[0] == (date(2000, 5, 29), (3,))
     assert sum(use == (2, 3) for _, use in together) == 2420
+
+
+# ---- full download and yearly files ----
+
+def _consistent(init):
+    """Buckets summed from hourly rain, so each 6-hour bucket contains its 3-hour one."""
+    data = _dataset(init, (2, 3))
+    hourly = np.random.default_rng(init.toordinal()).gamma(.3, 5, (75, 5, len(gefs.LATS), len(gefs.LONS)))
+    for k, (a, b) in enumerate(gefs.buckets_for((2, 3))):
+        data["rain_mm"][:, k] = hourly[a:b].sum(axis=0)
+    return data
+
+
+def test_year_file_keeps_gaps_and_right_dates(tmp_path):
+    for init in (date(2005, 6, 1), date(2005, 6, 2)):  # rain days 3-4 June (lead 2), 4-5 June (lead 3)
+        gefs.save(_consistent(init), gefs.date_path(init, tmp_path))
+    gefs.save(gefs.season_year(2005, (2, 3), tmp_path), gefs.year_path(2005, tmp_path))
+    got = gefs.load_year_file(2005, tmp_path)
+    assert got.sizes["target_label"] == 122
+    have = got["rain_mm"].notnull().all(["member", "lat", "lon"])
+    days = {k: got["target_label"].values[have.sel(lead=k)].astype("datetime64[D]").astype(str).tolist() for k in (2, 3)}
+    assert days == {2: ["2005-06-03", "2005-06-04"], 3: ["2005-06-04", "2005-06-05"]}
+    assert int(got["rain_mm"].isnull().any(["member", "lat", "lon"]).sum()) == 2 * 122 - 4
+    want = gefs.daily_rain(_consistent(date(2005, 6, 1)), 3)
+    np.testing.assert_allclose(got["rain_mm"].sel(lead=3, target_label="2005-06-04"), want, rtol=1e-6)
+    assert str(got["init_date"].sel(lead=3, target_label="2005-06-04").values)[:10] == "2005-06-01"
+
+
+def test_stopped_run_still_writes_a_log(tmp_path, monkeypatch):
+    import get_gefs
+    monkeypatch.setattr(get_gefs, "STARTS", [(d, (2,)) for d in DATES])
+    monkeypatch.setattr(get_gefs, "LOG", tmp_path / "log.csv")
+    monkeypatch.setattr(get_gefs, "problem_with", lambda init, leads: None if init == DATES[0] else "absent")
+
+    def stopped(inits, leads):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(get_gefs, "download", stopped)
+    with pytest.raises(KeyboardInterrupt):
+        get_gefs.run(None)
+    assert pd.read_csv(tmp_path / "log.csv")["status"].tolist() == ["ok", "not reached", "not reached"]
+
+
+def test_odd_year_is_flagged():
+    import check_gefs
+    usual = pd.Series([10, 11, 9, 10.5, 9.5, 10.2, 9.8, 30])
+    assert check_gefs.odd_years(usual).tolist() == [False] * 7 + [True]
+
+
+def test_shift_test_refuses_locked_years(monkeypatch):
+    import check_gefs
+    monkeypatch.setattr(check_gefs, "SHIFT_YEARS", (2009, 2010))
+    with pytest.raises(PermissionError):
+        check_gefs.shift_forecast(pd.DataFrame())
+
+
+def test_known_gap_is_skipped_openly_and_never_filled(tmp_path):
+    gap = date(2006, 9, 15)
+    assert gap in gefs.KNOWN_GAPS
+    asked = []
+
+    def fetch(init, leads):
+        asked.append(init)
+        return _consistent(init)
+
+    log = gefs.download([date(2006, 9, 14), gap, date(2006, 9, 16)], (2, 3), tmp_path, fetch)
+    assert log["status"].tolist() == ["ok", "source gap", "ok"] and "p01" in log["reason"][1]
+    assert gap not in asked and not gefs.date_path(gap, tmp_path).exists()
+    year = gefs.season_year(2006, (2, 3), tmp_path)
+    assert year["rain_mm"].sel(lead=2, target_label="2006-09-17").isnull().all()
+    assert year["rain_mm"].sel(lead=3, target_label="2006-09-18").isnull().all()
+    assert year["rain_mm"].sel(lead=2, target_label="2006-09-18").notnull().all()  # the next start is fine
+    noted = [m for m in year.attrs["missing"].splitlines() if "p01" in m]
+    assert [m[:27] for m in noted] == ["rain day 2006-09-17, lead 2", "rain day 2006-09-18, lead 3"]
+
+
+def test_a_new_missing_file_is_not_passed_off_as_a_known_gap(tmp_path):
+    def fetch(init, leads):
+        raise gefs.MissingFile("not there")
+
+    assert gefs.download([INIT], (2,), tmp_path, fetch)["status"].tolist() == ["missing"]

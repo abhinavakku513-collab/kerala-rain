@@ -19,10 +19,17 @@ import requests
 import xarray as xr
 from requests.adapters import HTTPAdapter
 
-from .config import BOX
+from .config import BOX, SEASON_MONTHS
 from .gefs_index import MEMBERS, Message, apcp_url, parse_idx, select
 from .observations import GRID_LATS, GRID_LONS, ROOT
-from .windows import Bucket, accumulate, needed_buckets, target_label, window_hours
+from .windows import (
+    Bucket,
+    accumulate,
+    lagged_sources,
+    needed_buckets,
+    target_label,
+    window_hours,
+)
 
 GEFS_DIR = ROOT / "data" / "raw" / "gefs"
 WORKERS = 8                  # most requests at once
@@ -30,6 +37,12 @@ RETRY_WAITS = (2, 4, 8, 16)  # seconds; 4 retries at most
 TIMEOUT = 60
 STEP = 0.25                  # GEFS grid spacing, degrees
 MATCH = 1e-6                 # grid points must agree with IMD's this closely
+
+# Start dates NOAA cannot supply in full. The whole date is skipped: SPEC section 3 uses 5 members.
+# Each entry needs a row in docs/DECISIONS.md. Delete the entry to try the download again.
+KNOWN_GAPS = {
+    date(2006, 9, 15): "NOAA has no 1-10 day rain file for member p01, only its index (checked 2026-12-26)",
+}
 
 SOUTH, NORTH, WEST, EAST = BOX
 LATS = GRID_LATS[(GRID_LATS >= SOUTH) & (GRID_LATS <= NORTH)]
@@ -237,7 +250,9 @@ def download(inits: Iterable[date], leads: tuple[int, ...], folder: Path = GEFS_
     for init in inits:
         before = problem_with(init, leads, folder)
         status, reason = "ok", ""
-        if before is not None:
+        if before is not None and init in KNOWN_GAPS:
+            status, reason = "source gap", KNOWN_GAPS[init]
+        elif before is not None:
             try:
                 save(fetch(init, leads), date_path(init, folder))
             except MissingFile as err:
@@ -267,3 +282,46 @@ def daily_rain(data: xr.Dataset, lead: int) -> xr.DataArray:
     return xr.DataArray(accumulate(buckets, lead, tolerance), dims=("member", "lat", "lon"),
                         coords={"member": data["member"].values, "lat": LATS, "lon": LONS,
                                 "init_date": pd.Timestamp(init), "target_label": pd.Timestamp(target_label(init, lead))})
+
+
+# ---- one file per year ----
+
+def year_path(year: int, folder: Path = GEFS_DIR) -> Path:
+    return folder / f"gefs_daily_{year}.nc"
+
+
+def season_year(year: int, leads: tuple[int, ...] = (2, 3), folder: Path = GEFS_DIR) -> xr.Dataset:
+    """24-hour rain for each June-September rain day (lead, target_label, member, lat, lon).
+
+    A start date without a good file leaves its rain days missing (NaN). Nothing is filled.
+    The `missing` attribute lists them, so later steps can report them.
+    """
+    labels = [d for d in pd.date_range(f"{year}-01-01", f"{year}-12-31") if d.month in SEASON_MONTHS]
+    rain = np.full((len(leads), len(labels), len(MEMBERS), len(LATS), len(LONS)), np.nan, "f4")
+    inits = np.empty((len(leads), len(labels)), "datetime64[ns]")
+    missing = []
+    for j, label in enumerate(labels):
+        for init, lead in lagged_sources(label.date()):
+            if lead not in leads:
+                continue
+            k = leads.index(lead)
+            inits[k, j] = np.datetime64(init, "ns")
+            problem = problem_with(init, (lead,), folder)
+            if problem is not None:
+                missing.append(f"rain day {label:%Y-%m-%d}, lead {lead}, start {init}: {KNOWN_GAPS.get(init, problem)}")
+            else:
+                day = daily_rain(load_date(init, (lead,), folder), lead)
+                if day["target_label"].values != label.to_datetime64():
+                    raise ValueError(f"{init}, lead {lead}: the rain day does not match")
+                rain[k, j] = day.values
+    return xr.Dataset({"rain_mm": (("lead", "target_label", "member", "lat", "lon"), rain)},
+                      coords={"lead": list(leads), "target_label": labels, "member": list(MEMBERS), "lat": LATS,
+                              "lon": LONS, "init_date": (("lead", "target_label"), inits)},
+                      attrs={"source": "NOAA GEFSv12 reforecast, apcp_sfc", "units": "mm in 24 hours", "missing": "\n".join(missing),
+                             "target_label_meaning": "IMD label: END of the 24 hours, 08:30 IST"})
+
+
+def load_year_file(year: int, folder: Path = GEFS_DIR) -> xr.Dataset:
+    """A finished year from `season_year`. Missing rain days are NaN, never zero."""
+    with xr.open_dataset(year_path(year, folder)) as data:
+        return data.load()

@@ -48,6 +48,7 @@ MAIN_MM = THRESHOLDS_MM[0]
 REFERENCE_YEARS = range(2000, 2005)  # before both pilot years
 REPEATS = 2000
 MAX_RATIO = 3
+SHIFT_GROUPS = {"2005 and 2008": PILOT_YEARS, "2005": (2005,), "2008": (2008,)}
 HAND_CHECK = date(2005, 7, 24)
 RAMP = ("#eef5fd", "#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e")
 
@@ -123,10 +124,10 @@ def district_forecasts(files: list[xr.Dataset], cells: pd.DataFrame) -> pd.DataF
     return pd.concat(parts, ignore_index=True)
 
 
-def shift_table(forecast: pd.DataFrame, both: pd.DataFrame) -> pd.DataFrame:
+def shift_table(forecast: pd.DataFrame, both: pd.DataFrame, groups: dict[str, tuple[int, ...]]) -> pd.DataFrame:
     """Area-average ensemble mean against each record, on the matching label and 2 days either side.
 
-    The Gate B test is the first row: Kerala, IMD, lead 1, both years. The others are context:
+    `groups` names the sets of years. The first row is the test that counts. The others are context:
     a date fault would move every area and both records in the same way.
     """
     rows = {}
@@ -135,7 +136,7 @@ def shift_table(forecast: pd.DataFrame, both: pd.DataFrame) -> pd.DataFrame:
         for record, column in (("IMD", "rain_mean_mm"), ("IMERG", "imerg_mean_mm")):
             for lead, part in forecast[forecast["state"].isin(states)].groupby("lead"):
                 series = part.groupby("target_label")["rain_mean_mm"].mean()
-                for name, years in (("2005 and 2008", PILOT_YEARS), ("2005", (2005,)), ("2008", (2008,))):
+                for name, years in groups.items():
                     days = series.index[series.index.year.isin(years)]
                     rows[f"{area}, {record}, lead {lead}, {name}"] = shift_correlations(series, seen[column], days)
     table = pd.DataFrame(rows).T
@@ -280,7 +281,7 @@ def main() -> None:
     example = files[PILOT_INITS.index(HAND_CHECK)]
     show(f"Hand check: 10.25N 76.5E, start {HAND_CHECK}, p01, lead 2", hand_check(example, 10.25, 76.5, "p01", 2),
          "gate_b_hand_check.csv", 2)
-    shifts, amounts = shift_table(table, both), amount_table(kerala, observed)
+    shifts, amounts = shift_table(table, both, SHIFT_GROUPS), amount_table(kerala, observed)
     show("Shift test", shifts, "gefs_shift_test.csv")
     show("Kerala average rain, mm per day", amounts, "gate_b_amounts.csv", 2)
     state = both[both["state"] == "Kerala"]

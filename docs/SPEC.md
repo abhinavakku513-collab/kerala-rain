@@ -29,6 +29,8 @@ Why it changed: see `GAPS.md`.
 
 Links, licences and what was checked are in `SOURCES.md`.
 
+**Known source gap.** NOAA has no 1-10 day rain file for start 2006-09-15, member p01. That whole start date is dropped, because every ensemble feature and the raw forecast are defined on 5 members. Rain day 17 Sep 2006 has no lead 2 forecast, so it is left out of modelling and scoring. Rain day 18 Sep 2006 has lead 2 but no lead 3, so it is left out of every comparison that uses lead 3, for all methods alike. Observed rain is kept for both days. Every results table must state these exclusions.
+
 **Estimated forecast download:** about 25 GB of traffic for the main task. Basis: 2,440 start dates for June-September rain days x 5 members x 6 messages x about 0.34 MB (a 27 MB file holding about 80 messages). Only the cropped region is kept, so the stored result should be far smaller. Adding the previous day's forecast (lead 3) roughly doubles it, so Phase 2 decides whether that is worthwhile.
 
 ## 4. Exact definitions
