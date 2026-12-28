@@ -2,7 +2,7 @@
 
 I tested whether heavy-rain alerts for Kerala can be trusted when even the rainfall records disagree.
 
-> This is a student research prototype, not a warning system. For real warnings, follow the India Meteorological Department (IMD) and the Kerala State Disaster Management Authority (KSDMA).
+ This is a student research prototype, not a warning system. For real warnings, follow the India Meteorological Department (IMD) and the Kerala State Disaster Management Authority (KSDMA).
 
 ## The problem
 
